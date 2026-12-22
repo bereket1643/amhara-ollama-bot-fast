@@ -1,0 +1,11 @@
+{
+  "name": "amhara-ollama-bot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}
