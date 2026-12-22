@@ -1,0 +1,90 @@
+name: run-moodle-bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      students:
+        description: "Optional: user:pass (leave blank to use STUDENTS secret)"
+        required: false
+        default: ""
+      courses:
+        description: "Course IDs (comma separated)"
+        required: false
+        default: "2,3,4"
+      ollama_model:
+        description: "Ollama model name"
+        required: false
+        default: "qwen2.5:3b"
+      test_only:
+        description: "Test only (no submissions)"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Cache Ollama model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama
+          key: ollama-model-${{ github.event.inputs.ollama_model || 'qwen2.5:3b' }}
+
+      - name: Install and start Ollama
+        env:
+          OLLAMA_MODEL: ${{ github.event.inputs.ollama_model || 'qwen2.5:3b' }}
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -s http://127.0.0.1:11434/api/tags >/dev/null; then
+              echo "Ollama server ready!"
+              break
+            fi
+            sleep 2
+          done
+          ollama pull "$OLLAMA_MODEL"
+
+      - name: Run bot.js (Ollama + Shuffle-Safe Cache)
+        env:
+          NODE_TLS_REJECT_UNAUTHORIZED: "0"
+          STUDENTS: ${{ github.event.inputs.students != '' && github.event.inputs.students || secrets.STUDENTS }}
+          COURSES: ${{ github.event.inputs.courses || '2,3,4' }}
+          OLLAMA_MODEL: ${{ github.event.inputs.ollama_model || 'qwen2.5:3b' }}
+          TEST_ONLY: ${{ github.event.inputs.test_only == 'true' && '1' || '0' }}
+          GIT_AUTO_COMMIT: "1"
+        run: node bot.js
+
+      - name: Final save of answers-cache.json and status.json (loud errors)
+        if: always()
+        run: |
+          git add answers-cache.json status.json || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: final save [skip ci]"
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
+          fi
