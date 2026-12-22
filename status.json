@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-22T22:36:07.112Z",
-  "updatedAt": "2026-12-22T22:59:32.256Z",
+  "updatedAt": "2026-12-22T23:08:35.127Z",
   "running": true,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.5,
@@ -9,8 +9,8 @@
     "4"
   ],
   "totalStudents": 6,
-  "completedStudents": 2,
-  "cacheSize": 188,
+  "completedStudents": 3,
+  "cacheSize": 210,
   "gitWarnings": [],
   "results": [
     {
@@ -36,6 +36,20 @@
       "questionsAnswered": 0,
       "cacheHits": 0,
       "ollamaCalls": 0,
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "error": ""
+    },
+    {
+      "student": "mot***",
+      "ok": true,
+      "durationSec": 541,
+      "notesDone": 95,
+      "quizzesDone": 6,
+      "questionsAnswered": 78,
+      "cacheHits": 56,
+      "ollamaCalls": 22,
       "fallbackGuesses": 0,
       "unsupported": 0,
       "skipped": 0,

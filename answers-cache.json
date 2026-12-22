@@ -562,5 +562,71 @@
   },
   "mcq2|which visualization library is known for advanced statistical graphs like heatmaps and boxplots?|matplotlib||pandas||requests||seaborn": {
     "ans": "Seaborn"
+  },
+  "mcq2|a merchant uses a qr code system for payments. what is the main advantage of this method?|enables quick and contactless transactions||increases paperwork||requires physical cash||slows down transactions": {
+    "ans": "Enables quick and contactless transactions"
+  },
+  "mcq2|a startup wants to scale quickly and accept payments from international customers. which solution is most appropriate?|cash payments only||digital payment platforms with online gateways||manual record keeping||paper based transactions": {
+    "ans": "Digital payment platforms with online gateways"
+  },
+  "mcq2|a user sets the same password for all financial apps. what is the main risk?|faster login||if one account is hacked, all accounts are compromised||improved security||reduced storage": {
+    "ans": "If one account is hacked, all accounts are compromised"
+  },
+  "mcq2|you are tasked with creating a resume for a job application. using strategic planning, which sections should you prioritize at the beginning, and what is the reasoning behind this order?|education and research, because academic background is always prioritized.||portfolio/projects, because creative work is most important.||professional experience and achievements, because employers want to see relevant work and accomplishments first.||skills and services, because general abilities are most relevant.": {
+    "ans": "Professional Experience and Achievements, because employers want to see relevant work and accomplishments first."
+  },
+  "mcq2|you are tasked with creating a simple online business plan for a new digital service. what are the key components you should include to ensure the plan is organized and testable?|a description of the service, target audience, monetization strategy, and a plan for secure transactions.||a focus on offline marketing strategies.||a random selection of digital tools.||only a list of services and a logo.": {
+    "ans": "A description of the service, target audience, monetization strategy, and a plan for secure transactions."
+  },
+  "mcq2|evaluate the strengths and challenges of upwork as a freelancing platform. how might these factors influence your decision to use upwork for starting your freelancing career?|upwork allows freelancers to create gigs, making it less competitive and easier for beginners.||upwork is best for skilled professionals, offers secure payment protection, client reviews, and milestone-based contracts, but is highly competitive, which may make it difficult for beginners to land their first job.||upwork is only for marketing professionals and has no unique features or challenges.||upwork's secure payment protection and client reviews make it easy for beginners to succeed, with no competition.": {
+    "ans": "Upwork is best for skilled professionals, offers secure payment protection, client reviews, and milestone-based contracts, but is highly competitive, which may make it difficult for beginners to land their first job."
+  },
+  "mcq2|when customizing a resume template, what is the strategic reason for replacing all template placeholders with your own details, and what could be the consequence of not doing so?|it allows you to use more icons; otherwise, it will be less visual.||it ensures the resume is personalized and relevant; failing to do so may make your application appear generic and careless.||it increases the word count; otherwise, the resume will be too short.||it makes the resume look more colorful; otherwise, it will be boring.": {
+    "ans": "It ensures the resume is personalized and relevant; failing to do so may make your application appear generic and careless."
+  },
+  "mcq2|a student writes a registration form with a password field and a \"confirm password\" field. the form uses method=\"get\". during testing, the password appears in the browser s address bar. why does this happen, and how should it be fixed?|get sends form data in the url; change to method=\"post\".||the form needs enctype=\"multipart/form-data\".||the input type should be type=\"hidden\" instead of type=\"password\".||use method=\"request\" instead.": {
+    "ans": "GET sends form data in the URL; change to method=\"POST\"."
+  },
+  "mcq2|you need to store a list of student names and their corresponding grades. which php data structure is most suitable?|associative array like $grades = [\"alice\" => 85, \"bob\" => 90];||boolean array||indexed array like $grades = [\"a\", \"b\", \"c\"];||string with comma-separated values": {
+    "ans": "Associative array like $grades = [\"Alice\" => 85, \"Bob\" => 90];"
+  },
+  "mcq2|a school database has two tables: students (id, name) and enrollments (student_id, course_id). the student_id column in enrollments references id in students. what type of key is student_id in the enrollments table?|composite key||foreign key||primary key||unique key": {
+    "ans": "Foreign key"
+  },
+  "mcq2|you install xampp and save a php file test.php in c:\\xampp\\htdocs\\mysite\\. you open http://localhost/test.php in your browser, but the browser displays the raw php code instead of executing it. what is the most likely cause?|apache is not running or the file is not inside htdocs.||php is not installed.||the file contains html tags.||the file extension should be .html.": {
+    "ans": "Apache is not running or the file is not inside htdocs."
+  },
+  "mcq2|you want a confirmation box that asks \"delete this item?\" before actually deleting. if the user clicks \"ok\", the deletion proceeds; if \"cancel\", nothing happens. which javascript construct correctly implements this?|if (alert(\"delete this item?\") == true) { delete(); }||if (confirm(\"delete this item?\")) { delete(); }||if (prompt(\"delete this item?\")) { delete(); }||if (window.confirm == true) { delete(); }": {
+    "ans": "if (confirm(\"Delete this item?\")) { delete(); }"
+  },
+  "mcq2|you are using an external css file for a 10-page website. the client asks you to change the primary color from blue to green. what is the most efficient way to do this?|change the color value in the external css file once.||open each html file and change every inline style attribute.||use javascript to dynamically change the color on page load.||write a new internal <style> block on every page.": {
+    "ans": "Change the color value in the external CSS file once."
+  },
+  "mcq2|a company wants real-time alerts when server performance is low. which system should be used?|calculator||notepad||paint||zabbix or nagios": {
+    "ans": "Zabbix or Nagios"
+  },
+  "mcq2|a company selects a tool that must grow with future needs and integrate with existing systems. which factor is most important?|color of interface||file size||number of icons||scalability, interoperability, and security": {
+    "ans": "Scalability, interoperability, and security"
+  },
+  "mcq2|employees in an office cannot access the internet, but one department is still connected. what is the most likely issue?|all computers are infected||full isp failure||misconfigured local network or router issue||power failure in the city": {
+    "ans": "Misconfigured local network or router issue"
+  },
+  "mcq2|import pandas as pd; df = pd.dataframe({\"a\":[1,2]}); print(df.shape)|(1,2)||(2,1)||(2,2)||error": {
+    "ans": "(1,2)"
+  },
+  "mcq2|x = [10,20,30]; print(x[-1])|10||20||30||error": {
+    "ans": "30"
+  },
+  "mcq2|def add(a,b): return a+b; print(add(2,3))|23||5||error||none": {
+    "ans": "Error"
+  },
+  "mcq2|a programmer uses map(int, input().split()). what is the purpose?|convert inputs to integers||remove duplicates||sort data||store strings": {
+    "ans": "Convert inputs to integers"
+  },
+  "mcq2|a developer needs data that must not change. which structure is best?|dictionary||list||set||tuple": {
+    "ans": "Tuple"
+  },
+  "mcq2|what does len() do?|adds values||counts elements||removes data||sorts data": {
+    "ans": "Counts elements"
   }
 }
