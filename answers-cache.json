@@ -1,1 +1,566 @@
-{}
+{
+  "mcq2|sara owns a small clothing shop in bahir dar. she recently started using telebirr and m-pesa to receive payments from customers. she also uses her awash birr mobile app to check her balance and transfer money to suppliers. when sara applies for a loan through her bank app, what service is this?|business payments||digital investment||digital lending||mobile money": {
+    "ans": "Digital Lending"
+  },
+  "mcq2|what is the purpose of entering a pin during a ussd transaction?|to check network status||to download transaction history||to select a menu option||to verify the customer’s identity and authenticate the transaction": {
+    "ans": "To verify the customer’s identity and authenticate the transaction"
+  },
+  "mcq2|what is the main advantage of the ussd payment system in ethiopia?|charges high transaction fees||enables access to banking services without internet||requires high-speed internet||works only on smartphones": {
+    "ans": "Enables access to banking services without internet"
+  },
+  "mcq2|what is the main function of digital lending platforms?|offering foreign exchange services||paying utility bills||providing short-term loans digitally||selling electronics online": {
+    "ans": "Providing short-term loans digitally"
+  },
+  "mcq2|what is a recommended best practice for using ussd payments safely?|enter account numbers without checking||keep transaction reference numbers for follow-up||retry the transaction multiple times immediately if an error occurs||use ussd on unstable network connections": {
+    "ans": "Keep transaction reference numbers for follow-up"
+  },
+  "mcq2|which of the following is an example of a ussd code for a bank in ethiopia?|*123# for awash bank||*567# for abyssinia bank||*889# for commercial bank of ethiopia (cbe)||*901# for dashen bank": {
+    "ans": "*889# for Commercial Bank of Ethiopia (CBE)"
+  },
+  "mcq2|which of the following is a common transaction error in ussd banking?|automatic internet connection||pin or authentication failure||real-time confirmation messages||unlimited transaction speed": {
+    "ans": "PIN or authentication failure"
+  },
+  "mcq2|what is required to access mobile banking services?|a bank account and registration on the app or ussd||a smartphone only||internet connection only||visiting a branch every time": {
+    "ans": "A bank account and registration on the app or USSD"
+  },
+  "mcq2|sara, owns a small clothing shop in bahir dar.she recently started using telebirr and m-pesa to receive payments from customers. she also uses her awash birr mobile app to check her balance and transfer money to suppliers. to grow her business, she plans to apply for a digital loan using her bank's mobile app. based this scenario, what service is she using to transfer money and check her balance?|crowdfunding||digital lending||digital payments||mobile banking": {
+    "ans": "Mobile Banking"
+  },
+  "mcq2|what is the main advantage of digital financing platforms?|enable access to financial services anytime, anywhere||limited to urban areas only||only work with internet connection||require visiting a bank for all transactions": {
+    "ans": "Enable access to financial services anytime, anywhere"
+  },
+  "mcq2|on which platform do freelancers usually create “gigs” or service listings to attract clients?|fiverr||linkedin||toptal||upwork": {
+    "ans": "Fiverr"
+  },
+  "mcq2|peopleperhour primarily matches freelancers with clients by:|allowing freelancers to send proposals to client projects||connecting only tech professionals||offering only hourly contracts||posting gigs for fixed prices only": {
+    "ans": "Allowing freelancers to send proposals to client projects"
+  },
+  "mcq2|which platform is known for connecting businesses with top vetted freelancers, often for high-end projects?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Toptal"
+  },
+  "mcq2|according to the tips for learners, which platform is recommended for beginners to build confidence and collect reviews?|fiverr||peopleperhour||toptal||upwork": {
+    "ans": "Fiverr"
+  },
+  "mcq2|how do digital job platforms support the gig economy?|by enabling individuals to offer services and connect with clients globally||by offering only full-time employment||by providing free entertainment||by selling physical products": {
+    "ans": "By enabling individuals to offer services and connect with clients globally"
+  },
+  "mcq2|how does the gig economy differ from traditional employment?|employees receive fixed monthly salaries from one employer.||individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer.||jobs are only available in local areas.||workers are required to work in a physical office every day.": {
+    "ans": "Individuals work on short-term projects and connect with multiple clients instead of holding long-term employment with a single employer."
+  },
+  "mcq2|what is a unique feature of upwork?|no bidding required||option to work on both short-term and long-term contracts||secure payment protection and milestone-based contracts||strong focus on creative services": {
+    "ans": "Secure payment protection and milestone-based contracts"
+  },
+  "mcq2|what is the main purpose of digital job platforms like fiverr and toptal?|to connect skilled individuals with clients needing services||to play online games||to share personal photos||to watch movies": {
+    "ans": "To connect skilled individuals with clients needing services"
+  },
+  "mcq2|which of the following is a digital job platform used for freelancing opportunities?|facebook||instagram||linkedin||upwork": {
+    "ans": "Upwork"
+  },
+  "mcq2|why is it important to create a professional presence on freelancing platforms?|to attract potential clients or employers||to buy products online||to play games with friends||to watch educational videos": {
+    "ans": "To attract potential clients or employers"
+  },
+  "mcq2|analyze the following css rule: h1#heading { color: cyan; }. what does this rule do?|it sets the background color of elements to cyan.||it sets the color of all elements to cyan.||it sets the color of all elements with id \"heading\" to cyan.||it sets the color of elements with id \"heading\" to cyan.": {
+    "ans": "It sets the color of elements with id \"heading\" to cyan."
+  },
+  "mcq2|explain how the 'border' and 'margin' properties differ in the css box model.|border and margin are the same and both surround the content.||border is inside the margin and surrounds the content and padding, while margin is outside the border and separates the element from others.||border is outside the margin and separates the element from others, while margin surrounds the content and padding.||border sets the background color, while margin sets the foreground color.": {
+    "ans": "Border is outside the margin and separates the element from others, while margin surrounds the content and padding."
+  },
+  "mcq2|given the following css rule: * { color: hotpink; background-color: #eee; border: 1px solid blue; }, what will happen to the elements on the page?|every element will have hotpink text, #eee background, and a blue border.||only elements with a specific class will have the style applied.||only paragraph elements will have the style applied.||only the first element will have the style applied.": {
+    "ans": "Every element will have hotpink text, #eee background, and a blue border."
+  },
+  "mcq2|if you want to set all font properties in one css declaration, which property should you use?|font||font-family||font-size||font-style": {
+    "ans": "font"
+  },
+  "mcq2|which combination of css properties would you use to set the top border’s width, style, and color?|border-bottom-width, border-bottom-style, border-bottom-color||border-right-width, border-right-style, border-right-color||border-top-width, border-top-style, border-top-color||border-width, border-style, border-color": {
+    "ans": "border-top-width, border-top-style, border-top-color"
+  },
+  "mcq2|which css property would you use to control whether an element is displayed as a block, inline, or inline-block?|display||position||size||visibility": {
+    "ans": "display"
+  },
+  "mcq2|which of the following best describes the main purpose of cascading style sheets (css) in web development?|to control the appearance and layout of web pages||to create interactive elements on web pages||to provide the structure of web pages||to store data for web applications": {
+    "ans": "To control the appearance and layout of web pages"
+  },
+  "mcq2|which of the following best describes the role of a css selector?|it adds comments to the css code.||it determines which html element(s) the style will apply to.||it links an external css file to an html document.||it specifies the value for a css property.": {
+    "ans": "It determines which HTML element(s) the style will apply to."
+  },
+  "mcq2|which of the following is not a valid way to apply css to an html document?|embedded/internal css using a||external css using a tag to a separate css file.||inline css using the style attribute within an html tag.||using a tag": {
+    "ans": "External CSS using a tag to a separate CSS file."
+  },
+  "mcq2|you need to set all the left border properties in one declaration. which property should you use?|border||border-bottom||border-color||border-left": {
+    "ans": "border"
+  },
+  "mcq2|which of the following is an example of a system-level diagnostic tool?|antivirus||nagios||task manager||wireshark": {
+    "ans": "Nagios"
+  },
+  "mcq2|the “5 whys” technique is primarily used to_______________|analyze security threats||collect system logs||identify the root cause of a problem||monitor network performance": {
+    "ans": "Identify the root cause of a problem"
+  },
+  "mcq2|which of the following best describes a symptom in technical problem-solving?|a permanent fix to the system||a security vulnerability||the underlying cause of the problem||the visible sign of an issue": {
+    "ans": "The visible sign of an issue"
+  },
+  "mcq2|monitoring systems like nagios or zabbix primarily help with:|editing system files||installing hardware||real-time visibility of it infrastructure||running antivirus scans": {
+    "ans": "Real-time visibility of IT infrastructure"
+  },
+  "mcq2|what is the first step in a structured troubleshooting methodology?|diagnose the root cause||implement the solution||observe and collect data||test multiple solutions": {
+    "ans": "Observe and collect data"
+  },
+  "mcq2|a key advantage of online income opportunities is:|global access to customers||high entry costs||inflexible working hours||limited market reach": {
+    "ans": "Inflexible working hours"
+  },
+  "mcq2|digital entrepreneurship refers to:|investing only in stock markets||selling physical goods in a local store||using digital technologies to create and grow businesses online||working only in traditional office jobs": {
+    "ans": "Using digital technologies to create and grow businesses online"
+  },
+  "mcq2|in the context of e-commerce, what can entrepreneurs sell online?|both physical products and digital items||only digital items||only physical products||only services": {
+    "ans": "Both physical products and digital items"
+  },
+  "mcq2|what is a common way content creators earn money online?|buying and reselling products||doing data entry jobs||monetizing through ads, sponsorships, or donations||teaching in physical classrooms": {
+    "ans": "Monetizing through ads, sponsorships, or donations"
+  },
+  "mcq2|what monetization method fits a learner who enjoys teaching and wants to build a youtube audience?|offering private lessons only||posting tutorials and monetizing with ads||selling crafts on instagram||writing blog articles only": {
+    "ans": "Posting tutorials and monetizing with ads"
+  },
+  "mcq2|which of the following is a globally recognized digital payment platform best suited for freelancers, e-commerce sellers, and small businesses?|payoneer||paypal||venmo||western union": {
+    "ans": "PayPal"
+  },
+  "mcq2|which of the following is a key focus of digital entrepreneurship as described in the session?|avoiding online payment systems||earning money only through traditional office jobs||limiting business to local audiences||monetizing skills using digital platforms": {
+    "ans": "Monetizing skills using digital platforms"
+  },
+  "mcq2|which of the following is an example of digital entrepreneurship?|opening a roadside cafe||running a traditional taxi service||starting a youtube channel that earns ad revenue||teaching only in a physical classroom": {
+    "ans": "Starting a YouTube channel that earns ad revenue"
+  },
+  "mcq2|which of the following is not a common service offered by freelancers?|data entry||graphic design||manufacturing||tutoring": {
+    "ans": "Manufacturing"
+  },
+  "mcq2|which of the following is not a type of content commonly produced by content creators?|blogs||podcasts||textbooks||youtube videos": {
+    "ans": "Textbooks"
+  },
+  "mcq2|compare the roles of client-side and server-side javascript. which of the following best describes a task handled by server-side javascript?|controlling the dom in the browser.||displaying alerts in response to user actions.||handling user clicks and mouse movements.||manipulating files and generating dynamic responses for webpages.": {
+    "ans": "Manipulating files and generating dynamic responses for webpages."
+  },
+  "mcq2|how does javascript interact with the document object model (dom) in a webpage?|by applying styles to webpage elements||by controlling and updating webpage content dynamically||by creating the initial structure of the webpage||by storing user data permanently": {
+    "ans": "By controlling and updating webpage content dynamically"
+  },
+  "mcq2|if you declare a variable in javascript as 'let data;', what will be its initial value?|0||empty string||null||undefined": {
+    "ans": "Undefined"
+  },
+  "mcq2|which event occurs when a user clicks on an html element?|onchange||onclick||onkeypress||onmouseover": {
+    "ans": "onclick"
+  },
+  "mcq2|which of the following best describes a javascript array?|a function that performs mathematical operations.||a type of loop used to repeat code.||a variable that stores a single value only.||an ordered collection of values, all referenced by one variable name.": {
+    "ans": "An ordered collection of values, all referenced by one variable name."
+  },
+  "mcq2|which of the following is the correct syntax for a javascript function?|func sayhello() { alert(\"hello!\"); }||function = sayhello() { alert(\"hello!\"); }||function sayhello() { alert(\"hello!\"); }||function: sayhello() { alert(\"hello!\"); }": {
+    "ans": "function sayHello() { alert(\"Hello!\"); }"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in javascript?|const name;||let name = \"sara\";||var name == \"sara\";||variable name = \"sara\";": {
+    "ans": "let name = \"sara\";"
+  },
+  "mcq2|which of these is used to add interactivity to a webpage?|css||html||javascript||sql": {
+    "ans": "JavaScript"
+  },
+  "mcq2|which operator would you use in javascript to check if two values are not equal?|!=||&&||+=||==": {
+    "ans": "!="
+  },
+  "mcq2|why might a web developer use comments in their javascript code?|to execute additional code during runtime.||to explain code, making it easier to understand, while being ignored by the browser.||to increase the speed of the webpage.||to prevent the code from being saved.": {
+    "ans": "To explain code, making it easier to understand, while being ignored by the browser."
+  },
+  "mcq2|a programmer wants to compare two string values in php. which type of operator should they use?|arithmetic operator||assignment operator||comparison operator||logical operator": {
+    "ans": "Comparison operator"
+  },
+  "mcq2|given the code below, what will be the output of the given code? what will be the output? <?php for ($i = 10; $i >0; $i--) { if($i%2==0) { if ($i==8 || $i==6) { continue; } echo ($i . \" \\t\"); } } ?>|1, 2, 3, 4, 5, 6, 7, 8, 9, 10,||10, 4, 2||10, 9, 8, 7, 6, 5, 4, 3, 2, 1,||2, 4, 6, 8, 10": {
+    "ans": "2, 4, 6, 8, 10"
+  },
+  "mcq2|given the function, what will be the output of the given function code? <?php function array_nums() {$var = array('hale','mahlet','belete','endalew'); $arrayreverse = array_reverse ($var); print_r ( $arrayreverse); } array_nums(); ?>|array ( [0] => endalew [1] => belete [2] => mahlet [3] => hale)||array ( [0] => hale [1] => mahlet [2] => belete [3] => endalew)||array ( endalew, belete, mahlet, hale)||array ( hale, mahlet, belete, endalew)": {
+    "ans": "Array ( [0] => Endalew [1] => Belete [2] => Mahlet [3] => Hale)"
+  },
+  "mcq2|what is the correct way to create a function in php?|create myfunction()||function myfunction()||new_function function();||this_is function()": {
+    "ans": "function myfunction()"
+  },
+  "mcq2|which of the following components is responsible for processing requests and serving web pages in a typical php environment setup using xampp?|apache||mysql||php||phpmyadmin": {
+    "ans": "Apache"
+  },
+  "mcq2|which one of the following shows the surrounding delimiters of php server scripts?|<?php. . . ?>||<?script . . script?>||<php>. . . </php>||<style> . . . </style>": {
+    "ans": "<?php. . . ?>"
+  },
+  "mcq2|which php logical operator returns true only if both $x and $y are true?|and||or||xor||||": {
+    "ans": "and"
+  },
+  "mcq2|which tags must a php script start and end with?|<? . . .?>||<?php . . . .?>||<html> . . . </html>||<style> . . . .</stule>": {
+    "ans": "<?php . . . .?>"
+  },
+  "mcq2|you need to store and retrieve data for your php website. which component is most relevant?|code editor||database system||pre-configured package||web server": {
+    "ans": "Database System"
+  },
+  "mcq2|customizing digital tools is important because _________________|it ensures tools fit the organization’s workflows and culture||it forces employees to adapt to rigid processes||it prevents scalability||it removes the need for monitoring": {
+    "ans": "It ensures tools fit the organization’s workflows and culture"
+  },
+  "mcq2|which tool helps prevent data management issues?|antivirus programs||cloud storage solutions||instant messaging apps||video conferencing software": {
+    "ans": "Cloud storage solutions"
+  },
+  "mcq2|regular monitoring and training are unnecessary once a digital tool is implemented.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|customization ensures that digital tools fit actual workflows rather than forcing employees to adapt.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|when evaluating digital tools, which factor ensures that a tool can grow with an organization?|accessibility||functionality||scalability||security": {
+    "ans": "Scalability"
+  },
+  "mcq2|which of the following is an example of a cloud solution?|amazon cloud||ifttt||slack||trello": {
+    "ans": "Amazon Cloud"
+  },
+  "mcq2|what does swot stand for in organizational analysis?|security, workflow, operations, tools||software, workflow, optimization, technology||strengths, weaknesses, opportunities, threats||systems, weaknesses, options, targets": {
+    "ans": "Strengths, Weaknesses, Opportunities, Threats"
+  },
+  "mcq2|which digital tool is most appropriate for addressing communication gaps?|automation tools||collaboration platforms||encryption software||file backup systems": {
+    "ans": "Collaboration platforms"
+  },
+  "mcq2|optimization of digital tools includes_____________.|avoiding automation||ignoring user feedback||monitoring performance and refining workflows||restricting accessibility": {
+    "ans": "Monitoring performance and refining workflows"
+  },
+  "mcq2|which strategy supports the continuous effectiveness of digital solutions?|avoiding workflow mapping||ignoring employee training||limiting integrations with other systems||regular reviews and updates": {
+    "ans": "Regular reviews and updates"
+  },
+  "mcq2|a foreign key is used in a database to:|create relationships between tables by referring to a primary key in another table.||define the overall structure of the database.||ensure that all records in a table are unique.||store non-unique descriptive attributes for each record.": {
+    "ans": "Create relationships between tables by referring to a Primary Key in another table."
+  },
+  "mcq2|in phpmyadmin, what is the purpose of the \"sql tab\"?|to allow users to write and run sql commands manually.||to import and export database files.||to manage user permissions for the database.||to visually design the database tables.": {
+    "ans": "To allow users to write and run SQL commands manually."
+  },
+  "mcq2|in the context of a database, what does the term \"table\" represent?|a single entry or record within the database.||a specific attribute or piece of information about an entity.||a structured collection of related data about one type of entity.||a unique identifier for each record in a table.": {
+    "ans": "A structured collection of related data about one type of entity."
+  },
+  "mcq2|sql stands for structured query language. what is its primary purpose?|to communicate with databases, allowing users to create, modify, and retrieve data.||to create and manage the hardware infrastructure for databases.||to define the graphical user interface of web pages.||to encrypt data before it is stored in a database.": {
+    "ans": "To communicate with databases, allowing users to create, modify, and retrieve data."
+  },
+  "mcq2|what is phpmyadmin?|a method for encrypting database connections.||a programming language used for database operations.||a type of database server.||a user-friendly, web-based tool for managing mysql databases.": {
+    "ans": "A user-friendly, web-based tool for managing MySQL databases."
+  },
+  "mcq2|what is the function of the `select * from students;` sql command?|it adds new records to the 'students' table.||it deletes all records from the 'students' table.||it modifies existing records in the 'students' table.||it retrieves all records and all columns from the 'students' table.": {
+    "ans": "It retrieves all records and all columns from the 'students' table."
+  },
+  "mcq2|what is the fundamental role of a database management system (dbms)?|to design the visual layout of database tables.||to provide software that helps users create, store, manage, and interact with databases.||to translate human language queries into sql commands automatically.||to write the code for web applications that use databases.": {
+    "ans": "To provide software that helps users create, store, manage, and interact with databases."
+  },
+  "mcq2|which of the following is an example of a popular dbms mentioned in the text, known for being open-source and popular for web development?|mysql||oracle database||postgresql||sqlite": {
+    "ans": "MySQL"
+  },
+  "mcq2|according to the text, which of the following is not listed as a reason for using a database?|to maintain data accuracy and consistency.||to quickly search and retrieve data.||to replace the need for programming languages like php.||to store large amounts of information efficiently.": {
+    "ans": "To replace the need for programming languages like PHP."
+  },
+  "mcq2|digital creativity is about applying technology in rigid ways without adaptation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which activity promotes digital creativity?|avoiding collaboration||copying existing workflows exactly||experimenting with features and integrations||only following standard procedures": {
+    "ans": "Experimenting with features and integrations"
+  },
+  "mcq2|which domain is part of digital competence?|cooking skills||physical fitness||technical skills||travel planning": {
+    "ans": "Physical fitness"
+  },
+  "mcq2|which of the following is a strategy to enhance digital skills?|avoiding reflection||ignoring workflow improvements||skipping peer feedback||targeted training and learning": {
+    "ans": "Targeted training and learning"
+  },
+  "mcq2|peer learning and mentorship help in digital skills development by______________.|limiting experimentation||providing practical guidance and shared experiences||reducing competence mapping||replacing training entirely": {
+    "ans": "Providing practical guidance and shared experiences"
+  },
+  "mcq2|digital competence refers to_________________.|avoiding innovation||leveraging technology effectively, efficiently, and safely||memorizing it manuals||only knowing how to use software": {
+    "ans": "Leveraging technology effectively, efficiently, and safely"
+  },
+  "mcq2|self-assessment and competence mapping help identify where learning efforts should be focused.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is an example of applying digital tools creatively?|automating repetitive reporting tasks||avoiding dashboards||copying data manually||using a tool only for default features": {
+    "ans": "Using a tool only for default features"
+  },
+  "mcq2|how can project management apps like trello or asana be used creatively?|automating reminders and notifications||avoiding team collaboration||only for creating tasks||restricting user access": {
+    "ans": "Automating reminders and notifications"
+  },
+  "mcq2|which of the following is not a principle of creative technology use?|collaboration enhancement||exploration and experimentation||flexible thinking||ignoring workflow challenges": {
+    "ans": "Ignoring workflow challenges"
+  },
+  "mcq2|a \"foreign key\" is used to establish a connection between which two elements?|a column in one table and the primary key in another table||the database name and the server name||two columns within the same table||two unrelated tables that do not share common data": {
+    "ans": "A column in one table and the Primary Key in another table"
+  },
+  "mcq2|according to the text, what is a database primarily described as?|a collection of programming scripts||a set of random text files||a single large spreadsheet file||an organized collection of data that is easily accessed and managed": {
+    "ans": "An organized collection of data that is easily accessed and managed"
+  },
+  "mcq2|in the basic structure of a database, what does a \"row\" (or record) represent?|a collection of related data within a table||a single entry or set of details for one item||a specific attribute of an entity||the overall name of the dataset": {
+    "ans": "A single entry or set of details for one item"
+  },
+  "mcq2|sql stands for:|server-side querying link||standard questioning library||structured query language||system query logic": {
+    "ans": "Structured Query Language"
+  },
+  "mcq2|the sql command `insert into students (name, email, course) values ('sara ali', 'sara@gmail.com', 'php');` is an example of which sql category's function?|data control language (dcl)||data definition language (ddl)||data manipulation language (dml)||data query language (dql)": {
+    "ans": "Data Manipulation Language (DML)"
+  },
+  "mcq2|what is the main purpose of a \"primary key\" in a database table?|to allow records to be empty or null||to link records to a different table||to store non-unique descriptive information||to uniquely identify each record in a table": {
+    "ans": "To uniquely identify each record in a table"
+  },
+  "mcq2|what is the primary function of a database in web development, as mentioned in the introduction?|to design user interfaces||to directly control server hardware||to generate random code snippets||to store and manage application data efficiently": {
+    "ans": "To store and manage application data efficiently"
+  },
+  "mcq2|which of the following is given as an example of a popular open-source dbms often used for web development?|mysql||oracle database||postgresql||sqlite": {
+    "ans": "MySQL"
+  },
+  "mcq2|which of the following is listed as a benefit of using databases in the provided text?|ability to store large amounts of information efficiently||increased complexity in data handling||reduced need for programming||slower data retrieval times": {
+    "ans": "Ability to store large amounts of information efficiently"
+  },
+  "mcq2|which tool is described as a web-based application that allows users to manage mysql databases through a graphical user interface (gui) without writing sql commands manually?|apache||mysql workbench||phpmyadmin||xampp control panel": {
+    "ans": "MySQL Workbench"
+  },
+  "mcq2|write the output (assume input) input: hayat name = input(\"enter your name: \") print(\"hello, \" + name + \"!\")|enter your name: hayat||enter your name: hayat hello, hayat!||enter your name: hello, hayat!||hello, hayat!": {
+    "ans": "Enter your name: Hayat Hello, Hayat!"
+  },
+  "mcq2|what is the correct way to output \"hello, world!\" in python?|cout << \"hello, world!\"||echo(\"hello, world!\")||print(\"hello, world!\")||printf(\"hello, world!\")": {
+    "ans": "print(\"Hello, World!\")"
+  },
+  "mcq2|what will be the output of the following code? x = 5 y = 2 print(x // y)|2||2.5||3||error": {
+    "ans": "2"
+  },
+  "mcq2|what will be the output of this code? x = 7 if x > 10: print(\"a\") elif x > 5: print(\"b\") else: print(\"c\")|a||b||c||no output": {
+    "ans": "No output"
+  },
+  "mcq2|what does python use to define blocks of code?|curly braces {}||indentation||parentheses ()||semicolons;": {
+    "ans": "Indentation"
+  },
+  "mcq2|what will be the output of the following code: print(type(3.14))?|<class 'double'>||<class 'float'>||<class 'int'>||<class 'str'>": {
+    "ans": "<class 'float'>"
+  },
+  "mcq2|how do you write multi-line comments in python?|# comment||/* comment */||// comment||triple quotes '''comment'''": {
+    "ans": "# comment"
+  },
+  "mcq2|which of the following is the correct way to declare a variable in python?|int x = 5||var x = 5||x := 5||x = 5": {
+    "ans": "x = 5"
+  },
+  "mcq2|what does the following code do count = 0 while count < 3: print(\"hi\") count += 1|infinite loop||prints \"hi\" once||prints \"hi\" three times||syntax error": {
+    "ans": "Prints \"Hi\" three times"
+  },
+  "mcq2|which of the following is a valid variable name in python?|2value||value 2||value-2||value_2": {
+    "ans": "value_2"
+  },
+  "mcq2|after creating your \"home,\" \"about,\" and \"contact\" pages, where do you go to add them to your website's main navigation menu?|appearance > menus||pages > all pages||posts > categories||tools > import": {
+    "ans": "Appearance > Menus"
+  },
+  "mcq2|what is the main purpose of a menu in wordpress?|to add images and videos||to create blog posts||to install plugins||to navigate visitors easily across different pages": {
+    "ans": "To navigate visitors easily across different pages"
+  },
+  "mcq2|what is the primary purpose of the \"appearance > customize\" section?|to create a new blog post||to install new plugins||to make real-time changes to your theme's settings and preview them||to manage user comments": {
+    "ans": "To make real-time changes to your theme's settings and preview them"
+  },
+  "mcq2|what is wordpress?|a content management system (cms) that is used to create websites||a programming language for building websites||a social media platform||a type of web hosting service": {
+    "ans": "A content management system (CMS) that is used to create websites"
+  },
+  "mcq2|when you are editing a page and want to change its background color or typography, you will most likely find these options in the:|appearance > customize||posts > add new||settings > reading||users > all users": {
+    "ans": "Appearance > Customize"
+  },
+  "mcq2|which of the following correctly describes the difference between a post and a page in wordpress?|pages are only used for plugins.||pages are static content; posts are for blogs or news updates.||posts and pages are the same and used interchangeably.||posts are static content; pages are for blogs or news updates.": {
+    "ans": "Pages are static content; Posts are for blogs or news updates."
+  },
+  "mcq2|which of the following is a common setting you can modify under \"appearance > customize\"?|the password for your database||the php memory limit||the site title and tagline||the username of the site administrator": {
+    "ans": "The site title and tagline"
+  },
+  "mcq2|which of the following is used for creating permanent, static content on a wordpress website?|pages||plugins||posts||widgets": {
+    "ans": "Pages"
+  },
+  "mcq2|which wordpress feature allows you to change the design and layout of your website?|menus||plugins||posts||themes": {
+    "ans": "Themes"
+  },
+  "mcq2|you have written a new blog entry about your company's recent event. where do you add it?|appearance > menus||media > add new||pages > add new||posts > add new": {
+    "ans": "Pages > Add New"
+  },
+  "mcq2|which method is used to read all lines of a file into a list of strings?|getlines()||read()||readline()||readlines()": {
+    "ans": "readlines()"
+  },
+  "mcq2|which function is used to write a line to a file?|print()||write()||writefile()||writeline()": {
+    "ans": "writeline()"
+  },
+  "mcq2|what is the output of this code? fruits = [\"mango\", \"banana\", \"juice\"] fruits.append(\"date\") print(fruits[-1])|\"date\"||\"juice\"||\"mango\"||error": {
+    "ans": "\"date\""
+  },
+  "mcq2|what is returned by a python function if no return statement is explicitly used?|0||an arbitrary value||an empty string \"\"||none": {
+    "ans": "None"
+  },
+  "mcq2|what is the correct way to define a function in python?|def myfunc():||define myfunc():||func myfunc():||function myfunc():": {
+    "ans": "def myFunc():"
+  },
+  "mcq2|which mode should you use to open a file for writing and remove its existing content?|'a'||'r'||'w'||'x'": {
+    "ans": "'w'"
+  },
+  "mcq2|what is the output of this code? assume a file example.txt contains: hello digital literacy with open(\"example.txt\", \"r\") as file: print(file.read())|error||hello digital literacy||hello world||sample.txt": {
+    "ans": "Error"
+  },
+  "mcq2|what is the output of the following code? my_list = [1, 2, 3,6] print(len(my_list))|2||3||4||error": {
+    "ans": "3"
+  },
+  "mcq2|what will be the output? def greet(name): return f\"hi {name}\" print(greet(\"sam\"))|greet(\"sam\")||hi||hi name||hi sam": {
+    "ans": "Hi Sam"
+  },
+  "mcq2|what happens if you try to open a file in read mode ('r') and the file does not exist?|a new empty file is created.||an ioerror or filenotfounderror is raised.||the program continues without opening a file.||the program prompts the user to create the file.": {
+    "ans": "An IOError or FileNotFoundError is raised."
+  },
+  "mcq2|what is the output of the following code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.max(arr))|0||1||2||4": {
+    "ans": "4"
+  },
+  "mcq2|what will be the output of this code? import numpy as np arr = np.array([10, 20, 30, 40]) print(arr[::-1])|[10, 20, 30, 40]||[30, 20, 10]||[40, 10]||[40, 30, 20, 10]": {
+    "ans": "[40, 10]"
+  },
+  "mcq2|what is the output of this code? import numpy as nparr = np.array([1, 2, 3, 4])print(arr[1:4:2])|[1, 2]||[1, 3]||[2, 3, 4]||[2, 4]": {
+    "ans": "[1, 3]"
+  },
+  "mcq2|what is the output of the code below?|2||3||5||6": {
+    "ans": "3"
+  },
+  "mcq2|what is numpy primarily used for in python?|image editing||numerical and scientific computing||text processing||web development": {
+    "ans": "Numerical and scientific computing"
+  },
+  "mcq2|what will be printed? import numpy as nparr = np.array([1, 2, 3, 4])print(np.sum(arr))|10||12||24||6": {
+    "ans": "6"
+  },
+  "mcq2|what is the output of the following? import numpy as nparr = np.array([1, 2, 3])print(np.square(arr))|[1, 2, 3]||[1, 4, 9]||[1, 8, 27]||[1.0, 1.41, 1.73]": {
+    "ans": "[1, 4, 9]"
+  },
+  "mcq2|what is the shape of the following numpy array? import numpy as np arr = np.array([[1, 2, 3], [4, 5, 6], [7, 8, 9]])print(arr.shape)|(1, 9)||(2, 3)||(3, 2)||(3, 3)": {
+    "ans": "(3, 2)"
+  },
+  "mcq2|what will be the output of the following code? import numpy as nparr = np.array([40, 30, 20, 60, 50])print(arr[2])|20||30||40||60": {
+    "ans": "20"
+  },
+  "mcq2|what will be printed by this code? import numpy as nparr = np.array([1, 2, 3, 4])print(np.mean(arr))|10||2||2.5||4": {
+    "ans": "2.5"
+  },
+  "mcq2|a small shop owner uses a mobile wallet to receive payments but does not track transactions regularly. after a month, they notice missing funds. what is the best practice they should have followed?|avoid using digital tools||disable notifications||regularly monitor transaction history and statements||share account access with employees": {
+    "ans": "Regularly monitor transaction history and statements"
+  },
+  "mcq2|a person wants to manage personal finances effectively using digital tools. which strategy is most effective?|avoid tracking expenses||use budgeting tools to allocate savings, expenses, and emergency funds||use only cash||use paper based system": {
+    "ans": "Use budgeting tools to allocate savings, expenses, and emergency funds"
+  },
+  "mcq2|a user clicks a suspicious link claiming to offer “free money” through a digital wallet. what should they do first?|download the application||enter account details||ignore the link and avoid interacting||share the link with friends": {
+    "ans": "Ignore the link and avoid interacting"
+  },
+  "mcq2|a user notices repeated small unauthorized transactions. what is the best action?|delete transaction history||ignore them||immediately report to the bank and block the account if necessary||share account details online": {
+    "ans": "Immediately report to the bank and block the account if necessary"
+  },
+  "mcq2|a user forgets to log out from a banking app on a shared computer. what is the potential consequence?|faster access next time||improved security||reduced risk||unauthorized access by other users": {
+    "ans": "Unauthorized access by other users"
+  },
+  "mcq2|a teacher wants to create a digital portfolio to apply for a new teaching position. based on the information provided, which combination of elements would most strategically strengthen their application and demonstrate their professional growth?|focusing solely on student testimonials and classroom photos.||highlighting lesson plans, digital resources, and teaching philosophy, while also including evidence of professional growth and commitment.||including unrelated personal hobbies and interests.||only listing previous job titles and years of experience.": {
+    "ans": "Highlighting lesson plans, digital resources, and teaching philosophy, while also including evidence of professional growth and commitment."
+  },
+  "mcq2|you are tasked with customizing a freelance resume for a client who has experience in web design and digital training. which approach would best showcase their skills and services in a way that requires strategic thinking and planning?|focus on unrelated part-time jobs.||highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered.||list only their educational background.||only mention awards and scholarships.": {
+    "ans": "Highlight practical, creative, and client-oriented skills, include design and coding projects, and provide clear examples of services offered."
+  },
+  "mcq2|using strategic thinking, determine which digital gig would be most suitable for someone with strong communication and organizational skills. explain your reasoning.|data entry & virtual assistance||logo & graphic design||voiceovers & audio editing||website & app development": {
+    "ans": "Data Entry & Virtual Assistance"
+  },
+  "mcq2|a learner skilled in digital art wants to maximize passive income by selling custom illustrations globally without worrying about shipping. which type of product and platform combination would be most effective, and what reasoning supports your choice?|digital products on etsy, because they can be sold globally and require no shipping.||e-books on patreon, because patreon is mainly for memberships.||physical products on amazon, because amazon has a global marketplace.||templates on shopify, because shopify is only for personal online stores.": {
+    "ans": "Digital products on Etsy, because they can be sold globally and require no shipping."
+  },
+  "mcq2|suppose you are advising a friend who wants to quickly set up a visually appealing portfolio for a storytelling project. which platform would you recommend and what reasoning supports your choice?|canva, because it is best for visual storytelling and quick setup.||google sites, because it is best for simple, free, and collaborative portfolios.||wix, because it is best for a long-term professional website.||wix, because it offers customizable templates for personal websites.": {
+    "ans": "Canva, because it is best for visual storytelling and quick setup."
+  },
+  "mcq2|you have an array let fruits = [\"apple\", \"banana\", \"mango\"];. you write a loop to display each fruit. the output is \"apple\", \"banana\", but \"mango\" is missing. the loop condition is i < fruits.length - 1. what is the problem?|the array has only two elements.||the array index starts at 1, not 0.||the condition should be i <= fruits.length.||using fruits.length - 1 stops before the last element.": {
+    "ans": "Using fruits.length - 1 stops before the last element."
+  },
+  "mcq2|you have three style sources for a button: an external css file with button { background: blue; }, an internal <style> with button { background: green; }, and an inline style=\"background: red;\". which color appears, and why?|blue, because external styles load first.||green, because internal styles override external.||red, because inline styles have the highest priority.||the browser default, because of a conflict.": {
+    "ans": "Red, because inline styles have the highest priority."
+  },
+  "mcq2|you are adding a mouseover event to an image to change its border color. the event handler works, but the border color does not change back when the mouse leaves. which event should you also implement?|click||dragend||mouseout||mouseup": {
+    "ans": "Mouseout"
+  },
+  "mcq2|you install a new theme and activate it, but your existing menu (with home, about, contact) disappears. what is the most common reason?|the menu location (e.g., \"primary menu\") is not assigned in the new theme. you need to go to appearance ? menus and assign the menu to a location.||the menu was deleted automatically.||the new theme does not support menus.||you must re-create the menu after every theme change.": {
+    "ans": "The menu location (e.g., \"Primary Menu\") is not assigned in the new theme. You need to go to Appearance ? Menus and assign the menu to a location."
+  },
+  "mcq2|a designer wants the first line of every paragraph to be indented by 20px. which css property achieves this?|margin-left: 20px;||padding-left: 20px;||text-align: indent;||text-indent: 20px;": {
+    "ans": "text-indent: 20px;"
+  },
+  "mcq2|an html document contains this comment: <!-- this is a secret -->. when you view the page in a browser, where does the comment appear?|as hidden text that becomes visible when you click a button.||at the bottom of the page, inside a special \"comments\" section.||nowhere comments are not rendered on the webpage.||only in the browser s developer console.": {
+    "ans": "Nowhere comments are not rendered on the webpage."
+  },
+  "mcq2|you have a products table with columns id, name, price. you run delete from products; without a where clause. what happens?|all rows are deleted, but the table structure remains.||an error occurs because where is mandatory.||only the first product is deleted.||the entire table is dropped.": {
+    "ans": "All rows are deleted, but the table structure remains."
+  },
+  "mcq2|you want to add a \"contact us\" page with a form that sends an email. instead of coding php, you want a quick, non-coding solution. which wordpress approach is best?|create a custom pchapter three finalost type for contacts.||install a plugin like contact form 7 or wpforms, then add the shortcode to the page.||use the built-in wordpress email widget.||write a custom php script and include it in the page template.": {
+    "ans": "Install a plugin like Contact Form 7 or WPForms, then add the shortcode to the page."
+  },
+  "mcq2|you install wordpress locally using xampp. after starting apache and mysql, you go to http://localhost/wordpress/wp-admin/install.php, but the page says \"error establishing database connection\". which is the most likely first step to fix this?|change the theme.||check that mysql is running in xampp and that the database name, username, and password in wp-config.php are correct.||disable all plugins via ftp.||re-download wordpress.": {
+    "ans": "Check that MySQL is running in XAMPP and that the database name, username, and password in wp-config.php are correct."
+  },
+  "mcq2|a form has a field \"age\". the validation script should ensure the age is a number between 1 and 120. which validation order is most logical?|check if empty ? check if numeric ? check range.||check numeric first, then empty, then range.||check range ? check numeric ? check empty.||only check range; empty will automatically fail.": {
+    "ans": "Check numeric first, then empty, then range."
+  },
+  "mcq2|a teacher uses google forms to automatically grade quizzes and send feedback. what concept is being applied?|data deletion||digital creativity and automation||hardware repair||manual grading": {
+    "ans": "Digital creativity and automation"
+  },
+  "mcq2|an organization detects repeated login attempts from unknown locations. what is the main risk?|efficiency gap||hardware overheating||security threat (brute-force attack)||software crash": {
+    "ans": "Security threat (brute-force attack)"
+  },
+  "mcq2|an it technician replaces hardware immediately without checking logs or errors. which troubleshooting step was skipped?|documentation||implementation||observation and data collection||solution testing": {
+    "ans": "Observation and data collection"
+  },
+  "mcq2|a network engineer wants to identify packet loss and routing issues. which tool is most appropriate?|antivirus software||microsoft word||task manager||wireshark": {
+    "ans": "Wireshark"
+  },
+  "mcq2|an organization studies its workflow before selecting a new system. what is the purpose of this step?|to buy expensive software||to identify gaps before choosing solutions||to reduce internet use||to remove employees": {
+    "ans": "To identify gaps before choosing solutions"
+  },
+  "mcq2|print(bool(0))|error||false||none||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the default python ide?|idle||pycharm||spyder||vs code": {
+    "ans": "IDLE"
+  },
+  "mcq2|what is the main difference between list and tuple?|both mutable||list mutable, tuple immutable||no difference||tuple mutable": {
+    "ans": "List mutable, tuple immutable"
+  },
+  "mcq2|a program must perform different operations (+, -, *, /) based on user input. which is best?|comments||if-elif statements||lists||loop only": {
+    "ans": "if-elif statements"
+  },
+  "mcq2|a company wants to automate daily report generation using python scripts. why is python suitable for this task?|it cannot handle automation||it has simple syntax and supports automation libraries||it only works for web design||it requires manual execution": {
+    "ans": "It has simple syntax and supports automation libraries"
+  },
+  "mcq2|a program collects user input for age and performs calculations. what should be done first?|convert to integer||convert to list||ignore input||store as string": {
+    "ans": "Convert to integer"
+  },
+  "mcq2|a student uses an online python environment without installing software. which platform are they likely using?|google colab||idle||notepad||pycharm": {
+    "ans": "Google Colab"
+  },
+  "mcq2|which keyword defines a function?|def||define||func||function": {
+    "ans": "def"
+  },
+  "mcq2|a data analyst needs to clean missing data and analyze datasets. which library is best?|math||numpy||pandas||random": {
+    "ans": "Pandas"
+  },
+  "mcq2|x = [1,2,3]; x.append(4); print(x)|[1,2,3,4]||[1,2,3]||[4,1,2,3]||error": {
+    "ans": "[1,2,3,4]"
+  },
+  "mcq2|which technique scales data to the range of 0 to 1?|label encoding||normalization (min-max scaling)||standardization (z-score)||transformation": {
+    "ans": "Normalization (Min-Max Scaling)"
+  },
+  "mcq2|removing duplicate rows from a dataset helps ensure what?|data uniqueness||faster visualization||larger dataset size||more features": {
+    "ans": "Data uniqueness"
+  },
+  "mcq2|which library is mainly used for data manipulation and analysis in python?|matplotlib||openpyxl||pandas||requests": {
+    "ans": "Pandas"
+  },
+  "mcq2|what is the main purpose of the data acquisition phase?|cleaning missing data||gathering and importing relevant data||training machine learning models||visualizing datasets": {
+    "ans": "Gathering and importing relevant data"
+  },
+  "mcq2|which python library is primarily used for numerical operations and array processing?|numpy||pandas||seaborn||statsmodels": {
+    "ans": "NumPy"
+  },
+  "mcq2|what type of chart is most appropriate for showing the distribution of a single numerical variable, such as age?|bar chart||histogram||line chart||scatter plot": {
+    "ans": "Histogram"
+  },
+  "mcq2|what is the process of filling missing values with the mean, median, or mode called?|aggregation||encoding||imputation||scaling": {
+    "ans": "Imputation"
+  },
+  "mcq2|standardization transforms data to what characteristics?|all values positive||max value of 1||mean = 0 and standard deviation = 1||only integer values": {
+    "ans": "Mean = 0 and Standard Deviation = 1"
+  },
+  "mcq2|which function is commonly used to read a csv file in python?|csv.import()||numpy.read()||pandas.load_csv()||pandas.read_csv()": {
+    "ans": "pandas.read_csv()"
+  },
+  "mcq2|which visualization library is known for advanced statistical graphs like heatmaps and boxplots?|matplotlib||pandas||requests||seaborn": {
+    "ans": "Seaborn"
+  }
+}
