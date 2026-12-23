@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Moodle Bot — 3-Repo Tabs</title>
+<style>
+:root {
+--bg: #0d1224;
+--card: #171e36;
+--card-2: #1e2746;
+--border: #2b3457;
+--text: #eef0ff;
+--muted: #9aa3c7;
+--accent: #7c5cff;
+--blue: #3b82f6;
+--green: #10b981;
+--red: #f4506c;
+--yellow: #f59e0b;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+background: var(--bg);
+color: var(--text);
+padding: 14px;
+line-height: 1.45;
+}
+.container { max-width: 720px; margin: 0 auto; }
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+margin-bottom: 12px;
+}
+h1 {
+font-size: 1.2rem;
+background: linear-gradient(90deg, var(--accent), var(--blue));
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+.sync-text { font-size: 0.75rem; color: var(--muted); }
+.top-btns { display: flex; gap: 6px; }
+button {
+background: var(--card-2);
+color: var(--text);
+border: 1px solid var(--border);
+padding: 8px 12px;
+border-radius: 10px;
+font-size: 0.82rem;
+font-weight: 600;
+cursor: pointer;
+}
+button.primary { background: linear-gradient(90deg, var(--accent), var(--blue)); border: none; }
+button.btn-start { background: rgba(16, 185, 129, 0.2); color: var(--green); border: 1px solid var(--green); }
+button.btn-stop { background: rgba(244, 80, 108, 0.2); color: var(--red); border: 1px solid var(--red); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button:active:not(:disabled) { transform: scale(0.97); }
+
+/* 3-Repo Tabs at Top */
+.tabs {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 8px;
+margin-bottom: 14px;
+position: sticky;
+top: 0;
+background: var(--bg);
+padding: 6px 0;
+z-index: 10;
+}
+.tab {
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 10px 6px;
+text-align: center;
+cursor: pointer;
+transition: all 0.2s;
+}
+.tab.active {
+background: linear-gradient(135deg, rgba(124, 92, 255, 0.25), rgba(59, 130, 246, 0.25));
+border-color: var(--accent);
+box-shadow: 0 0 0 1px var(--accent);
+}
+.tab-title {
+font-size: 0.78rem;
+font-weight: 700;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+.tab-dot {
+display: inline-block;
+width: 8px;
+height: 8px;
+border-radius: 50%;
+margin-right: 4px;
+background: var(--muted);
+}
+.dot-run { background: var(--yellow); box-shadow: 0 0 6px var(--yellow); }
+.dot-ok { background: var(--green); }
+.dot-fail { background: var(--red); }
+.tab-sub { font-size: 0.7rem; color: var(--muted); margin-top: 3px; }
+
+.toast {
+display: none;
+background: var(--card-2);
+border: 1px solid var(--blue);
+padding: 10px 12px;
+border-radius: 10px;
+margin-bottom: 12px;
+font-size: 0.82rem;
+}
+.toast.show { display: block; }
+
+.settings-panel {
+display: none;
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 14px;
+padding: 14px;
+margin-bottom: 14px;
+}
+.settings-panel.open { display: block; }
+.field { margin-bottom: 10px; }
+label { display: block; font-size: 0.76rem; color: var(--muted); margin-bottom: 4px; }
+input {
+width: 100%;
+padding: 9px 10px;
+border-radius: 8px;
+border: 1px solid var(--border);
+background: var(--bg);
+color: var(--text);
+font-size: 0.85rem;
+}
+
+.panel {
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: 16px;
+padding: 16px;
+display: flex;
+flex-direction: column;
+gap: 14px;
+}
+.panel-head {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 8px;
+}
+.repo-title { font-size: 1.05rem; font-weight: 700; word-break: break-all; }
+.repo-link { color: var(--blue); text-decoration: none; font-size: 0.78rem; }
+.badge {
+padding: 4px 10px;
+border-radius: 999px;
+font-size: 0.75rem;
+font-weight: 700;
+white-space: nowrap;
+}
+.b-run { background: rgba(245, 158, 11, 0.18); color: var(--yellow); border: 1px solid var(--yellow); }
+.b-ok { background: rgba(16, 185, 129, 0.18); color: var(--green); border: 1px solid var(--green); }
+.b-fail { background: rgba(244, 80, 108, 0.18); color: var(--red); border: 1px solid var(--red); }
+.b-idle { background: rgba(154, 163, 199, 0.15); color: var(--muted); border: 1px solid var(--border); }
+
+.action-bar { display: flex; gap: 8px; }
+.action-bar button { flex: 1; padding: 10px; font-size: 0.86rem; }
+
+.kpis {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;
+}
+.kpi {
+background: var(--card-2);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 10px 12px;
+}
+.kpi .k-lbl { font-size: 0.74rem; color: var(--muted); }
+.kpi .k-val { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+
+.progress-wrap { background: var(--bg); border-radius: 999px; height: 12px; overflow: hidden; }
+.progress-bar {
+height: 100%;
+background: linear-gradient(90deg, var(--accent), var(--green));
+transition: width 0.3s ease;
+}
+.meta-row {
+display: flex;
+justify-content: space-between;
+font-size: 0.8rem;
+color: var(--muted);
+margin-bottom: 5px;
+}
+.section-title {
+font-size: 0.85rem;
+font-weight: 700;
+color: var(--muted);
+border-top: 1px solid var(--border);
+padding-top: 12px;
+}
+.students-list {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+.st-item {
+background: var(--card-2);
+border: 1px solid var(--border);
+border-radius: 12px;
+padding: 10px 12px;
+font-size: 0.84rem;
+}
+.st-top { display: flex; justify-content: space-between; gap: 8px; font-weight: 700; }
+.st-stats { color: var(--muted); font-size: 0.77rem; margin-top: 4px; }
+.st-err { color: var(--red); font-size: 0.76rem; margin-top: 4px; word-break: break-word; }
+.err-box {
+background: rgba(244, 80, 108, 0.12);
+border: 1px solid var(--red);
+color: #ffb4c0;
+padding: 10px 12px;
+border-radius: 10px;
+font-size: 0.82rem;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div>
+<h1>Moodle Bot Panel</h1>
+<div class="sync-text" id="lastSync">Loading...</div>
+</div>
+<div class="top-btns">
+<button id="settingsBtn">⚙ Token</button>
+<button class="primary" id="refreshBtn">↻ Refresh</button>
+</div>
+</header>
+
+<div class="toast" id="toast"></div>
+
+<div class="settings-panel" id="settingsPanel">
+<div class="field">
+<label>GitHub Classic Token (repo + workflow)</label>
+<input id="ghToken" type="password" placeholder="ghp_xxxxxxxxxxxx" />
+</div>
+<div class="field">
+<label>Repo 1</label>
+<input id="repo1" />
+</div>
+<div class="field">
+<label>Repo 2</label>
+<input id="repo2" />
+</div>
+<div class="field">
+<label>Repo 3</label>
+<input id="repo3" />
+</div>
+<button class="primary" style="width:100%;" id="saveSettingsBtn">Save & Reload</button>
+</div>
+
+<!-- 3 Repository Tabs -->
+<div class="tabs" id="tabsBar"></div>
+
+<!-- Active Repository Details -->
+<div class="panel" id="activePanel">
+<div style="color:var(--muted);text-align:center;padding:24px 0;">Loading repository data...</div>
+</div>
+</div>
+
+<script>
+const DEFAULT_REPOS = [
+"bereket1643/Amhara-ollama-bot",
+"bereket1643/amhara-ollama-bot-fast",
+"bereket1643/Amhara-ollama-bot-fast-1"
+ ];
+
+let activeIdx = 0;
+let allData = [];
+
+function getConfig() {
+const saved = JSON.parse(localStorage.getItem("mb_tabs_cfg") || "null");
+return {
+repos: saved?.repos || DEFAULT_REPOS,
+token: saved?.token || ""
+};
+}
+
+function saveConfig(repos, token) {
+localStorage.setItem("mb_tabs_cfg", JSON.stringify({ repos, token }));
+}
+
+function showToast(msg) {
+const el = document.getElementById("toast");
+el.textContent = msg;
+el.classList.add("show");
+setTimeout(() => el.classList.remove("show"), 5000);
+}
+
+function timeAgo(iso) {
+if (!iso) return "—";
+const sec = Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 1000));
+if (sec < 60) return ${sec}s ago; if (sec &lt; 3600) return ``${Math.floor(sec / 60)}m ago;
+if (sec < 86400) return ${Math.floor(sec / 3600)}h ago; return ``${Math.floor(sec / 86400)}d ago;
+}
+
+async function fetchWithTimeout(url, options = {}, ms = 10000) {
+const ctrl = new AbortController();
+const t = setTimeout(() => ctrl.abort(), ms);
+try {
+return await fetch(url, { ...options, signal: ctrl.signal });
+} finally {
+clearTimeout(t);
+}
+}
+
+function apiHeaders(token) {
+const h = { "Accept": "application/vnd.github+json" };
+if (token) h["Authorization"] = Bearer ${token}`;
+return h;
+}
+
+async function fetchRepoData(repo, token) {
+const headers = apiHeaders(token);
+let runInfo = null;
+let statusJson = null;
+let workflowId = null;
+let error = "";
+
+try {
+const r = await fetchWithTimeout(https://api.github.com/repos/${repo}/actions/runs?per_page=1, { headers }); if (r.ok) { const d = await r.json(); runInfo = d.workflow_runs?.[0] || null; if (runInfo) workflowId = runInfo.workflow_id; } else if (r.status === 404) { error = "Repo not found or Private — add your GitHub Token in ⚙ Token."; } else if (r.status === 403) { error = "GitHub API rate limit — add your GitHub Token in ⚙ Token."; } else { error =GitHub API error (HTTP latex
+{r.status})`; } } catch (e) { error = e.name === "AbortError" ? "Connection timed out (check internet)." : `Network error: 
+
+{e.message}`;
+}
+
+try {
+if (token) {
+const sr = await fetchWithTimeout(https://api.github.com/repos/${repo}/contents/status.json, { headers }); if (sr.ok) { const sd = await sr.json(); if (sd.content) statusJson = JSON.parse(atob(sd.content.replace(/\n/g, ""))); } } else { const sr = await fetchWithTimeout(https://raw.githubusercontent.com/${repo}/main/status.json?t=${Date.now()}`);
+if (sr.ok) statusJson = await sr.json();
+}
+} catch (_) {}
+
+return { repo, runInfo, workflowId, statusJson, error };
+}
+
+async function triggerRepo(repo, workflowId) {
+const { token } = getConfig();
+if (!token) {
+document.getElementById("settingsPanel").classList.add("open");
+showToast("⚠ መጀመሪያ ⚙ Token ውስጥ GitHub Token አስገባ።");
+return;
+}
+const headers = { ...apiHeaders(token), "Content-Type": "application/json" };
+let wfId = workflowId;
+if (!wfId) {
+const wr = await fetchWithTimeout(https://api.github.com/repos/${repo}/actions/workflows, { headers }); if (wr.ok) { const wd = await wr.json(); wfId = wd.workflows?.[0]?.id; } } if (!wfId) return showToast(❌ No workflow found in {repo}/actions/workflows/latex
+{wfId}/dispatches`, { method: "POST", headers, body: JSON.stringify({ ref: "main" }) }); if (res.status === 204) { showToast(`✅ 
+
+{repo.split("/")[1]} ተጀምሯል! በ4 ሰከንድ ውስጥ ይታደሳል...); setTimeout(loadAll, 4000); } else { showToast(❌ Failed (HTTP ${res.status}));
+}
+}
+
+async function stopRepo(repo, runId) {
+const { token } = getConfig();
+if (!token) {
+document.getElementById("settingsPanel").classList.add("open");
+showToast("⚠ መጀመሪያ ⚙ Token ውስጥ GitHub Token አስገባ።");
+return;
+}
+if (!runId) return;
+const res = await fetchWithTimeout(https://api.github.com/repos/${repo}/actions/runs/latex
+{runId}/cancel`, { method: "POST", headers: apiHeaders(token) }); if (res.status === 202) { showToast(`⏹ 
+
+{repo.split("/")[1]} እንዲቆም ታዟል!); setTimeout(loadAll, 4000); } else { showToast(❌ Stop failed (HTTP ${res.status}));
+}
+}
+
+function selectTab(idx) {
+activeIdx = idx;
+renderUI();
+}
+
+function renderUI() {
+// 1. Render Top 3 Tabs
+document.getElementById("tabsBar").innerHTML = allData.map((d, i) => {
+const name = (d.repo.split("/")[1] || d.repo).replace(/^amhara-ollama-/i, "");
+const isRun = d.runInfo?.status === "in_progress" || d.runInfo?.status === "queued";
+let dotClass = "";
+if (isRun) dotClass = "dot-run";
+else if (d.runInfo?.conclusion === "success") dotClass = "dot-ok";
+else if (d.runInfo?.conclusion === "failure") dotClass = "dot-fail";
+
+const done = d.statusJson?.completedStudents || 0;
+const total = d.statusJson?.totalStudents || 0;
+return &lt;div class="tab${i === activeIdx ? "active" : ""}" onclick="selectTab({dotClass}"></span>{done}/${total} students&lt;/div&gt; &lt;/div&gt;;
+}).join("");
+
+// 2. Render Selected Repo Panel
+const d = allData[activeIdx];
+if (!d) return;
+const { repo, runInfo, workflowId, statusJson, error } = d;
+const isRun = runInfo?.status === "in_progress" || runInfo?.status === "queued";
+
+let badgeHtml = <span class="badge b-idle"&gt;Idle&lt;/span>;
+if (isRun) badgeHtml = <span class="badge b-run"&gt;● Running&lt;/span>;
+else if (runInfo?.conclusion === "success") badgeHtml = <span class="badge b-ok"&gt;✓ Success&lt;/span>;
+else if (runInfo?.conclusion === "failure") badgeHtml = <span class="badge b-fail"&gt;✕ Failed&lt;/span>;
+else if (runInfo?.conclusion === "cancelled") badgeHtml = <span class="badge b-idle"&gt;Cancelled&lt;/span>;
+
+const done = statusJson?.completedStudents || 0;
+const total = statusJson?.totalStudents || 0;
+const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+const results = Array.isArray(statusJson?.results) ? statusJson.results : [];
+const notesSum = results.reduce((a, r) => a + (r.notesDone || 0), 0);
+const quizSum = results.reduce((a, r) => a + (r.quizzesDone || 0), 0);
+
+const studentsHtml = results.length
+? results.slice().reverse().map((r, idx) => &lt;div class="st-item"&gt; &lt;div class="st-top"&gt; &lt;span&gt;${r.ok ? "✅" : "❌"} {r.durationSec || 0}s</span>
+</div>
+<div class="st-stats">Notes: <b>{r.quizzesDone || 0}</b> • Cache hits: <b>{r.error ? <div class="st-err"&gt;${r.error}</div>: ""} &lt;/div&gt;).join("")
+: <div style="color:var(--muted);font-size:0.84rem;padding:8px 0;"&gt;ምንም የ &lt;code&gt;status.json&lt;/code&gt; መረጃ አልተገኘም።&lt;/div>;
+
+document.getElementById("activePanel").innerHTML = &lt;div class="panel-head"&gt; &lt;div&gt; &lt;div class="repo-title"&gt;${repo.split("/")[1] || repo}</div>
+<a class="repo-link" href="https://github.com/{badgeHtml}
+</div>
+
+latex
+{error ? `<div class="err-box"&gt;⚠ 
+
+{error}</div>` : ""}
+
+<div class="action-bar">
+<button class="btn-start" onclick="triggerRepo('{workflowId || "null"})" {repo}', {!isRun ? "disabled" : ""}>⏹ Stop Bot</button>
+</div>
+
+<div>
+<div class="meta-row">
+<span>Progress: <b>{total}</b> students ({timeAgo(statusJson?.updatedAt || runInfo?.updated_at)}</b></span>
+</div>
+<div class="progress-wrap"><div class="progress-bar" style="width:$`{pct}%"></div></div>
+</div>
+
+<div class="kpis">
+<div class="kpi"><div class="k-lbl">Students Done</div><div class="k-val">${done} / ${total}</div></div>
+<div class="kpi"><div class="k-lbl">Cache Size</div><div class="k-val">${statusJson?.cacheSize || 0}&lt;/div&gt;&lt;/div&gt; &lt;div class="kpi"&gt;&lt;div class="k-lbl"&gt;Notes Done&lt;/div&gt;&lt;div class="k-val"&gt;${notesSum}</div></div>
+<div class="kpi"><div class="k-lbl">Quizzes Done</div><div class="k-val">`${quizSum}</div></div>
+</div>
+
+<div class="section-title">Students List ({studentsHtml}</div>
+`;
+}
+
+async function loadAll() {
+const cfg = getConfig();
+document.getElementById("lastSync").textContent = "Refreshing...";
+allData = await Promise.all(cfg.repos.filter(Boolean).map((r) => fetchRepoData(r.trim(), cfg.token)));
+renderUI();
+document.getElementById("lastSync").textContent = Updated: ${new Date().toLocaleTimeString()};
+}
+
+function initSettings() {
+const cfg = getConfig();
+document.getElementById("repo1").value = cfg.repos[0] || "";
+document.getElementById("repo2").value = cfg.repos[1] || "";
+document.getElementById("repo3").value = cfg.repos[2] || "";
+document.getElementById("ghToken").value = cfg.token || "";
+}
+
+document.getElementById("settingsBtn").onclick = () => {
+document.getElementById("settingsPanel").classList.toggle("open");
+};
+document.getElementById("saveSettingsBtn").onclick = () => {
+const repos = [
+document.getElementById("repo1").value.trim(),
+document.getElementById("repo2").value.trim(),
+document.getElementById("repo3").value.trim()
+ ];
+const token = document.getElementById("ghToken").value.trim();
+saveConfig(repos, token);
+document.getElementById("settingsPanel").classList.remove("open");
+loadAll();
+};
+document.getElementById("refreshBtn").onclick = loadAll;
+
+initSettings();
+loadAll();
+setInterval(loadAll, 30000);
+</script>
+</body>
+</html>
