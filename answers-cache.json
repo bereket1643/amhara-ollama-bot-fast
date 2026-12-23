@@ -1402,5 +1402,1694 @@
   },
   "mcq2|what is the main purpose of an ide?|design graphics||store files||translate languages||write, run, and debug code": {
     "ans": "Write, run, and debug code"
+  },
+  "mcq2|device drivers are small programs that allow the operating system to communicate with hardware.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|displayport and hdmi can both carry video and audio signals.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|troubleshooting often begins by checking simple issues like power, cables, and connections.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|troubleshooting usually starts by checking simple things like cables, power, and connections.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|usb-c is only used for charging and cannot transmit video or data.|false||true": {
+    "ans": "TRUE"
+  },
+  "mcq2|what does configuring power management settings on a device mainly help with?|enhancing screen resolution||improving battery life and energy efficiency||increasing internet speed||reducing storage space": {
+    "ans": "Improving battery life and energy efficiency"
+  },
+  "mcq2|what information is usually required to connect a device to a wi-fi network?|device serial number||ip address and mac address||network name (ssid) and password||operating system version": {
+    "ans": "Network name (SSID) and password"
+  },
+  "mcq2|what is the purpose of the initial setup wizard on a new device?|to check for viruses||to configure basic settings like language, accounts, and wi-fi||to install games||to test device speed": {
+    "ans": "To configure basic settings like language, accounts, and Wi-Fi"
+  },
+  "mcq2|which connector is an older analog standard for connecting monitors?|displayport||hdmi||usb-c||vga": {
+    "ans": "VGA"
+  },
+  "mcq2|which port is most commonly used today to connect a pc to a modern monitor?|hdmi||ps/2||serial||vga": {
+    "ans": "HDMI"
+  },
+  "mcq2|a backup is best described as:|a system update process||copy of files stored separately for recovery purposes||file conversion method||temporary storage": {
+    "ans": "Copy of files stored separately for recovery purposes"
+  },
+  "mcq2|cloud storage allows users to:|delete local backups automatically||save, access, and share files online||store files only on one computer||work offline without synchronization": {
+    "ans": "Save, access, and share files online"
+  },
+  "mcq2|compressing files before sending them via email helps because:|it adds more details to the document||it blocks malware||it increases the number of attachments||it reduces total attachment size": {
+    "ans": "It reduces total attachment size"
+  },
+  "mcq2|converting a file to a universal format helps to:|encrypt content||ensure it opens on different operating systems||make the file larger||restrict sharing": {
+    "ans": "Ensure it opens on different operating systems"
+  },
+  "mcq2|file conversion is the process of:|changing a file from one format to another||changing a file’s location||copying files between devices||renaming a file for sharing": {
+    "ans": "Changing a file from one format to another"
+  },
+  "mcq2|storing important data both locally and online is called:|automatic compression||hybrid backup||manual backup||remote access": {
+    "ans": "Hybrid backup"
+  },
+  "mcq2|the “public” folder in windows is used for:|private file storage only||sharing files with other users or computers||software installation||system files": {
+    "ans": "Sharing files with other users or computers"
+  },
+  "mcq2|the advantage of using 7-zip over winrar is that it:|doesn’t support zip files||is open-source and free||reduces image quality||works only online": {
+    "ans": "Is open-source and free"
+  },
+  "mcq2|the best way to prevent data loss from hardware failure is to:|avoid connecting to a network||convert all files to pdf||delete unused files||perform regular backups to external or cloud storage": {
+    "ans": "Perform regular backups to external or cloud storage"
+  },
+  "mcq2|the main advantage of using cloud-based file storage is:|files are available anywhere with internet||files are deleted after upload||files can only be viewed offline||files can’t be shared": {
+    "ans": "Files are available anywhere with internet"
+  },
+  "mcq2|the shortcut ctrl + c and ctrl + v helps in:|compressing files||copying and pasting files for backup||deleting files||encrypting data": {
+    "ans": "Copying and pasting files for backup"
+  },
+  "mcq2|the term synchronization in cloud storage means:|compressing data for transport||deleting old versions of files||disconnecting from the internet||matching and updating files across multiple devices automatically": {
+    "ans": "Matching and updating files across multiple devices automatically"
+  },
+  "mcq2|to compress files in windows using built-in features, you should:|change file extensions manually||copy and paste into another folder||delete old files||right-click → send to → compressed (zipped) folder": {
+    "ans": "Right-click → Send to → Compressed (zipped) folder"
+  },
+  "mcq2|what does the term cross-platform compatibility mean?|files are stored locally only||files can be converted without internet||files can be opened on different devices or software systems||files can be viewed only on one device": {
+    "ans": "Files can be opened on different devices or software systems"
+  },
+  "mcq2|what is lossless compression?|compression only for images||compression that loses some data permanently||compression that preserves all original data||compression used only in videos": {
+    "ans": "Compression that preserves all original data"
+  },
+  "mcq2|what is the main difference between zip and rar formats?|rar files are unopenable||rar has higher compression efficiency but needs special software||zip can’t compress text files||zip requires paid software only": {
+    "ans": "RAR has higher compression efficiency but needs special software"
+  },
+  "mcq2|what is the main goal of file compression?|convert files between formats||delete unnecessary files||protect files from viruses||reduce file size for easier storage and transfer": {
+    "ans": "Reduce file size for easier storage and transfer"
+  },
+  "mcq2|what is the major risk of using online converters?|data privacy and security issues||long installation process||poor video quality||slower internet speed": {
+    "ans": "Data privacy and security issues"
+  },
+  "mcq2|when a compressed file is extracted, the original data:|becomes corrupted||is deleted permanently||is restored to its usable form||remains hidden": {
+    "ans": "Is restored to its usable form"
+  },
+  "mcq2|which built-in application can convert word files to pdf?|excel||notepad||paint||word 2013 or later": {
+    "ans": "Word 2013 or later"
+  },
+  "mcq2|which of the following best defines a local area network (lan)?|a mobile hotspot network||a network connecting computers globally||a network within a limited area like a school or office||a type of cloud storage": {
+    "ans": "A network within a limited area like a school or office"
+  },
+  "mcq2|which of the following is a good practice in managing cloud storage?|avoid updating backups regularly||organize files into folders and enable two-factor authentication||share all files publicly||use weak passwords for easy access": {
+    "ans": "Organize files into folders and enable two-factor authentication"
+  },
+  "mcq2|which of the following is a lossy compression example?|7z||gzip||mp3||zip": {
+    "ans": "MP3"
+  },
+  "mcq2|which of the following is an example of file conversion?|changing a word file (.docx) to pdf (.pdf)||compressing a folder into zip||copying a file from c drive to d drive||renaming a file extension manually": {
+    "ans": "Changing a Word file (.docx) to PDF (.pdf)"
+  },
+  "mcq2|which of the following is not a compression format?|7z||docx||rar||zip": {
+    "ans": "DOCX"
+  },
+  "mcq2|which of the following statements about decompression is true?|it deletes unwanted files permanently||it makes files smaller||it renames the file extension||it restores compressed files to their original state": {
+    "ans": "It restores compressed files to their original state"
+  },
+  "mcq2|which of the following statements about file conversion is incorrect?|it always increases file size||it can be done online or offline||it changes the file’s structure||it may affect quality depending on format": {
+    "ans": "It always increases file size"
+  },
+  "mcq2|which of these compression formats is most common on windows systems?|.gz||.iso||.rar||.zip": {
+    "ans": ".zip"
+  },
+  "mcq2|which of these formats supports lossless compression?|jpeg||mp3||mp4||zip": {
+    "ans": "ZIP"
+  },
+  "mcq2|why is file conversion important in digital literacy?|it deletes unused files automatically||it enables compatibility and accessibility across devices||it helps install new software||it increases internet speed": {
+    "ans": "It enables compatibility and accessibility across devices"
+  },
+  "mcq2|which of the following is a key reflection question for content promotion?|did i export the file?||how many fonts did i use?||what resolution did i use?||which platforms worked best for reaching the audience?": {
+    "ans": "Which platforms worked best for reaching the audience?"
+  },
+  "mcq2|what is the purpose of adding captions to videos?|to add background music||to ensure accessibility||to make the video longer||to remove audio": {
+    "ans": "To ensure accessibility"
+  },
+  "mcq2|which feature of canva helps enhance an image visually?|file sorting||filters and effects||text formatting||voice recording": {
+    "ans": "Filters and effects"
+  },
+  "mcq2|which tool can be used to combine multiple media types?|audacity||canva||google docs||microsoft word": {
+    "ans": "Canva"
+  },
+  "mcq2|which step comes after merging media for final project?|add a filter||choose font style||export and publish||record audio": {
+    "ans": "Export and publish"
+  },
+  "mcq2|which tool would you use to create a visual poster?|audacity||canva||clipchamp||google docs": {
+    "ans": "Canva"
+  },
+  "mcq2|why is it important to check copyright before using digital content?|to avoid legal and ethical issues||to change font||to increase file size||to make content shorter": {
+    "ans": "To avoid legal and ethical issues"
+  },
+  "mcq2|which digital content principle ensures that your content matches audience interests?|clarity||consistency||engagement||relevance": {
+    "ans": "Relevance"
+  },
+  "mcq2|distribution and promotion increase the reach of digital content.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which platform allows collaborative document editing in real-time?|audacity||canva||clipchamp||google docs": {
+    "ans": "Google Docs"
+  },
+  "mcq2|which of the following is not a common publishing platform?|instagram||microsoft word||moodle||youtube": {
+    "ans": "Microsoft Word"
+  },
+  "mcq2|integrating content reduces the need for planning.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the main purpose of a license?|to allow others to use a work under certain conditions||to delete old content||to hide ownership||to increase file size": {
+    "ans": "To allow others to use a work under certain conditions"
+  },
+  "mcq2|which step ensures proper credit is given to media sources?|attribution and citations||designing layout||exporting||merging media": {
+    "ans": "Attribution and citations"
+  },
+  "mcq2|which of the following is public domain?|cc by-nc image||creative work with copyright||facts and numbers with no copyright||software under proprietary license": {
+    "ans": "Facts and numbers with no copyright"
+  },
+  "mcq2|why should you adapt content for different platforms before distribution?|to avoid copyright||to hide watermarks||to increase file size||to match platform size and style": {
+    "ans": "To match platform size and style"
+  },
+  "mcq2|which is a proper way to credit a creative commons image?|link only||name of creator, source, license||name only||no credit needed": {
+    "ans": "Name of creator, source, license"
+  },
+  "mcq2|which principle ensures that text, images, and audio are organized for easy understanding and readability?|accessibility||clarity||engagement||relevance": {
+    "ans": "Clarity"
+  },
+  "mcq2|which tool is used to record and edit audio content?|audacity||canva||clipchamp||google docs": {
+    "ans": "Audacity"
+  },
+  "mcq2|which is an optional element when publishing on youtube?|tags and playlist||title||video file||visibility": {
+    "ans": "Visibility"
+  },
+  "mcq2|what is the primary purpose of text-based digital content?|to decorate a website||to entertain only||to inform or educate||to track user behavior": {
+    "ans": "To inform or educate"
+  },
+  "mcq2|which of the following best describes interactive media?|audio podcasts||images with captions||quizzes and simulations||text-based articles": {
+    "ans": "Quizzes and simulations"
+  },
+  "mcq2|which of the following is not a common format of digital content?|audio||sculpture||text||video": {
+    "ans": "Sculpture"
+  },
+  "mcq2|which license allows modification of the work but requires the same license on new work?|cc by||cc by-nc||cc by-nd||cc by-sa": {
+    "ans": "CC BY-SA"
+  },
+  "mcq2|which is not a distribution channel?|email newsletter||facebook||whatsapp||word document saved locally": {
+    "ans": "Facebook"
+  },
+  "mcq2|which of the following is not a key step in creating digital content?|editing||planning||researching||sleeping": {
+    "ans": "Editing"
+  },
+  "mcq2|why is timing important in promoting content?|to apply filters||to avoid editing||to reach the audience when most active||to reduce file size": {
+    "ans": "To reach the audience when most active"
+  },
+  "mcq2|editing content improves clarity and engagement.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which step is first when integrating content?|add citations||merge media||publish||select and gather sources": {
+    "ans": "Select and gather sources"
+  },
+  "mcq2|you must always pay for using images online.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|the main purpose of account management is to:|block internet connections||share passwords easily||speed up devices||track user access and protect data": {
+    "ans": "Track user access and protect data"
+  },
+  "mcq2|when should passwords be updated?|never||only when installing new software||regularly or after a suspected breach||when the computer slows down": {
+    "ans": "Regularly or after a suspected breach"
+  },
+  "mcq2|inspect document removes hidden personal details from files.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|a phishing attack usually aims to:|provide free antivirus||repair hardware||trick users into revealing personal information||update browsers": {
+    "ans": "Trick users into revealing personal information"
+  },
+  "mcq2|vpn support in firewalls helps to:|block remote access||disable users||enable secure encrypted connections||share passwords": {
+    "ans": "Enable secure encrypted connections"
+  },
+  "mcq2|secure practices mainly aim to:|change system colors||disable backups||increase document size||protect data and privacy in software use": {
+    "ans": "Protect data and privacy in software use"
+  },
+  "mcq2|in onedrive or sharepoint, sharing permissions can be set to:|delete, print, or copy||hide, encrypt, or download||move, rename, or merge||view, edit, or share": {
+    "ans": "View, Edit, or Share"
+  },
+  "mcq2|encryption converts data into a secure unreadable format.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|device privacy manages permissions for camera and location access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|“view only” permissions allow users to:|change access levels||download and rename files||edit and delete files||view but not edit or share files": {
+    "ans": "View but not edit or share files"
+  },
+  "mcq2|password-protecting files means:|anyone can access the file||it deletes automatically||only users with a password can open or modify it||the file becomes public": {
+    "ans": "Only users with a password can open or modify it"
+  },
+  "mcq2|multi-factor authentication uses only one factor — a password.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|password managers help users by:|hiding files||removing all passwords||saving and organizing passwords securely||sharing passwords publicly": {
+    "ans": "Saving and organizing passwords securely"
+  },
+  "mcq2|file-level privacy means controlling who can access your entire system.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|the risk of ignoring privacy settings includes:|automatic updates||data breaches and identity theft||faster system performance||increased storage": {
+    "ans": "Data breaches and identity theft"
+  },
+  "mcq2|which option helps limit malicious macros?|disable all macros||disable macros from untrusted sources||enable all macros||install more add-ins": {
+    "ans": "Disable all macros"
+  },
+  "mcq2|a document’s metadata may contain:|author name and editing history||file encryption keys||images and fonts||passwords": {
+    "ans": "File encryption keys"
+  },
+  "mcq2|what type of privacy controls app access to camera or location?|account privacy||collaboration privacy||device privacy||file-level privacy": {
+    "ans": "Device Privacy"
+  },
+  "mcq2|password managers can help generate strong passwords.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|ddos attacks aim to overload systems and make them unavailable.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|a digital threat refers to:|a danger that targets systems or data||a password generator||a software update||a website feature": {
+    "ans": "A danger that targets systems or data"
+  },
+  "mcq2|privacy settings help users:|control who can see their data||disable account access||remove passwords||share files automatically": {
+    "ans": "Control who can see their data"
+  },
+  "mcq2|secure practices are unnecessary for personal data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which tool detects suspicious network activities?|ids/ips||paint||presentation software||word processor": {
+    "ans": "IDS/IPS"
+  },
+  "mcq2|the safest way to close an unused account is to:|backup data, then permanently delete the account||keep the account active||post a farewell message||share login credentials": {
+    "ans": "Backup data, then permanently delete the account"
+  },
+  "mcq2|a zero-day exploit targets:|encrypted networks||old software||unknown software vulnerabilities||updated applications": {
+    "ans": "Unknown software vulnerabilities"
+  },
+  "mcq2|sql injection attacks occur in databases and web apps.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|a firewall protects against unauthorized network access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following best defines account management?|creating and maintaining secure user accounts||designing websites||installing new software||managing online games": {
+    "ans": "Creating and maintaining secure user accounts"
+  },
+  "mcq2|the “wf.msc” command opens:|device manager||file explorer||firewall advanced settings||network adapter settings": {
+    "ans": "Firewall advanced settings"
+  },
+  "mcq2|slow internet speeds can be caused by router or network issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is a preventive practice to avoid network and application problems?|avoid using wi-fi entirely||only use one device for everything||regularly update software, clear cache, and maintain storage||turn off the device for one week": {
+    "ans": "Regularly update software, clear cache, and maintain storage"
+  },
+  "mcq2|updating drivers can resolve blue screen errors caused by incompatibility.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|checking physical connections is an important first step in troubleshooting.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|system restore or backups help recover from recent software changes.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|an application keeps crashing on a smartphone. what should you try first?|change the wi-fi password||disable all network connections||reinstall the operating system||update or restart the application": {
+    "ans": "Update or restart the application"
+  },
+  "mcq2|router overheating can cause frequent network disconnections.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|wi-fi authentication errors are usually caused by incorrect credentials.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|why is it important to update device firmware and applications regularly?|to delete old files automatically||to improve compatibility and fix bugs||to make the device look new||to slow down performance": {
+    "ans": "To improve compatibility and fix bugs"
+  },
+  "mcq2|updating both software and network devices improves system reliability.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what should you do if pop-ups or strange apps appear unexpectedly?|disable wi-fi permanently||ignore them||restart device without scanning||run antivirus/antimalware scan and uninstall unknown apps": {
+    "ans": "Run antivirus/antimalware scan and uninstall unknown apps"
+  },
+  "mcq2|blue screen errors are never caused by driver issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|using official sources for software updates reduces malware risk.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|frequent disconnections are always due to isp outages.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|software incompatibility may occur after os updates.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|if a wi-fi connection keeps dropping, what is a common solution?|clear browser history||delete all apps||restart the router and device||turn off device completely": {
+    "ans": "Restart the router and device"
+  },
+  "mcq2|resetting settings to default can fix misconfigured apps.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which action helps resolve ip address conflicts on a computer?|block the device from wi-fi||clear the application cache||restart the router||uninstall the operating system": {
+    "ans": "Restart the router"
+  },
+  "mcq2|restarting a device can sometimes resolve temporary software issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|network adapter problems can cause connectivity issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|network misconfigurations may prevent devices from connecting to the internet.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|updating firmware helps improve device stability and security.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|corrupted files may prevent apps from opening.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|router firmware updates can improve connectivity.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|frequent software crashes can be caused by corrupted system files.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what are common causes of frequent crashes or blue screen errors?|low storage only||outdated drivers or incompatible software||slow internet connection||using antivirus software": {
+    "ans": "Outdated drivers or incompatible software"
+  },
+  "mcq2|running antivirus or antimalware scans can help remove unwanted software.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|compatibility issues may cause apps not to function properly.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|clearing unnecessary apps and processes can improve device speed.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|regular maintenance of software and network settings helps prevent problems.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which process submits your code for review before merging?|pull request||push||reboot||render": {
+    "ans": "Pull Request"
+  },
+  "mcq2|open-source software is:|always offline||always paid||free to use, modify, and share||sold only by big companies": {
+    "ans": "Free to use, modify, and share"
+  },
+  "mcq2|which browser is open-source?|chrome||edge||firefox||safari": {
+    "ans": "Firefox"
+  },
+  "mcq2|which sdlc phase involves gathering detailed requirements?|analysis||deployment||planning||testing": {
+    "ans": "Analysis"
+  },
+  "mcq2|which of the following is an example of a development environment?|firewall||printer||usb drive||visual studio code": {
+    "ans": "Visual Studio Code"
+  },
+  "mcq2|one advantage of collaborative development is:|multiple developers can work without overwriting code||no need for communication||only one person edits the project||work is never shared": {
+    "ans": "Multiple developers can work without overwriting code"
+  },
+  "mcq2|version control is used to:|control internet speed||delete all code||slow down development||track and manage changes to code": {
+    "ans": "Track and manage changes to code"
+  },
+  "mcq2|which type of developer creates the user interface?|back-end developer||database admin||front-end developer||network engineer": {
+    "ans": "Front-end developer"
+  },
+  "mcq2|which sdlc method focuses on reducing waste?|lean||scrum||spiral||waterfall": {
+    "ans": "Lean"
+  },
+  "mcq2|which type of software helps users perform specific tasks like editing documents?|application software||embedded software||firmware||system software": {
+    "ans": "Application software"
+  },
+  "mcq2|which soft skill helps developers generate innovative solutions?|avoiding teamwork||creativity||laziness||shutting down ideas": {
+    "ans": "Creativity"
+  },
+  "mcq2|which platform integrates devops features?|facebook||gitlab||ms word||vlc": {
+    "ans": "GitLab"
+  },
+  "mcq2|which sdlc phase includes writing the actual code?|analysis||implementation||maintenance||planning": {
+    "ans": "Implementation"
+  },
+  "mcq2|who develops software through the sdlc?|bank employees||only gamers||only hardware technicians||programmers, developers, and software engineers": {
+    "ans": "Programmers, developers, and software engineers"
+  },
+  "mcq2|a programming environment is:|a room for interviews||a set of tools used to write and run programs||a storage device||a type of hardware": {
+    "ans": "A set of tools used to write and run programs"
+  },
+  "mcq2|which sdlc activity continues after deployment?|analysis||coding||maintenance||planning": {
+    "ans": "Maintenance"
+  },
+  "mcq2|which environment allows coding without installation?|binary mode||cloud-based environment||offline only||textbook environment": {
+    "ans": "Cloud-based environment"
+  },
+  "mcq2|which is an example of a cloud-based coding environment?|chrome offline page||file explorer||github codespaces||ms paint": {
+    "ans": "GitHub Codespaces"
+  },
+  "mcq2|which tool supports code version history and branching?|calculator||clipboard||git||notebook": {
+    "ans": "Git"
+  },
+  "mcq2|which of the following is a programming skill?|cooking||debugging||driving||singing": {
+    "ans": "Debugging"
+  },
+  "mcq2|which command downloads a git repository to a computer?|git clone||git code||git open||git send": {
+    "ans": "git clone"
+  },
+  "mcq2|a developer who works on both front and back end is a:|front-end developer||full-stack developer||hardware engineer||tester": {
+    "ans": "Full-stack developer"
+  },
+  "mcq2|which approach combines development and operations for continuous delivery?|devops||linear model||spiral||waterfall": {
+    "ans": "DevOps"
+  },
+  "mcq2|what is the main goal of software development?|to confuse users||to install more hardware||to make computers slower||to meet user needs and business objectives": {
+    "ans": "To meet user needs and business objectives"
+  },
+  "mcq2|which sdlc method is sequential and step-by-step?|agile||devops||scrum||waterfall": {
+    "ans": "Waterfall"
+  },
+  "mcq2|what is the main purpose of version control systems?|to block network attacks||to design hardware components||to increase computer speed||to track and manage changes in code": {
+    "ans": "To track and manage changes in code"
+  },
+  "mcq2|which example describes embedded software?|a mobile game||a text editor||a website||software for washing machines": {
+    "ans": "Software for washing machines"
+  },
+  "mcq2|which skill helps break down complex programming problems?|ignoring the issue||memorization only||problem-solving||running away": {
+    "ans": "Problem-solving"
+  },
+  "mcq2|which method promotes iterative development with user feedback?|agile||lean||none||waterfall": {
+    "ans": "Agile"
+  },
+  "mcq2|which tool represents algorithms visually?|flowchart||map||painting||song": {
+    "ans": "Flowchart"
+  },
+  "mcq2|a document theme consists of three main components—theme colors, theme fonts, and theme effects.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|footnotes and endnotes are used to:|add supplemental information||adjust spacing||create summaries||edit citations": {
+    "ans": "Add supplemental information"
+  },
+  "mcq2|how do you use the compare documents feature in word?|compare changes between two versions of a document||edit text automatically||remove all formatting||view multiple documents side-by-side": {
+    "ans": "Compare changes between two versions of a document"
+  },
+  "mcq2|the purpose of using styles in word is to:|change document margins||control printing layout||ensure consistency in formatting||insert images and shapes": {
+    "ans": "Ensure consistency in formatting"
+  },
+  "mcq2|what feature in ms word helps you automatically correct common spelling mistakes?|autocorrect||grammar check||thesaurus||word count": {
+    "ans": "AutoCorrect"
+  },
+  "mcq2|what is ms word mail merge?|a feature that merges different file formats into one||a feature to combine multiple word documents into one||a feature used to create mailing labels, envelopes, and form letters||a feature used to send personalized emails to a group": {
+    "ans": "A feature used to send personalized emails to a group"
+  },
+  "mcq2|what is the “thesaurus” feature in word used for?|change document themes||highlight text automatically||insert text boxes||provide synonyms and antonyms for words": {
+    "ans": "Provide synonyms and antonyms for words"
+  },
+  "mcq2|which option is used to skip numbering on the first page?|different first page||hide page number||remove footer||remove header": {
+    "ans": "Hide Page Number"
+  },
+  "mcq2|which tab is used to apply or customize a theme?|design||insert||layout||references": {
+    "ans": "Design"
+  },
+  "mcq2|which tab is used to insert citations and bibliographies?|insert||layout||references||review": {
+    "ans": "References"
+  },
+  "mcq2|accounts provide a unique identity for each user, helping the system track activities and manage access rights.|both||false||neither||true": {
+    "ans": "False"
+  },
+  "mcq2|monitoring account activity for suspicious logins is part of account maintenance.|false||not required||optional||true": {
+    "ans": "True"
+  },
+  "mcq2|recovery options such as email and phone numbers should be updated only once when creating the account and never changed.|false||not necessary||sometimes||true": {
+    "ans": "False"
+  },
+  "mcq2|what does multi-factor authentication (mfa) primarily do?|adds extra verification layers to protect access||changes passwords automatically||deletes unused accounts automatically||tracks user online activity": {
+    "ans": "Adds extra verification layers to protect access"
+  },
+  "mcq2|what is the main purpose of account management in digital systems?|to create, secure, maintain, and optimize user accounts||to delete old files||to install applications||to upgrade hardware": {
+    "ans": "To create, secure, maintain, and optimize user accounts"
+  },
+  "mcq2|what should you do before closing an account?|backup important data||delete it immediately without backup||ignore security settings||share the password with others": {
+    "ans": "Backup important data"
+  },
+  "mcq2|which account type typically has full control over system settings and user permissions?|administrative account||personal account||shared account||workplace account": {
+    "ans": "Administrative account"
+  },
+  "mcq2|which factor is not part of mfa?|something you are||something you have||something you know||something you purchase": {
+    "ans": "Something you have"
+  },
+  "mcq2|which of the following is a best practice for personal account management?|avoid updates||share passwords with colleagues||use strong & unique passwords and enable mfa||use the same password for all accounts": {
+    "ans": "Use strong & unique passwords and enable MFA"
+  },
+  "mcq2|which type of account is designed for multiple authorized users to collaborate?|administrative account||personal account||shared account||workplace account": {
+    "ans": "Shared account"
+  },
+  "mcq2|if wi-fi is not connecting due to incorrect ip configuration, which action is recommended?|delete all saved wi-fi networks||disable the antivirus||forget the network and reconnect with the correct password||restart the computer without changing settings": {
+    "ans": "Forget the network and reconnect with the correct password"
+  },
+  "mcq2|keeping software updated and avoiding apps from untrusted sources are best practices to prevent software issues.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|reinstalling software is only necessary for hardware issues, not software problems.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|running antivirus or antimalware scans helps to resolve software issues caused by malware infections.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what is a common cause of update failures for apps or the os?|disabled keyboard shortcuts||excessive battery usage||low monitor resolution||network issues, insufficient storage, corrupted update files": {
+    "ans": "Network issues, insufficient storage, corrupted update files"
+  },
+  "mcq2|what is the first step in troubleshooting a software issue?|call technical support immediately||format the storage drive||identify and define the problem||reinstall the operating system": {
+    "ans": "Identify and define the problem"
+  },
+  "mcq2|which method can fix an unresponsive application like microsoft word?|delete the system registry||disable the firewall||end task in task manager and restart the app||remove all user accounts": {
+    "ans": "End Task in Task Manager and restart the app"
+  },
+  "mcq2|which of the following can cause an application to freeze or crash?|enabled autosave||external monitor connected||high cpu performance||software bugs, low ram, corrupted files": {
+    "ans": "Software bugs, low RAM, corrupted files"
+  },
+  "mcq2|which of the following is a common symptom of software-related performance problems?|battery draining quickly||printer not connecting||slow startup and sluggish operation||wi-fi signals dropping": {
+    "ans": "Slow startup and sluggish operation"
+  },
+  "mcq2|which step is recommended if a software issue persists after simple troubleshooting?|change the display resolution||disconnect the device permanently||ignore the issue||reinstall or repair the software": {
+    "ans": "Reinstall or repair the software"
+  },
+  "mcq2|a user wants to display only students who scored above 85 using filter. what should they do first?|add header row and enable filter||insert chart||sort data||use sum function": {
+    "ans": "Add header row and enable Filter"
+  },
+  "mcq2|a business analyst wants to summarize sales data by region, calculate total sales, and quickly identify patterns in the data. which microsoft excel tool is most appropriate for performing these tasks?|chart||filter||formula bar||pivot table": {
+    "ans": "Pivot Table"
+  },
+  "mcq2|a dataset contains student scores. the teacher wants to arrange scores from highest to lowest. which sorting method should be used?|ascending||descending||filtering||grouping": {
+    "ans": "Descending"
+  },
+  "mcq2|a teacher wants scores above 85 to appear in red automatically. which feature should be used?|conditional formatting||filter||pivot table||sort": {
+    "ans": "Conditional Formatting"
+  },
+  "mcq2|a user wants to share a printer connected to their pc with others on the network. what is the first step?|configure dns||connect printer to pc||disable firewall||enable bluetooth": {
+    "ans": "Connect printer to PC"
+  },
+  "mcq2|a user cannot see other computers on the network. which steps should be performed to fix this issue?|delete network drivers → restart computer → install games||format computer → install windows → create new folder||open control panel → network and sharing center → change advanced sharing settings → turn on network discovery → save changes||open paint → draw network diagram → save file → close application": {
+    "ans": "Open Control Panel → Network and Sharing Center → Change advanced sharing settings → Turn on Network Discovery → Save changes"
+  },
+  "mcq2|which command allows you to add or modify chart elements like titles or data labels?|add chart element||change chart type||chart style||quick layout": {
+    "ans": "Add Chart Element"
+  },
+  "mcq2|which excel tab contains the command to insert a new chart?|data||home||insert||view": {
+    "ans": "Insert"
+  },
+  "mcq2|which of the following statements about excel charts is true?|charts can only display numerical data||charts cannot be moved or resized||once inserted, charts cannot be modified||you can change the chart type after inserting it": {
+    "ans": "You can change the chart type after inserting it"
+  },
+  "mcq2|which option in the chart design tab lets you change the chart type (e.g., from column to line)?|add chart element||change chart type||quick layout||switch row/column": {
+    "ans": "Change Chart Type"
+  },
+  "mcq2|which step should you perform first when creating a chart in excel?|choose a chart layout||insert chart elements||select the chart style||select the data range to visualize": {
+    "ans": "Select the data range to visualize"
+  },
+  "mcq2|disabling macros from untrusted sources helps prevent potential malware or data breaches.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|enabling multi-factor authentication (mfa) for your account helps to:|add an extra layer of security for account access||automatically remove personal information||share files with anyone||track document versions": {
+    "ans": "Add an extra layer of security for account access"
+  },
+  "mcq2|ignoring privacy settings does not pose any risk to your personal or work-related data.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|password-protecting files ensures that only users with the correct password can open or modify the document.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what does removing document properties and personal information do?|automatically encrypts the file||creates multiple copies||deletes the document||prevents unauthorized access by hiding author details and metadata": {
+    "ans": "Creates multiple copies"
+  },
+  "mcq2|which of the following is a best practice for maintaining privacy?|leaving documents unlocked||regularly reviewing privacy preferences||share passwords with colleagues||using the same password for all accounts": {
+    "ans": "Regularly reviewing privacy preferences"
+  },
+  "mcq2|which of the following is a risk of ignoring privacy settings?|accidental sharing of confidential information||automatic password creation||faster document loading||improved collaboration": {
+    "ans": "Accidental sharing of confidential information"
+  },
+  "mcq2|which option limits what collaborators can do in shared documents?|“copy and share” mode||“edit freely” mode||“full control” mode||“view only” or “restricted access” mode": {
+    "ans": "“View only” or “Restricted Access” mode"
+  },
+  "mcq2|which type of privacy setting controls who can open, edit, or copy a specific document?|account-level privacy||collaboration privacy||device privacy||file-level privacy": {
+    "ans": "File-Level Privacy"
+  },
+  "mcq2|why are privacy settings important in productivity software like word, excel, and powerpoint?|to allow everyone to edit documents freely||to make documents colorful||to protect sensitive data and maintain confidentiality||to share files on social media": {
+    "ans": "To protect sensitive data and maintain confidentiality"
+  },
+  "mcq2|a user reports “dns configuration errors.” what does this mean?|the device cannot translate domain names into ip addresses||the firewall is disabled||the router has overheated||the wi-fi password is incorrect": {
+    "ans": "The device cannot translate domain names into IP addresses"
+  },
+  "mcq2|application freezing or crashing is commonly caused by:|a strong wi-fi signal||an updated operating system||high screen brightness||outdated version, low memory, or corrupted files": {
+    "ans": "Outdated version, low memory, or corrupted files"
+  },
+  "mcq2|if a router frequently disconnects from the internet, which action is most appropriate?|change the power cable frequently||connect more devices to test it||disable wi-fi security||update router firmware and keep it in a cool, ventilated place": {
+    "ans": "Update router firmware and keep it in a cool, ventilated place"
+  },
+  "mcq2|network problems never result from incorrect settings or outdated drivers.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|restarting a device or clearing cache can help fix app performance issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating router firmware and relocating the router can help improve wi-fi signal strength.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the most likely reason a user’s device cannot detect any wi-fi network?|corrupted driver||incorrect ip address||router turned off or out of range||wrong password": {
+    "ans": "Corrupted driver"
+  },
+  "mcq2|when an app fails to install or update, one possible cause is:|full battery charge||incorrect wi-fi password||insufficient storage or compatibility issues||missing antivirus": {
+    "ans": "Insufficient storage or compatibility issues"
+  },
+  "mcq2|which of the following best describes a common cause of “incorrect ip configuration”?|dhcp server error or static ip conflict||expired antivirus software||power failure||weak wi-fi signal": {
+    "ans": "DHCP server error or static IP conflict"
+  },
+  "mcq2|which solution is appropriate when the wi-fi connection says “limited or no internet access”?|check for isp outage or dns configuration error||disable wi-fi password protection||restart the device repeatedly||use airplane mode permanently": {
+    "ans": "Check for ISP outage or DNS configuration error"
+  },
+  "mcq2|charts in excel help primarily to:|convert text to tables||delete unnecessary data||protect the worksheet||simplify and visualize numerical data": {
+    "ans": "Simplify and visualize numerical data"
+  },
+  "mcq2|for screen mirroring between a phone and a smart tv, which feature is commonly used?|bluetooth pairing||cloud sync||hotspot||miracast": {
+    "ans": "Miracast"
+  },
+  "mcq2|how can you insert page numbers in ms word?|home → insert page number||insert → page number||layout → page setup||review → word count": {
+    "ans": "Home → Insert Page Number"
+  },
+  "mcq2|the “restrict editing” feature in ms word is used to:|change text to uppercase||change the file format||delete hidden text||prevent others from editing or modifying a document *": {
+    "ans": "Prevent others from editing or modifying a document *"
+  },
+  "mcq2|the formula =max(a1:a5) returns:|the average value||the largest number||the smallest number||the total of all numbers": {
+    "ans": "The largest number"
+  },
+  "mcq2|the main advantage of ethernet over wi-fi is:|lower cost||more security and speed||portability||wireless connection": {
+    "ans": "More security and speed"
+  },
+  "mcq2|the shortcut key to make selected text bold is:|ctrl + b||ctrl + i||ctrl + p||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "mcq2|what does the “autofill” feature in excel do?|changes color automatically||copies formulas or values automatically to adjacent cells||deletes empty cells||locks cells": {
+    "ans": "Copies formulas or values automatically to adjacent cells"
+  },
+  "mcq2|what does the “merge & center” button do?|aligns text to the left||combines cells and centers text||deletes borders||splits a cell into two": {
+    "ans": "Combines cells and centers text"
+  },
+  "mcq2|what does the term “cell” refer to in excel?|a chart area||a file||a single box formed by the intersection of a row and column||a workbook": {
+    "ans": "A single box formed by the intersection of a row and column"
+  },
+  "mcq2|what is a workbook in excel?|a chart||a collection of worksheets||a formula||a single cell": {
+    "ans": "A collection of worksheets"
+  },
+  "mcq2|what is the main use of the “template” feature?|to create pre-designed document layouts||to design new fonts||to insert images||to save files automatically": {
+    "ans": "To create pre-designed document layouts"
+  },
+  "mcq2|which cable connection provides the fastest data transfer speed?|audio jack||usb 2.0||usb 3.0||vga": {
+    "ans": "USB 3.0"
+  },
+  "mcq2|which cable is commonly used to connect a computer to a monitor for display?|audio jack||ethernet||hdmi||usb": {
+    "ans": "HDMI"
+  },
+  "mcq2|which feature allows automatic numbering of chapters and sections?|bookmarks||bullet points||page setup||styles and headings": {
+    "ans": "Styles and headings"
+  },
+  "mcq2|which feature allows you to create different headers and footers in one document?|columns||page color||section breaks||themes": {
+    "ans": "Section Breaks"
+  },
+  "mcq2|which feature helps detect grammar and spelling mistakes automatically?|autocorrect||mail merge||track changes||word count": {
+    "ans": "AutoCorrect"
+  },
+  "mcq2|which feature helps to arrange data in ascending or descending order?|filter||format painter||merge cells||sort": {
+    "ans": "Sort"
+  },
+  "mcq2|which function is used to count the number of numeric entries in a range?|count||counta||countif||sum": {
+    "ans": "COUNT"
+  },
+  "mcq2|which of the following is not a wired connection method?|ethernet||hdmi||nfc||usb": {
+    "ans": "NFC"
+  },
+  "mcq2|which of the following is true about filtering data in excel?|it adds new rows||it changes data values||it permanently deletes rows||it temporarily hides data based on criteria": {
+    "ans": "It temporarily hides data based on criteria"
+  },
+  "mcq2|which of the following technologies allows file sharing between devices without an internet connection?|cloud storage||ftp||nearby sharing||vpn": {
+    "ans": "Nearby Sharing"
+  },
+  "mcq2|which option allows a printer to be accessed by multiple users on the same network?|airplane mode||bluetooth pairing||file encryption||printer sharing": {
+    "ans": "Printer sharing"
+  },
+  "mcq2|which tab is used to manage paragraph alignment and line spacing?|home||insert||layout||review": {
+    "ans": "Layout"
+  },
+  "mcq2|which view is best for reading documents without editing tools visible?|outline||print layout||read mode||web layout": {
+    "ans": "Read Mode"
+  },
+  "mcq2|which wireless technology is primarily used for connecting headphones and keyboards?|bluetooth||nfc||wi-fi||wi-fi direct": {
+    "ans": "Bluetooth"
+  },
+  "mcq2|a ddos attack floods a website with traffic to make it inaccessible.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|disconnecting a device from the internet is unnecessary when a cyber threat is detected.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|sql injection (sqli) attacks target poorly designed websites to steal sensitive data.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does a denial-of-service (dos) attack do?|deletes all your files||floods a target server with traffic, making it offline||sends phishing emails||steals passwords from your computer": {
+    "ans": "Floods a target server with traffic, making it offline"
+  },
+  "mcq2|what is the main purpose of multi-factor authentication (mfa/2fa)?|to automatically back up files||to block malware||to require two proofs of identity for account access||to speed up login times": {
+    "ans": "To require two proofs of identity for account access"
+  },
+  "mcq2|which of the following is a recommended step after detecting a cyber threat?|all of the above||change passwords on a clean device||disconnect from the internet||scan for malware": {
+    "ans": "All of the above"
+  },
+  "mcq2|which of the following is a sign that your computer may be infected with malware?|all of the above||frequent system crashes||slow performance||unknown programs appearing": {
+    "ans": "All of the above"
+  },
+  "mcq2|which sign might indicate that someone has unauthorized access to your accounts?|all of the above||automatic email sending without your knowledge||locked accounts without reason||password changes you did not initiate": {
+    "ans": "Automatic email sending without your knowledge"
+  },
+  "mcq2|which type of cyber attack involves tricking users into giving sensitive information?|ddos attack||social engineering||sql injection||zero-day exploit": {
+    "ans": "Social Engineering"
+  },
+  "mcq2|zero-day exploits are dangerous because:|they are always harmless||they only occur in offline systems||they require multiple user accounts to work||they target a software vulnerability unknown to the vendor": {
+    "ans": "They target a software vulnerability unknown to the vendor"
+  },
+  "mcq2|a full-stack developer works on:|both front-end and back-end of software||hardware installation||only databases||only mobile applications": {
+    "ans": "Both front-end and back-end of software"
+  },
+  "mcq2|github and gitlab are platforms that allow multiple developers to work on the same project remotely.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|in the sdlc, maintenance involves creating new features instead of fixing existing ones.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|in the software development life cycle (sdlc), which stage involves defining goals, resources, and project scope?|design||implementation||planning||testing": {
+    "ans": "Planning"
+  },
+  "mcq2|version control helps software teams track code changes and collaborate effectively.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following best defines software development?|the act of using computers for entertainment||the installation of applications on a device||the process of designing, developing, testing, and maintaining computer programs||writing a single program without testing or maintenance": {
+    "ans": "The process of designing, developing, testing, and maintaining computer programs"
+  },
+  "mcq2|which of the following is not a type of software?|application software||embedded software||mechanical software||system software": {
+    "ans": "Mechanical software"
+  },
+  "mcq2|which of the following is the most widely used distributed version control system today?|cvs||git||rcs||svn": {
+    "ans": "Git"
+  },
+  "mcq2|which sdlc model is known for its flexibility and user feedback during development?|agile||linear||sequential||waterfall": {
+    "ans": "Agile"
+  },
+  "mcq2|who is responsible for designing the visual interface of an application such as buttons and menus?|back-end developer||database administrator||front-end developer||network engineer": {
+    "ans": "Front-End Developer"
+  },
+  "mcq2|in windows 11, what is the first step in converting a file format using built-in software like paint or word?|compress the file into a zip folder||open the file in a compatible program||rename the file with a new extension||right-click the file and select “convert now”": {
+    "ans": "Open the file in a compatible program"
+  },
+  "mcq2|what is a common issue that file conversion solves?|device or application incompatibility||file deletion||slow internet connection||virus infection": {
+    "ans": "Device or application incompatibility"
+  },
+  "mcq2|what is the main purpose of converting a video file (e.g., mp4) to mp3?|to change the video resolution||to extract audio content from the video||to make the file editable in word||to make the video smaller for mobile playback": {
+    "ans": "To extract audio content from the video"
+  },
+  "mcq2|when using cloud convert on windows 11 to convert files, which step usually comes first after visiting the website?|choosing the output format||downloading the converted file||dragging and dropping or uploading the file you want to convert||signing out of your account": {
+    "ans": "Dragging and dropping or uploading the file you want to convert"
+  },
+  "mcq2|which of the following best describes file conversion?|changing a file from one format to another to suit a specific purpose||compressing a file to reduce its size||copying a file from one folder to another||downloading a file from the internet": {
+    "ans": "Changing a file from one format to another to suit a specific purpose"
+  },
+  "mcq2|which of the following is an advantage of using online tools for file conversion like cloud convert?|they can only convert image files||they delete the original file automatically||they require no software installation on the computer||they work only without internet": {
+    "ans": "They require no software installation on the computer"
+  },
+  "mcq2|which of the following is an example of offline file conversion software?|cloudconvert||google drive||ms word||online pdf converter": {
+    "ans": "MS Word"
+  },
+  "mcq2|which of the following is not a common method of file conversion?|restarting the computer||using built-in software||using mobile conversion apps||using online conversion tools": {
+    "ans": "Restarting the computer"
+  },
+  "mcq2|which step is correct when converting a word document to pdf in ms word 2016 or later?|click \"file\" → \"open\" → select pdf||click \"file\" → \"save as\" → select pdf as \"save as type\" → save||click \"insert\" → \"export\" → select word||right-click the file → \"convert to mp3\"": {
+    "ans": "Click \"File\" → \"Save As\" → Select PDF as \"Save as type\" → Save"
+  },
+  "mcq2|why is file conversion important in digital work?|it allows files to be compatible with specific software or devices||it helps in upgrading the operating system||it makes files automatically compress themselves||it removes viruses from files": {
+    "ans": "It allows files to be compatible with specific software or devices"
+  },
+  "mcq2|firewalls can only be software-based and cannot exist as hardware devices.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|regular backups (local or cloud) are essential for protecting data against accidental loss or hardware failure.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|using a strong password and encryption on a confidential powerpoint presentation prevents unauthorized access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what does file encryption do?|converts files into unreadable formats for unauthorized users||deletes hidden personal information||locks excel formulas||tracks all document changes": {
+    "ans": "Converts files into unreadable formats for unauthorized users"
+  },
+  "mcq2|what is the main benefit of enabling autosave and version history?|it disables restricted editing||it helps recover previous versions and prevents data loss||it increases the file size unnecessarily||it shares the file automatically with collaborators": {
+    "ans": "It helps recover previous versions and prevents data loss"
+  },
+  "mcq2|what is the purpose of password-protecting documents in word, excel, or powerpoint?|to automatically backup the file||to make the file load faster||to restrict access to authorized users only||to share it with everyone without restriction": {
+    "ans": "To restrict access to authorized users only"
+  },
+  "mcq2|which of the following is a function of a firewall?|automatically encrypts all documents||controls incoming and outgoing network traffic based on rules||removes sensitive metadata from files||tracks version history in word": {
+    "ans": "Controls incoming and outgoing network traffic based on rules"
+  },
+  "mcq2|which of the following is a method to protect sensitive excel sheets?|hiding sheets and locking important cells||leaving all sheets visible and editable||removing formulas permanently||sharing the file via email to everyone": {
+    "ans": "Hiding sheets and locking important cells"
+  },
+  "mcq2|which of the following is a safe sharing practice?|posting passwords in the file||sending files as email attachments without restrictions||sharing a secure cloud link with \"view only\" permission||sharing files on social media": {
+    "ans": "Sharing a secure cloud link with \"View Only\" permission"
+  },
+  "mcq2|which practice ensures that collaborators cannot accidentally edit critical sections of a document?|autosave||hiding comments||restricted editing||tracking changes": {
+    "ans": "Restricted editing"
+  },
+  "mcq2|what happens during lossy compression?|only the file name is shortened||some data is permanently removed to reduce size||the file is converted to a zip folder||the original file is perfectly preserved": {
+    "ans": "Some data is permanently removed to reduce size"
+  },
+  "mcq2|what is the difference between lossless and lossy decompression?|both remove extra data during decompression||both restore files exactly without any loss||lossless restores exactly original data; lossy may lose some data||lossy restores exactly original data; lossless may lose some data": {
+    "ans": "Lossless restores exactly original data; lossy may lose some data"
+  },
+  "mcq2|what is the main purpose of file compression?|to change a file from one format to another||to delete unnecessary files automatically||to encrypt a file for security||to reduce the file size for easier storage and transfer": {
+    "ans": "To reduce the file size for easier storage and transfer"
+  },
+  "mcq2|which of the following is an example of a lossless compression format?|jpeg||mp3||mp4||png": {
+    "ans": "PNG"
+  },
+  "mcq2|which of the following is not a benefit of file compression?|faster file transfer over the internet||improving file compatibility with certain software||increasing the file’s original size for higher quality||saving storage space on devices and cloud": {
+    "ans": "Increasing the file’s original size for higher quality"
+  },
+  "mcq2|which of these is a common compressed file format?|.docx||.mp3||.txt||.zip": {
+    "ans": ".ZIP"
+  },
+  "mcq2|which tool is widely used to create and extract zip files in windows?|adobe photoshop||microsoft excel||vlc media player||winrar": {
+    "ans": "WinRAR"
+  },
+  "mcq2|which type of file compression permanently removes some data to reduce size?|compressed||encrypted||lossless||lossy": {
+    "ans": "Lossy"
+  },
+  "mcq2|why does someone compress files before sending them via email?|to bypass email attachment size limits||to convert them to a different format automatically||to make them look more professional||to prevent them from being opened by others": {
+    "ans": "To bypass email attachment size limits"
+  },
+  "mcq2|why is file decompression important?|to delete unnecessary files||to encrypt files for cloud storage||to permanently reduce file size||to restore compressed files to their original state": {
+    "ans": "To restore compressed files to their original state"
+  },
+  "mcq2|computer programming is also known as coding.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|debugging refers to writing new code from scratch.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|flowcharts and pseudocode are used to represent algorithms visually and textually.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|in a flowchart, which symbol represents a decision point with true/false outcomes?|diamond||oval||parallelogram||rectangle": {
+    "ans": "Diamond"
+  },
+  "mcq2|what is pseudocode used for?|compiling code into machine language||drawing flowcharts||executing programs directly||providing a high-level description of algorithm steps": {
+    "ans": "Providing a high-level description of algorithm steps"
+  },
+  "mcq2|which environment allows you to write and run code directly through a web browser?|cloud-based environment||command-line interface||local ide||text-based environment": {
+    "ans": "Cloud-based environment"
+  },
+  "mcq2|which of the following best describes an integrated development environment (ide)?|a combination of editor, compiler, debugger, and tools in one application||a simple text file for writing code||a website for downloading open-source code||an online platform for chatting with programmers": {
+    "ans": "A combination of editor, compiler, debugger, and tools in one application"
+  },
+  "mcq2|which of the following best describes computer programming?|creating instructions for computers to perform tasks||designing hardware components||installing operating systems||managing computer networks": {
+    "ans": "Creating instructions for computers to perform tasks"
+  },
+  "mcq2|which of the following is not an essential skill for a computer programmer?|cooking||debugging||problem-solving||version control": {
+    "ans": "Cooking"
+  },
+  "mcq2|who writes the instructions (code) that tell a computer what to do?|administrator||operator||programmer||user": {
+    "ans": "Programmer"
+  },
+  "mcq2|in cloud backup, what is one advantage compared to local backup?|it can only store text documents||it does not require an internet connection||it is faster than any other backup method||it is not affected by physical damage to your device": {
+    "ans": "It is not affected by physical damage to your device"
+  },
+  "mcq2|one advantage of cloud storage is:|access to files from any device with an internet connection||computers run faster||files are deleted automatically after one week||it replaces the operating system": {
+    "ans": "Access to files from any device with an internet connection"
+  },
+  "mcq2|what is the first step in uploading files to most cloud storage services?|compress the file into zip format||log in to your cloud storage account||rename the file||share the link with others": {
+    "ans": "Log in to your cloud storage account"
+  },
+  "mcq2|what is the main purpose of network file management?|to access websites more quickly||to install software automatically||to make computers run faster||to organize, store, and protect files across connected devices": {
+    "ans": "To organize, store, and protect files across connected devices"
+  },
+  "mcq2|what permission levels can be assigned when sharing a folder on a lan?|admin or guest||open or closed||read or read/write||view or edit": {
+    "ans": "Read or Read/Write"
+  },
+  "mcq2|when managing files in the cloud, which action helps keep storage organized and efficient?|avoiding file version history features.||storing all files in the root directory||uploading files without folders||using clear folder names and regularly deleting unnecessary files": {
+    "ans": "Using clear folder names and regularly deleting unnecessary files"
+  },
+  "mcq2|which of the following best describes file sharing over a local area network (lan)?|allowing devices on the same network to access shared files or folders||storing files in the cloud for public download||transferring files using a usb drive||uploading files to a public website": {
+    "ans": "Allowing devices on the same network to access shared files or folders"
+  },
+  "mcq2|which of these is not an example of a cloud storage provider?|dropbox||file explorer||google drive||microsoft onedrive": {
+    "ans": "Google Drive"
+  },
+  "mcq2|which permission allows someone to edit, view, and delete a shared file in google drive?|commenter||editor||moderator||viewer": {
+    "ans": "Editor"
+  },
+  "mcq2|which type of network is typically used to share files within a home, school, or office?|lan||man||vpn||wan": {
+    "ans": "LAN"
+  },
+  "mcq2|during a zoom meeting, what is the best way to show active listening?|interrupt with your opinion immediately||keep your camera off and type messages in chat||multitask while the other person is speaking||nod occasionally and give short verbal confirmations": {
+    "ans": "Nod occasionally and give short verbal confirmations"
+  },
+  "mcq2|in a virtual meeting, someone from another culture sends a very short reply that seems blunt to you. what should you do first?|ask politely for clarification||assume they are being rude||ignore their message completely||respond with an equally short message": {
+    "ans": "Ask politely for clarification"
+  },
+  "mcq2|which of the following is not a characteristic of asynchronous communication?|flexible timing||immediate real-time feedback||inclusive participation||time for reflection": {
+    "ans": "Flexible timing"
+  },
+  "mcq2|which of the following is not a key principle of effective online communication?|active listening||clarity||respect||speed": {
+    "ans": "Respect"
+  },
+  "mcq2|which of the following tools is commonly used for asynchronous communication?|google docs with comments||microsoft teams chat||phone calls||zoom": {
+    "ans": "Microsoft Teams Chat"
+  },
+  "mcq2|which of these is a way to show respect in online communication?|acknowledging others’ contributions||ignoring opposing opinions||interrupting during calls||using all caps for emphasis": {
+    "ans": "Using all caps for emphasis"
+  },
+  "mcq2|which of these is not a tip for maintaining clarity in online communication?|avoid jargon unless everyone understands it||hide your key point in the middle of a long paragraph||start with the most important information||use bullet points for multiple ideas": {
+    "ans": "Hide your key point in the middle of a long paragraph"
+  },
+  "mcq2|which principle ensures that a message is easy to read, understand, and act on?|active listening||clarity||respect||tone": {
+    "ans": "Clarity"
+  },
+  "mcq2|you are working with a team spread across three time zones. the task requires thoughtful review of a proposal. which tool is most suitable?|email with attached document||instant messaging chat||live brainstorming call||phone call": {
+    "ans": "Live brainstorming call"
+  },
+  "mcq2|you need urgent clarification from your teammate about a client issue. which communication method is best?|email||recorded video message||shared google doc with comments||video call": {
+    "ans": "Video call"
+  },
+  "mcq2|giving constructive feedback means:|being specific, polite, and suggesting improvements||ignoring problems to avoid hurting feelings||pointing out mistakes without offering solutions": {
+    "ans": "Being specific, polite, and suggesting improvements"
+  },
+  "mcq2|how can teams handle different internet speeds effectively?|delay meetings until everyone gets better internet||only work with people who have fast internet||use lightweight apps and enable offline editing": {
+    "ans": "Use lightweight apps and enable offline editing"
+  },
+  "mcq2|trello and asana are primarily used for:|file storage||instant messaging||task and project management||video conferencing": {
+    "ans": "Task and project management"
+  },
+  "mcq2|using a shared calendar or task list helps teams to:|avoid collaboration||reduce the need for communication||replace task assignment||track deadlines and meetings efficiently": {
+    "ans": "Track deadlines and meetings efficiently"
+  },
+  "mcq2|which is a solution for technology issues during digital collaboration?|cancel all meetings||ignoring technical problems||provide backup tools and teach troubleshooting basics||use only emails for communication": {
+    "ans": "Provide backup tools and teach troubleshooting basics"
+  },
+  "mcq2|which of the following is a best practice for successful online collaboration?|avoiding communication to prevent conflicts||using a shared document where everyone can edit||waiting until the last day to share your part of the work": {
+    "ans": "Using a shared document where everyone can edit"
+  },
+  "mcq2|which of the following strategies can prevent miscommunication in digital collaboration?|avoid sharing updates||only use voice messages||restrict collaboration to one person||use clear, specific language and confirm understanding": {
+    "ans": "Use clear, specific language and confirm understanding"
+  },
+  "mcq2|which platform allows video meetings, screen sharing, and recording sessions?|asana||dropbox||google drive||microsoft teams/zoom/google meet": {
+    "ans": "Microsoft Teams/Zoom/Google Meet"
+  },
+  "mcq2|which tool is best for organizing deadlines and meetings?|dropbox||google calendar||whatsapp": {
+    "ans": "Google Calendar"
+  },
+  "mcq2|why is assigning roles and responsibilities important in a team project?|it allows some members to skip tasks||it helps avoid confusion and ensures every task is covered||it reduces the need for communication": {
+    "ans": "It helps avoid confusion and ensures every task is covered"
+  },
+  "mcq2|what is the main purpose of using headings, bullet points, and formatting?|to decorate the page||to enhance readability and structure||to increase file size||to make text colorful": {
+    "ans": "To enhance readability and structure"
+  },
+  "mcq2|clipchamp cannot add text overlays or music to videos.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what should you always check before publishing content?|audience, purpose, format, copyright||audio format only||font style only||image size only": {
+    "ans": "Audience, purpose, format, copyright"
+  },
+  "mcq2|facts and raw data are automatically protected by copyright.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what does copyright protect?|facts and numbers||ideas||names and slogans only||original works of expression": {
+    "ans": "Original works of expression"
+  },
+  "mcq2|which factor is most important when choosing a distribution channel?|amount of free storage||color of the platform||number of fonts available||size of your audience on that platform": {
+    "ans": "Size of your audience on that platform"
+  },
+  "mcq2|why is editing digital content important?|to hide errors from users||to improve clarity, accuracy, and engagement||to make it expensive||to reduce file size": {
+    "ans": "To improve clarity, accuracy, and engagement"
+  },
+  "mcq2|digital content can include text, images, audio, video, and interactive media.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is true about publishing digital content?|once published, it can’t be edited||only necessary if selling work||prepares content for sharing in usable format||same as integration": {
+    "ans": "Prepares content for sharing in usable format"
+  },
+  "mcq2|which step ensures your content is usable by people with different abilities?|accessibility||distribution||exporting||publishing": {
+    "ans": "Accessibility"
+  },
+  "mcq2|which of the following is considered raw data?|blog posts||infographics||names, ages, and scores||processed graphs": {
+    "ans": "Blog posts"
+  },
+  "mcq2|which best describes promotion in digital content?|actively increasing awareness and engagement||backing up files||compressing images||editing your video before publishing": {
+    "ans": "Actively increasing awareness and engagement"
+  },
+  "mcq2|which step comes first in creating digital content?|editing and refining||planning||publishing||researching and gathering resources": {
+    "ans": "Planning"
+  },
+  "mcq2|which of the following is an example of distributing content via email?|adding images to canva||posting on instagram||sending a newsletter with project link||uploading video to youtube": {
+    "ans": "Sending a newsletter with project link"
+  },
+  "mcq2|what is the main purpose of integrating multiple digital products?|combine elements into a cohesive, professional project||ensure it can be printed||increase download speed||reduce file size": {
+    "ans": "Combine elements into a cohesive, professional project"
+  },
+  "mcq2|which is a popular platform for publishing videos online?|audacity||canva||clipchamp||youtube": {
+    "ans": "YouTube"
+  },
+  "mcq2|what should you do when in doubt about using someone else’s digital content?|compress the file||create your own original content||remove attribution||use it freely": {
+    "ans": "Create your own original content"
+  },
+  "mcq2|why is combining text, images, audio, and video effective?|engages multiple senses and enhances understanding||increases file size||makes editing harder||reduces quality": {
+    "ans": "Engages multiple senses and enhances understanding"
+  },
+  "mcq2|cc by-nd allows modifications to the original work.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which video tool supports mobile and desktop platforms with advanced features?|audacity||capcut||clipchamp||google docs": {
+    "ans": "Clipchamp"
+  },
+  "mcq2|what is one benefit of using images in digital content?|hide errors||increase file size||make content visually engaging||replace text entirely": {
+    "ans": "Make content visually engaging"
+  },
+  "mcq2|which factor improves engagement of digital content?|avoiding media||clear title, visuals, interactivity||only using text||reducing file size": {
+    "ans": "Clear title, visuals, interactivity"
+  },
+  "mcq2|public domain works can be used freely without permission.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which creative commons license allows use only for non-commercial purposes?|cc by||cc by-nc||cc by-nd||cc by-sa": {
+    "ans": "CC BY-NC"
+  },
+  "mcq2|what is a key benefit of integrating content before publishing?|avoids formatting||creates a coherent, professional project||makes editing optional||reduces word count": {
+    "ans": "Creates a coherent, professional project"
+  },
+  "mcq2|which of the following is a fact derived from raw data?|a blank spreadsheet||a photo of a student||raw numbers only||“saba scored the highest with 90 points.”": {
+    "ans": "Raw numbers only"
+  },
+  "mcq2|which factor is important when planning digital content?|file format only||number of pages||only colors and fonts||purpose and target audience": {
+    "ans": "Purpose and target audience"
+  },
+  "mcq2|which audio tool can mix multiple tracks?|audacity||canva||google slides||microsoft word": {
+    "ans": "Audacity"
+  },
+  "mcq2|which of the following helps track content performance?|analytics||captions||color scheme||fonts": {
+    "ans": "Analytics"
+  },
+  "mcq2|accessibility ensures content is usable by people with different abilities.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|the best password example is:|123456||mihretu1990||password123||sun!river#93": {
+    "ans": "Sun!River#93"
+  },
+  "mcq2|account recovery usually involves:|creating a new computer account||formatting the hard drive||reinstalling software||resetting passwords or using recovery email/phone": {
+    "ans": "Resetting passwords or using recovery email/phone"
+  },
+  "mcq2|logging and monitoring in firewalls help detect suspicious activity.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|a botnet is:|a group of compromised computers used for attacks||a secure network||a website firewall||an antivirus system": {
+    "ans": "A group of compromised computers used for attacks"
+  },
+  "mcq2|which feature checks if packets belong to an existing connection?|logging||proxy service||stateful inspection||vpn": {
+    "ans": "Stateful Inspection"
+  },
+  "mcq2|which of the following is not a factor in mfa?|something you are||something you forgot||something you have||something you know": {
+    "ans": "Something you forgot"
+  },
+  "mcq2|zero-day exploits are harmless vulnerabilities.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|one sign of a malware infection is:|clean interface||fast performance||high internet speed||strange pop-ups or system crashes": {
+    "ans": "Strange pop-ups or system crashes"
+  },
+  "mcq2|which is not a secure practice?|encrypting data||restricting editing||setting strong passwords||sharing unprotected files over public wi-fi": {
+    "ans": "Sharing unprotected files over public Wi-Fi"
+  },
+  "mcq2|malware can slow down or crash your computer.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|one of the best defenses against social engineering is:|disabling mfa||employee training and awareness||ignoring emails||using weak passwords": {
+    "ans": "Employee training and awareness"
+  },
+  "mcq2|multi-factor authentication (mfa) enhances security by:|adding an extra verification step||allowing multiple users per account||disabling passwords||using short passwords": {
+    "ans": "Adding an extra verification step"
+  },
+  "mcq2|account management helps identify and authenticate users.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|the best practice for sharing a sensitive report is:|sending via unencrypted email||uploading on social media||using onedrive “view only” access||using public wi-fi": {
+    "ans": "Using OneDrive “View Only” access"
+  },
+  "mcq2|password protection in word or excel helps to:|delete document history||enable autosave||restrict unauthorized access||speed up the document": {
+    "ans": "Restrict unauthorized access"
+  },
+  "mcq2|a digital signature in a document is used to:|change file names||save templates||track grammar errors||verify document authenticity": {
+    "ans": "Verify document authenticity"
+  },
+  "mcq2|what is a ddos attack?|deleting old files||encrypting a file||flooding a server with traffic to crash it||protecting a device": {
+    "ans": "Flooding a server with traffic to crash it"
+  },
+  "mcq2|privacy settings determine who can view and edit your files.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|ignoring privacy settings can expose confidential data.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of the following is a personal account example?|domain admin account||erp system||gmail||shared team folder": {
+    "ans": "Gmail"
+  },
+  "mcq2|the main goal of an apt (advanced persistent threat) is:|long-term, undetected data theft||password recovery||quick system crash||system updates": {
+    "ans": "Long-term, undetected data theft"
+  },
+  "mcq2|using mfa makes it easier for hackers to access accounts.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|a firewall’s main function is to:|block all internet access||filter and control network traffic||increase download speed||manage printer settings": {
+    "ans": "Filter and control network traffic"
+  },
+  "mcq2|personal and work accounts should always use the same password for convenience.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|encryption ensures that:|files are publicly visible||files are renamed||only authorized users can read the file||passwords are shared easily": {
+    "ans": "Only authorized users can read the file"
+  },
+  "mcq2|nat (network address translation) is used to:|create backups||hide internal ip addresses||remove malware||speed up connections": {
+    "ans": "Hide internal IP addresses"
+  },
+  "mcq2|which feature removes personal information in microsoft word?|grammar check||inspect document||spell check||track changes": {
+    "ans": "Inspect Document"
+  },
+  "mcq2|phishing is a method of system hardware failure.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|nat hides internal ip addresses for better security.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|sql injection attacks target:|databases through malicious input||file systems||hardware devices||password managers": {
+    "ans": "Databases through malicious input"
+  },
+  "mcq2|what are the possible causes of slow performance in digital devices?|installing new apps||too many background apps, low storage, malware||updating the os||using wi-fi": {
+    "ans": "Too many background apps, low storage, malware"
+  },
+  "mcq2|printer problems may be caused by missing drivers or incorrect settings.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating applications regularly prevents compatibility issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|wi-fi signal strength can be affected by physical obstacles.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|insufficient storage does not affect software performance.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|clearing cache or temporary files can improve app performance.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|router placement and interference can affect wi-fi performance.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|compatibility checks are important before installing new software.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|limited storage can prevent installation of new apps.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|when a device cannot connect to a network, what is the first step?|check physical connections and cables||contact the isp immediately||reinstall all applications||update the operating system": {
+    "ans": "Check physical connections and cables"
+  },
+  "mcq2|corrupted system files can prevent the operating system from booting.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|application crashes can occur due to outdated versions or insufficient memory.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|ip address conflicts can prevent devices from accessing the network.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|safe mode can help diagnose mobile software issues.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|pop-ups or strange apps always indicate hardware failure.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|antivirus software may conflict with other apps causing freezes.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|reinstalling an application is a recommended troubleshooting step for persistent crashes.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|device troubleshooting should start with the most complex solutions first.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|updating apps from unofficial sources is safe and recommended.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|what are possible reasons why a printer is not working?|device overheating||full hard drive||incorrect wi-fi password||missing or corrupt drivers, wrong settings": {
+    "ans": "Missing or corrupt drivers, wrong settings"
+  },
+  "mcq2|wi-fi passwords should always be weak for easy access.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|how can you open a file that is corrupted or in an unsupported format?|delete the file||disable antivirus||restart the router||use file repair tools or compatible software": {
+    "ans": "Use file repair tools or compatible software"
+  },
+  "mcq2|an ide includes:|antivirus||editor, compiler, debugger||only a browser||only a calculator": {
+    "ans": "Editor, compiler, debugger"
+  },
+  "mcq2|what is software development?|only writing code||the act of browsing the internet||the process of designing, testing, and maintaining software||the process of repairing hardware": {
+    "ans": "The process of designing, testing, and maintaining software"
+  },
+  "mcq2|which step involves creating your own copy of a github repository?|deploying||eliminating||forking||testing": {
+    "ans": "Forking"
+  },
+  "mcq2|which type of developer manages server logic and databases?|data entry clerk||front-end developer||full-stack developer||game designer": {
+    "ans": "Full-stack developer"
+  },
+  "mcq2|which office suite is open-source?|google docs enterprise||libreoffice||microsoft office||wps premium": {
+    "ans": "LibreOffice"
+  },
+  "mcq2|which is a common feature of proprietary software?|community driven||free modification||requires license||source code is public": {
+    "ans": "Requires license"
+  },
+  "mcq2|which flowchart symbol represents a decision?|diamond||parallelogram||rectangle||triangle": {
+    "ans": "Diamond"
+  },
+  "mcq2|which skill helps programmers fix errors in code?|arguing||debugging||guessing||sleeping": {
+    "ans": "Debugging"
+  },
+  "mcq2|which sdlc stage includes releasing software to users?|analysis||deployment||planning||testing": {
+    "ans": "Deployment"
+  },
+  "mcq2|who writes instructions (code) for a computer?|electrician||nurse||pilot||programmer": {
+    "ans": "Programmer"
+  },
+  "mcq2|help for open-source software mainly comes from:|community forums||government offices||internet cafés||secret agents": {
+    "ans": "Community forums"
+  },
+  "mcq2|scrum uses short development cycles called:|rounds||slides||sprints||steps": {
+    "ans": "Sprints"
+  },
+  "mcq2|which of the following is open-source?|ios||linux||microsoft office||windows": {
+    "ans": "Linux"
+  },
+  "mcq2|debugging helps a programmer to:|format a storage device||identify and fix errors in code||improve internet speed||install new software": {
+    "ans": "Identify and fix errors in code"
+  },
+  "mcq2|pseudocode is:|a database||a drawing tool||english-like description of algorithm||real code": {
+    "ans": "English-like description of algorithm"
+  },
+  "mcq2|programming is:|browsing websites||formatting files||installing hardware||writing instructions for computers": {
+    "ans": "Writing instructions for computers"
+  },
+  "mcq2|which team role ensures both client and server tasks work together smoothly?|back-end||front-end||full-stack||secretary": {
+    "ans": "Full-stack"
+  },
+  "mcq2|which developer manages both ui and server tasks?|electrician||full-stack developer||security guard||tester": {
+    "ans": "Full-stack developer"
+  },
+  "mcq2|the main purpose of algorithm design is to:|create slow programs||delete files||draw pictures||solve problems efficiently": {
+    "ans": "Solve problems efficiently"
+  },
+  "mcq2|which symbol represents the start or end of a flowchart?|arrow||circle||oval||square": {
+    "ans": "Oval"
+  },
+  "mcq2|which type of vcs stores versions only on a user’s machine?|centralized vcs||distributed vcs||global vcs||local vcs": {
+    "ans": "Local VCS"
+  },
+  "mcq2|which sdlc step ensures the software is free of bugs?|deployment||design||planning||testing": {
+    "ans": "Testing"
+  },
+  "mcq2|which soft skill is essential for developers?|communication||eating fast||ignoring feedback||sleeping early": {
+    "ans": "Communication"
+  },
+  "mcq2|which flowchart symbol is used for input/output?|diamond||oval||parallelogram||triangle": {
+    "ans": "Parallelogram"
+  },
+  "mcq2|which is an example of a distributed vcs?|git||livewire||rcs||svn": {
+    "ans": "Git"
+  },
+  "mcq2|which of the following best describes system software?|software created only for mobile phones||software for entertainment only||software that runs core computer functions||software used to edit videos": {
+    "ans": "Software that runs core computer functions"
+  },
+  "mcq2|which platform hosts git repositories online?|github||windows store||yahoo mail||zoom": {
+    "ans": "GitHub"
+  },
+  "mcq2|which vcs stores all versions on a central server?|centralized||distributed||local||offline": {
+    "ans": "Centralized"
+  },
+  "mcq2|which is a text-based coding environment?|compiler||notepad++||replit||visual studio": {
+    "ans": "Replit"
+  },
+  "mcq2|you are converting report.docx to pdf using ms word. which sequence is correct?|file → open → export → jpg||file → save as → select pdf → save||home → convert → pdf||insert → save → pdf": {
+    "ans": "File → Save As → Select PDF → Save"
+  },
+  "mcq2|after converting a file using an online tool, what is the next step?|delete the file||download the converted file||rename the file||restart the computer": {
+    "ans": "Download the converted file"
+  },
+  "mcq2|you are required to extract a compressed zip file to access its contents. what is the correct first step in this process?|copy the file shortcut to another location||delete the zip file from the folder||open the file using paint application||right-click the zip file to open the context menu": {
+    "ans": "Right-click the ZIP file to open the context menu"
+  },
+  "mcq2|you want to reduce the size of a music file for faster sharing, even if some quality is lost. which format is best?|7z||gzip||mp3||zip": {
+    "ans": "MP3"
+  },
+  "mcq2|you receive an email from your instructor asking why you missed a meeting. you want to respond professionally. which reply should you send?|dear instructor, i apologize for missing the meeting due to internet issues. i will review the recording. thank you.||i missed it. not my fault.||sorry, i had issues.||why didn’t you remind me?": {
+    "ans": "Dear Instructor, I apologize for missing the meeting due to internet issues. I will review the recording. Thank you."
+  },
+  "mcq2|you created a folder in google drive and shared it with your team as “viewer,” then assigned a task in trello and asked a member to edit a file. however, the member is unable to complete the task. what is the root problem in this situation?|internet issue||meeting issue||permission issue||trello issue": {
+    "ans": "Permission issue"
+  },
+  "mcq2|you want to discuss a sensitive organizational issue safely. which method is best?|blog post||open twitter thread||private message or closed group||public facebook post": {
+    "ans": "Private message or closed group"
+  },
+  "mcq2|a team member cannot join a meeting using the provided link. what is the best first action?|close the app||delete the meeting||re-share the correct meeting link||turn off camera": {
+    "ans": "Re-share the correct meeting link"
+  },
+  "mcq2|during a meeting, your environment becomes noisy. what should you do?|ignore noise||increase volume||leave meeting permanently||mute microphone": {
+    "ans": "Mute microphone"
+  },
+  "mcq2|while uploading your video, you are asked to choose between public, private, and unlisted. if you want only your classmates with the link to view it, what should you select?|draft||private||public||unlisted": {
+    "ans": "Private"
+  },
+  "mcq2|before publishing your project, you notice spelling errors and low-quality images. what should you do?|change the platform||ignore errors and upload||publish immediately to save time||revise and improve the final version": {
+    "ans": "Revise and improve the final version"
+  },
+  "mcq2|when is the best time to post content for maximum engagement?|anytime without planning||late at night only||when you are busy||when your audience is most active": {
+    "ans": "When your audience is most active"
+  },
+  "mcq2|you open google docs and want to create a new assignment. what should you click?|blank document||settings||share||upload file": {
+    "ans": "Blank document"
+  },
+  "mcq2|after sharing your project, what should you do to improve future work?|delete the content||ignore feedback||monitor views, comments, and engagement||stop publishing": {
+    "ans": "Monitor views, comments, and engagement"
+  },
+  "mcq2|a student is working in a computer lab and notices a loose power cable lying across the floor. other students are walking nearby. what should the student do first?|disconnect all computers||ignore it and continue working||report it and ensure it is secured properly||step over it": {
+    "ans": "Report it and ensure it is secured properly"
+  },
+  "mcq2|a developer frequently works long hours without breaks, leading to eye strain and back pain. what is the most appropriate safety practice to recommend?|increase screen brightness||take regular breaks and maintain proper posture||use only a laptop||work faster to finish early": {
+    "ans": "Take regular breaks and maintain proper posture"
+  },
+  "mcq2|which networking term refers to the name of a wi-fi network?|dns||ip address||mac address||ssid": {
+    "ans": "SSID"
+  },
+  "mcq2|an employee receives a message that appears to be from their bank asking them to “verify their account” by clicking a link and entering credentials. the website looks identical to the real bank site. what type of attack is this?|denial-of-service attack||firewall breach||malware infection||phishing attack": {
+    "ans": "Phishing attack"
+  },
+  "mcq2|during a thunderstorm, a company experiences frequent power fluctuations while employees are using desktop computers. what is the best preventive safety measure?|continue working without concern||increase system performance||turn off monitors only||use surge protectors or ups systems": {
+    "ans": "Use surge protectors or UPS systems"
+  },
+  "mcq2|what is the correct approach when troubleshooting a problem?|go from simple to complex||ignore symptoms||randomly change settings||start with complex solutions": {
+    "ans": "Go from simple to complex"
+  },
+  "mcq2|what is the best solution for frequent wi-fi disconnections?|change ip address||delete all applications||disable antivirus||restart router and update firmware": {
+    "ans": "Restart router and update firmware"
+  },
+  "mcq2|what can cause slow performance on a digital device?|strong antivirus protection||too many background applications||updated drivers||weak password protection": {
+    "ans": "Too many background applications"
+  },
+  "mcq2|which one is the most likely cause of a boot loop problem?|corrupted system files or failed update||external devices connection||updated applications||weak internet connection": {
+    "ans": "Corrupted system files or failed update"
+  },
+  "mcq2|after completing a program, a developer tests it with different inputs to ensure it works correctly in all situations. which problem-solving step does this represent?|decomposition||evaluation and testing||problem identification||solution design": {
+    "ans": "Evaluation and testing"
+  },
+  "mcq2|what is the purpose of branching in version control?|compress files||delete code permanently||install software||work on features independently without affecting the main code": {
+    "ans": "Work on features independently without affecting the main code"
+  },
+  "mcq2|a developer writes a program that runs correctly but is very slow when processing large data sets. what should the developer focus on improving?|algorithm efficiency||code readability only||file naming conventions||user interface design": {
+    "ans": "Algorithm efficiency"
+  },
+  "mcq2|a developer notices that a solution used in a previous project for sorting data can also be applied to a new project with similar requirements. which concept is being applied?|abstraction||data edition||pattern recognition||trial and error": {
+    "ans": "Pattern recognition"
+  },
+  "mcq2|who designs the user interface of an application?|back-end developer||front-end developer||network engineer||system analyst": {
+    "ans": "Front-End Developer"
+  },
+  "mcq2|a key advantage of private participation is:|greater control over who sees your messages||increased public debate||more followers and likes||unlimited visibility": {
+    "ans": "Greater control over who sees your messages"
+  },
+  "mcq2|before sharing information online, a responsible digital citizen should:|avoid checking facts||believe every message seen on social media||check if the information comes from a reliable source||post first, verify later": {
+    "ans": "Post first, verify later"
+  },
+  "mcq2|participating in community groups online helps citizens to:|avoid social engagement||coordinate local and national activities||spread misinformation||waste time chatting": {
+    "ans": "Coordinate local and national activities"
+  },
+  "mcq2|what is one advantage of public participation online?|it cannot be criticized||it is always completely private||it keeps information secure||it reaches a wide audience quickly": {
+    "ans": "It reaches a wide audience quickly"
+  },
+  "mcq2|which digital tool is most suitable for collecting community opinions?|facebook groups||google forms||telegram channels||zoom": {
+    "ans": "Google Forms"
+  },
+  "mcq2|which is an example of online civic engagement?|installing a new mobile app||playing online games with friends||sharing a hashtag campaign about tree planting||watching random youtube videos": {
+    "ans": "Sharing a hashtag campaign about tree planting"
+  },
+  "mcq2|which is an example of private participation?|posting a public facebook update||sending a direct message to a community leader||tweeting about a new school policy||writing an open blog post": {
+    "ans": "Sending a direct message to a community leader"
+  },
+  "mcq2|which of the following best defines digital citizenship?|creating social media accounts for entertainment||downloading free software from the internet||knowing how to use a smartphone||using technology responsibly to participate in society": {
+    "ans": "Using technology responsibly to participate in society"
+  },
+  "mcq2|which of the following is a digital responsibility?|downloading pirated software||ignoring online harassment||reporting cyberbullying||sharing private information freely": {
+    "ans": "Reporting cyberbullying"
+  },
+  "mcq2|which safety step should you take before sharing information online?|only check with friends||post on multiple platforms at once||share first, check later||verify with reliable sources": {
+    "ans": "Verify with reliable sources"
+  },
+  "mcq2|a digital footprint refers to:|the data trail you leave while using the internet||the physical devices you own||your credit card details||your identity card number": {
+    "ans": "The data trail you leave while using the internet"
+  },
+  "mcq2|monitoring your digital footprint helps you:|avoid using social media||control and improve what others see about you online||remove search engines from your devices||share more personal information": {
+    "ans": "Control and improve what others see about you online"
+  },
+  "mcq2|what risk is reduced when you limit the personal data shared online?|identity theft and scams||losing followers||password expiration||slower internet connection": {
+    "ans": "Identity theft and scams"
+  },
+  "mcq2|which action best builds a positive digital identity?|liking or commenting on negative posts||posting funny memes without checking appropriateness||posting personal details like your address||sharing educational content related to your career interests": {
+    "ans": "Sharing educational content related to your career interests"
+  },
+  "mcq2|which action can help minimize your digital footprint?|accepting all friend requests without checking||posting personal information openly online||regularly clearing browser history and cookies||using unsecured public wi-fi for banking": {
+    "ans": "Regularly clearing browser history and cookies"
+  },
+  "mcq2|which of the following best describes a digital identity?|only your social media accounts||the collection of data and online profiles that represent you online||your email password||your offline id card information": {
+    "ans": "The collection of data and online profiles that represent you online"
+  },
+  "mcq2|which of the following is a good practice for protecting your digital identity?|clicking unknown links in emails||sharing your login credentials with friends||using strong, unique passwords and enabling two-factor authentication||using the same password across all platforms": {
+    "ans": "Using strong, unique passwords and enabling two-factor authentication"
+  },
+  "mcq2|which of the following is part of your digital identity?|all of the above||comments you leave on blogs or videos||mentions of your name in online news articles||your social media posts": {
+    "ans": "All of the above"
+  },
+  "mcq2|which of these is an example of digital identity information?|family conversations at home||notes written in your diary||printed resumes stored offline||your online reviews and comments": {
+    "ans": "Your online reviews and comments"
+  },
+  "mcq2|your digital identity includes all the following except:|news articles mentioning your name||online reviews you post||photos and videos you upload||your handwritten notes at home": {
+    "ans": "News articles mentioning your name"
+  },
+  "mcq2|in online settings, effective communication becomes more challenging mainly because:|messages are too short||non-verbal cues like facial expressions and tone are missing||people write in complete sentences||the internet is too fast": {
+    "ans": "Non-verbal cues like facial expressions and tone are missing"
+  },
+  "mcq2|what is a good practice when creating a social media profile picture?|avoid adding any photo||use a blurry image of a landscape||use a cartoon or random image||use a clear and professional photo of yourself": {
+    "ans": "Use a clear and professional photo of yourself"
+  },
+  "mcq2|what is a good way to maintain a positive tone online?|add too many emojis||avoid greetings to save time||use all caps to show excitement||use polite and positive wording": {
+    "ans": "Use polite and positive wording"
+  },
+  "mcq2|what is a practical example of social media advocacy?|creating a facebook page for a community clean-up campaign||deleting all social media accounts||posting random memes||sending private messages to family members": {
+    "ans": "Creating a Facebook page for a community clean-up campaign"
+  },
+  "mcq2|what is digital collaboration?|sending messages through social media only||sharing entertainment content online||using online tools and platforms to work together toward a shared goal||working together in the same physical location": {
+    "ans": "Using online tools and platforms to work together toward a shared goal"
+  },
+  "mcq2|what is one benefit of having a strong digital identity?|it allows you to stay completely anonymous||it guarantees you will get a job||it helps create opportunities and builds credibility||it removes the need for privacy settings": {
+    "ans": "It helps create opportunities and builds credibility"
+  },
+  "mcq2|what is the best approach to digital collaboration for most teams?|avoiding technology altogether||combining both synchronous and asynchronous methods based on team goals||using only asynchronous tools||using only real-time tools": {
+    "ans": "Combining both synchronous and asynchronous methods based on team goals"
+  },
+  "mcq2|what is the main goal of communication?|to impress the audience with complex words||to send as many messages as possible||to share information that is understood as intended||to use formal language at all times": {
+    "ans": "To share information that is understood as intended"
+  },
+  "mcq2|what is the main goal of engaging in citizenship through digital technologies?|to create positive community impact using technology||to entertain others online||to express opinions anonymously||to replace traditional community meetings": {
+    "ans": "To create positive community impact using technology"
+  },
+  "mcq2|what is the main risk of public participation in digital spaces?|exposure to criticism or personal safety risks||inability to share content publicly||limited audience reach||reduced visibility of opinions": {
+    "ans": "Exposure to criticism or personal safety risks"
+  },
+  "mcq2|what is the main use of google forms in digital citizenship activities?|creating personal blogs||gathering feedback and community opinions||posting advertisements||streaming videos": {
+    "ans": "Gathering feedback and community opinions"
+  },
+  "mcq2|what should you do if someone creates a fake profile using your pictures?|ignore it and do nothing||post your password publicly to prove your identity||report the fake account and inform your contacts||share the fake profile to get attention": {
+    "ans": "Report the fake account and inform your contacts"
+  },
+  "mcq2|what should you do if you find old unprofessional content on your social media profile?|ask friends to comment on it positively||delete or hide it to maintain a professional image||ignore it and post new content||share it again to gain attention": {
+    "ans": "Delete or hide it to maintain a professional image"
+  },
+  "mcq2|which of the following best defines a digital citizen?|someone who avoids using technology for civic engagement||someone who engages responsibly and effectively in digital society||someone who has a social media account||someone who uses the internet for gaming and socializing": {
+    "ans": "Someone who engages responsibly and effectively in digital society"
+  },
+  "mcq2|which of the following can help build trust and credibility in your digital identity?|avoiding all online interactions||keeping a clean and professional online presence||posting personal financial details||sharing fake news to get attention": {
+    "ans": "Keeping a clean and professional online presence"
+  },
+  "mcq2|which of the following can positively impact your digital identity?|posting offensive comments||sharing private personal information publicly||sharing useful and inspiring posts||using fake names and photos": {
+    "ans": "Sharing useful and inspiring posts"
+  },
+  "mcq2|which of the following is a good practice for active listening during virtual calls?|check your emails while others talk||interrupt to share your own ideas||turn off your camera and stay silent||wait for the speaker to finish before replying": {
+    "ans": "Wait for the speaker to finish before replying"
+  },
+  "mcq2|which of the following is a safe digital practice?|sharing your password with close friends||turning off all security settings||using strong, unique passwords for each account||using the same password for all platforms": {
+    "ans": "Using strong, unique passwords for each account"
+  },
+  "mcq2|which of the following is an example of asynchronous collaboration?|adding comments to a shared google doc after others have logged off||brainstorming ideas on a live zoom call||co-editing a document in real time||participating in a live chat on teams": {
+    "ans": "Co-editing a document in real time"
+  },
+  "mcq2|which of the following is an example of digital communication?|sending a message via email or social media||talking face-to-face with a teacher||using a landline phone||writing a letter to a friend": {
+    "ans": "Talking face-to-face with a teacher"
+  },
+  "mcq2|which of the following is an example of real-time (synchronous) collaboration?|co-editing a google doc while discussing ideas in a zoom call||commenting on a shared google doc at different times||posting updates on trello when convenient||recording a video message to watch later": {
+    "ans": "Co-editing a Google Doc while discussing ideas in a Zoom call"
+  },
+  "mcq2|which of the following is an example of working with people anywhere, anytime?|meeting in a single office every day||sending paper letters through the post||teachers in addis ababa and hawassa co-writing lesson plans in google docs||using computers without internet": {
+    "ans": "Teachers in Addis Ababa and Hawassa co-writing lesson plans in Google Docs"
+  },
+  "mcq2|which of the following represents digital etiquette?|ignoring cyberbullying||posting personal details on public platforms||sharing copyrighted content||using polite and respectful language in online discussions": {
+    "ans": "Using polite and respectful language in online discussions"
+  },
+  "mcq2|which principle focuses on making your message easy to read and understand?|clarity||engagement||respect||tone": {
+    "ans": "Clarity"
+  },
+  "mcq2|why should you check privacy settings regularly?|to allow everyone to see your information||to ensure only trusted people can access your content||to make your account public for more followers||to reset your password automatically": {
+    "ans": "To ensure only trusted people can access your content"
+  },
+  "mcq2|why should you separate personal and professional accounts online?|to confuse employers||to hide from your friends||to increase the number of accounts you manage||to keep your professional image focused and clean": {
+    "ans": "To keep your professional image focused and clean"
+  },
+  "mcq2|consistency in content ensures:|different colors every time||random styles||the same font, tone, and format throughout||unrelated topics": {
+    "ans": "The same font, tone, and format throughout"
+  },
+  "mcq2|images as digital content are mainly used to:|deliver background music||grab attention and support visual storytelling||record spoken messages||replace text completely": {
+    "ans": "Grab attention and support visual storytelling"
+  },
+  "mcq2|what is the main factor to consider when selecting a content creation tool?|ease of use and features||font type||popularity||screen size": {
+    "ans": "Ease of use and features"
+  },
+  "mcq2|what is the purpose of the editing and refining stage?|to add unnecessary content||to publish content immediately||to reduce quality||to review and improve clarity, visuals, and engagement": {
+    "ans": "To review and improve clarity, visuals, and engagement"
+  },
+  "mcq2|which canva feature allows users to adjust image brightness and color?|effects||format tab||layers||shapes": {
+    "ans": "Effects"
+  },
+  "mcq2|which of the following is an example of text-based digital content?|blog post||infographic||podcast||video tutorial": {
+    "ans": "Blog post"
+  },
+  "mcq2|which software is commonly used for image creation and editing?|audacity||canva||clipchamp||microsoft excel": {
+    "ans": "Clipchamp"
+  },
+  "mcq2|what does exporting your project mean?|converting it into a final shareable format such as mp4 or pdf||copying media from the internet||deleting old versions||sharing your project with others online": {
+    "ans": "Sharing your project with others online"
+  },
+  "mcq2|what file format is most suitable for exporting a video-based multimedia project?|docx||mp4||txt||xlsx": {
+    "ans": "MP4"
+  },
+  "mcq2|what is the main purpose of integrating multiple digital products before publishing?|to combine elements into a cohesive, professional project||to ensure it can be printed||to increase download speed||to make the file size smaller": {
+    "ans": "To combine elements into a cohesive, professional project"
+  },
+  "mcq2|which factor is most important when choosing a distribution channel?|the amount of free storage it offers||the color of the platform’s interface||the number of fonts available||the size of your audience on that platform": {
+    "ans": "The size of your audience on that platform"
+  },
+  "mcq2|which of the following best describes “promotion” in digital content?|actively increasing awareness and engagement for your content||backing up files to a secure location||compressing images for faster loading||editing your video before publishing": {
+    "ans": "Actively increasing awareness and engagement for your content"
+  },
+  "mcq2|which of the following is not a reason why integration is important?|it enhances engagement by appealing to multiple senses||it improves understanding and retention||it makes content more professional and visually appealing||it reduces creativity and originality": {
+    "ans": "It reduces creativity and originality"
+  },
+  "mcq2|which of the following tools can be used to merge text, images, audio, and video into one product?|adobe reader||canva or powerpoint||excel||notepad": {
+    "ans": "Canva or PowerPoint"
+  },
+  "mcq2|which statement is true about publishing digital content?|it prepares your work for sharing in a usable format||it’s only necessary if you’re selling your work||it’s the same as integrating content||once published, you can never edit it again": {
+    "ans": "It prepares your work for sharing in a usable format"
+  },
+  "mcq2|why should digital content be evaluated for relevance and accuracy before integration?|to ensure correctness and appropriateness of materials||to make the file smaller||to make the project more colorful||to save time during editing": {
+    "ans": "To ensure correctness and appropriateness of materials"
+  },
+  "mcq2|what should content creators always do before publishing digital content?|avoid using tables or graphs||check the source and verify the facts||copy data from online sources||use as much data as possible": {
+    "ans": "Check the source and verify the facts"
+  },
+  "mcq2|what turns raw data into facts?|adding images and videos||collecting it from the internet||making it visually attractive||processing and verifying the data": {
+    "ans": "Processing and verifying the data"
+  },
+  "mcq2|when using data in digital content, which of the following is a best practice?|copying data without checking accuracy||ignoring data sources||presenting verified data clearly with proper context||relying on opinions rather than facts": {
+    "ans": "Presenting verified data clearly with proper context"
+  },
+  "mcq2|which of the following is an example of raw data?|a bar graph showing students’ scores||a paragraph analyzing students’ performance||a table listing names, ages, cities, and scores||“saba scored the highest with 90 points.”": {
+    "ans": "A bar graph showing students’ scores"
+  },
+  "mcq2|which of the following is free for anyone to use?|a copyrighted image||an original infographic||facts and raw data||the creative design of a report": {
+    "ans": "Facts and raw data"
+  },
+  "mcq2|which of the following statements about raw data is true?|it already provides insights||it is always copyrighted||it must be processed to become meaningful||it tells a complete story": {
+    "ans": "It must be processed to become meaningful"
+  },
+  "mcq2|why is verifying data important in digital content creation?|to earn copyright protection||to improve computer performance||to make content look attractive||to prevent misinformation and maintain credibility": {
+    "ans": "To prevent misinformation and maintain credibility"
+  },
+  "mcq2|a company wants to ensure secure access to its financial systems for employees. which method is most secure?|no password||shared passwords||simple pin only||two-factor authentication (2fa)": {
+    "ans": "Two-factor authentication (2FA)"
+  },
+  "mcq2|when exporting a resume as a pdf or sharing a link, what strategic step should you take to ensure the intended recipients can access your document?|double-check that sharing permissions are set to anyone with the link can view.||ignore sharing permissions and send the link immediately.||only print a hard copy and avoid digital sharing.||share the document without reviewing its content.": {
+    "ans": "Double-check that sharing permissions are set to Anyone with the link can view."
+  },
+  "mcq2|which strategy best ensures the security of your payment system when launching an online tutoring business?|link your payment system to a secure bank account, enable two-factor authentication, and keep personal financial details private.||link your payment system to any account, disable security features, and post your financial details online.||use only cash payments, avoid authentication, and share your card details with clients.||use unsecured payment platforms, ignore authentication, and allow clients access to your bank account.": {
+    "ans": "Link your payment system to a secure bank account, enable two-factor authentication, and keep personal financial details private."
+  },
+  "mcq2|to identify your target audience for a digital service, what is the best approach?|ask yourself who your customers are, define their age, location, needs, and interests.||choose customers randomly without considering their characteristics.||only focus on the product and ignore the audience.||select the audience based on the popularity of your service alone.": {
+    "ans": "Ask yourself who your customers are, define their age, location, needs, and interests."
+  },
+  "mcq2|imagine you are creating a portfolio to showcase your skills and services. based on the information provided, how would you strategically organize the \"skills / services\" section to ensure it is clear, easy to scan, and effectively communicates your abilities to potential employers? provide reasoning for your choices.|highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills.||include random skills without categorization or structure.||list only technical skills and ignore creative and soft skills.||use lengthy paragraphs to describe each skill in detail.": {
+    "ans": "Highlight skills using icons or bullet points, categorizing them into technical, creative, and soft skills."
+  },
+  "mcq2|you write a php script to fetch all records from a users table. you use $result = $conn->query(\"select * from users\");. which method correctly loops through each row and prints the name column?|$row = $result->fetch_object(); echo $row['name'];||for($i=0; $i < $result->num_rows; $i++) { echo $result[$i]['name']; }||foreach($result as $row) { echo $row->name; }||while($row = $result->fetch_assoc()) { echo $row['name']; }": {
+    "ans": "while($row = $result->fetch_assoc()) { echo $row['name']; }"
+  },
+  "mcq2|a developer uses the <img> tag with src=\"photo.jpg\" and alt=\"my photo\". the image does not load because the file name is actually photo.jpg (capital p). what happens on the webpage?|a broken image icon is shown, and the alt text \"my photo\" appears.||nothing the browser automatically corrects the case.||the alt text is ignored and nothing is shown.||the page crashes with an error message.": {
+    "ans": "A broken image icon is shown, and the alt text \"My photo\" appears."
+  },
+  "mcq2|which data type stores text?|boolean||integer||string||tuple": {
+    "ans": "String"
+  },
+  "mcq2|a developer needs a 2x3 matrix of zeros. which code is correct?|np.array(2,3)||np.ones((2,3))||np.range(2,3)||np.zeros((2,3))": {
+    "ans": "np.zeros((2,3))"
+  },
+  "mcq2|a user installs a financial app from an unofficial website because it offers “extra features.” what is the most likely risk?|data theft or malware infection||faster transactions||improved performance||lower transaction fees": {
+    "ans": "Data theft or malware infection"
+  },
+  "mcq2|imagine you are advising a friend who wants to improve their professional visibility online. based on the concepts of digital portfolios, what strategic steps would you recommend to ensure their portfolio is dynamic, easy to update, and accessible worldwide?|advise them to only list their skills in a text document and upload it to a website.||recommend building an online portfolio that showcases their work, achievements, and skills with examples and creative presentation.||suggest they create a printed cv and mail it to employers.||tell them to use social media exclusively for professional networking": {
+    "ans": "Recommend building an online portfolio that showcases their work, achievements, and skills with examples and creative presentation."
+  },
+  "mcq2|how would you evaluate the effectiveness of a peer s digital portfolio during a review session, and what criteria would you use to provide constructive feedback?|evaluate the design, content, professional tone, and how well the portfolio showcases skills and work samples, then provide specific suggestions for improvement.||focus only on spelling and grammar errors.||ignore the content and only comment on the color scheme.||only check if the portfolio has a lot of pages.": {
+    "ans": "Evaluate the design, content, professional tone, and how well the portfolio showcases skills and work samples, then provide specific suggestions for improvement."
+  },
+  "mcq2|analyze how the flexibility feature of the gig economy can impact a student's ability to balance work and study. provide reasoning for your answer.|flexibility allows students to work only during weekends, limiting their earning potential.||flexibility enables students to choose when and how much they work, helping them balance work and study effectively.||flexibility forces students to work fixed hours, making it difficult to manage their studies.||flexibility means students must work for a single employer, reducing their options.": {
+    "ans": "Flexibility enables students to choose when and how much they work, helping them balance work and study effectively."
+  },
+  "mcq2|you have a for loop: for ($i = 1; $i <= 5; $i++). inside, you have if ($i == 3) break;. what numbers are printed?|1, 2||1, 2, 3||1, 2, 3, 4, 5||1, 2, 4, 5": {
+    "ans": "1, 2, 4, 5"
+  },
+  "mcq2|during an ict class, several computers freeze after a software update. what is the most likely cause of the problem?|broken monitors||incompatible or faulty software update||lack of electricity||students are overusing computers": {
+    "ans": "Incompatible or faulty software update"
+  },
+  "mcq2|a student is good at excel but struggles with automation and dashboards. what should they do?|focus on improving automation and data visualization skills||ignore weak areas||only practice typing||stop using excel": {
+    "ans": "Focus on improving automation and data visualization skills"
+  },
+  "mcq2|what is numpy mainly used for?|file storage||networking||numerical computation||web design": {
+    "ans": "Numerical computation"
+  },
+  "mcq2|a teacher needs to store student names in order and allow duplicates. which structure should be used?|dictionary||list||set||tuple": {
+    "ans": "Dictionary"
   }
 }
