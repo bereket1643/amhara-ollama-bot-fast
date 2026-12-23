@@ -4772,5 +4772,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you are creating a newsletter and want text arranged in three columns. what should you do?|design tab → themes||insert table||insert → shapes||layout tab → columns → three": {
+    "ans": "Layout tab → Columns → Three"
+  },
+  "mcq2|a user renames video.mp4 to video.mp3 without conversion software. what will most likely happen?|file becomes audio successfully||file becomes corrupted or unplayable||file plays faster||file size reduces automatically": {
+    "ans": "File becomes corrupted or unplayable"
   }
 }
