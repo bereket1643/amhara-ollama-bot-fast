@@ -4891,5 +4891,14 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|what is the safest source for downloading apps?|email attachments||official app store||random websites||unknown links": {
+    "ans": "Official app store"
+  },
+  "mcq2|you type www.google.com, what is this?|app||file||folder||url": {
+    "ans": "URL"
+  },
+  "mcq2|why are specialized digital tools more effective than general-purpose tools in professional fields?|they are cheaper||they are easier to install||they do not require internet||they perform specific tasks more accurately and efficiently||they replace human workers completely": {
+    "ans": "They perform specific tasks more accurately and efficiently"
   }
 }
