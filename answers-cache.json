@@ -4589,5 +4589,79 @@
   },
   "mcq2|which of these ai features helps recommend youtube videos?|fixed programming rules||manual input by users||random selection||user behavior and viewing patterns": {
     "ans": "User behavior and viewing patterns"
+  },
+  "mcq2|what should you do if ai output seems incomplete or unclear?|accept it as correct||rephrase your request or provide more details||share personal info for better results||stop using ai": {
+    "ans": "Rephrase your request or provide more details"
+  },
+  "mcq2|which is a key step when accessing a specialized web-based tool?|create a backup||log in with a username and password||open excel||open photoshop offline": {
+    "ans": "Log in with a username and password"
+  },
+  "mcq2|how does ai assist in healthcare?|by cleaning hospital rooms||by cooking meals||by detecting diseases from medical images||by playing music for patients": {
+    "ans": "By detecting diseases from medical images"
+  },
+  "mcq2|which of the following is an ai-powered digital tool?|calculator||google translate||microsoft word||vlc media player": {
+    "ans": "Google Translate"
+  },
+  "mcq2|which of these is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather apps": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|which tool would a teacher use to share lessons, assignments, and grades online?|google classroom||photoshop||quickbooks||solidworks": {
+    "ans": "Google Classroom"
+  },
+  "mcq2|which of the following is a way to access web-based tools?|accessing them via usb drives only||installing them from a cd only||opening a browser and typing the url||using offline shortcuts exclusively": {
+    "ans": "Opening a browser and typing the URL"
+  },
+  "mcq2|which component of web-based tools usually displays an overview of tasks or classes?|dashboard/home screen||menus & navigation bar||search bar||settings tab": {
+    "ans": "Dashboard/Home Screen"
+  },
+  "mcq2|how does ai support education?|assigns homework automatically||only grades multiple-choice tests||provides personalized quizzes and feedback||replaces teachers entirely": {
+    "ans": "Provides personalized quizzes and feedback"
+  },
+  "mcq2|what is the main function of ai-powered digital tools?|follow fixed instructions only||learn from data and provide intelligent suggestions||provide entertainment||replace human workers completely": {
+    "ans": "Learn from data and provide intelligent suggestions"
+  },
+  "mcq2|how can ai be used in agriculture?|to create music playlists||to design buildings||to monitor crop health using drones||to recommend movies": {
+    "ans": "To monitor crop health using drones"
+  },
+  "mcq2|which tab in google classroom shows teachers and classmates?|assignments||dashboard||people||stream": {
+    "ans": "People"
+  },
+  "mcq2|why do engineers use cad software?|to design blueprints and 3d models accurately||to edit videos||to manage classroom assignments||to track crops": {
+    "ans": "To design blueprints and 3D models accurately"
+  },
+  "mcq2|which of the following is not an example of specialized tools in the content?|autocad||google classroom||microsoft word||quickbooks": {
+    "ans": "Google Classroom"
+  },
+  "mcq2|how can desktop-based tools like excel help business decision-making?|by delivering online lessons||by editing images and videos||by managing large amounts of data and calculations efficiently||by tracking weather patterns": {
+    "ans": "By managing large amounts of data and calculations efficiently"
+  },
+  "mcq2|which of these ai applications helps with navigation?|chatgpt||google maps||grammarly||youtube": {
+    "ans": "Google Maps"
+  },
+  "mcq2|which specialized tool would help a sales analyst track weekly product sales?|autocad||google classroom||microsoft excel||weather app": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|which of the following is an example of ai in smartphones?|alarm clock||calculator||face unlock||word processor": {
+    "ans": "Face Unlock"
+  },
+  "mcq2|how does ai learn?|by analyzing data and recognizing patterns||by being installed on a computer||by following pre-set rules only||by using a calculator": {
+    "ans": "By analyzing data and recognizing patterns"
+  },
+  "mcq2|your screen flickers while working. what could be the cause?|battery problem||display problem||network problem||sound problem": {
+    "ans": "Display problem"
+  },
+  "mcq2|your device is slow and disk storage is full. what should you do?|delete unnecessary files||disconnect keyboard||increase volume||restart monitor": {
+    "ans": "Delete unnecessary files"
+  },
+  "chk2|label the following parts on a laptop image|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you need to find all pdf files, what should you type in search?|*.pdf||file||name||type all": {
+    "ans": "*.pdf"
+  },
+  "mcq2|what is the primary function of a mouse or touchpad?|connect to internet.||display images||input data/movement||store files": {
+    "ans": "Input data/movement"
   }
 }
