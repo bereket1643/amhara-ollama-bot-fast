@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T07:29:31.568Z",
-  "updatedAt": "2026-12-23T09:58:49.182Z",
+  "updatedAt": "2026-12-23T10:08:02.354Z",
   "running": false,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 4,
@@ -30,5 +30,6 @@
       "error": ""
     }
   ],
-  "finishedAt": "2026-12-23T09:58:49.182Z"
+  "finishedAt": "2026-12-23T09:58:49.182Z",
+  "error": "No valid students provided. Format: username:password (one per line)"
 }
