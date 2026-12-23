@@ -12,6 +12,7 @@ const COURSES_RAW = process.env.COURSES || "2,3,4";
 const STUDENTS_RAW = process.env.STUDENTS || "";
 const TEST_ONLY = process.env.TEST_ONLY === "1" || process.env.TEST_ONLY === "true";
 const GIT_AUTO_COMMIT = process.env.GIT_AUTO_COMMIT === "1";
+const CONCURRENCY = Math.max(1, Number(process.env.CONCURRENCY || 8));
 
 const CACHE_FILE = path.join(process.cwd(), "answers-cache.json");
 const STATUS_FILE = path.join(process.cwd(), "status.json");
@@ -20,12 +21,6 @@ const WORD_NUMS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const normText = (s) => String(s || "").replace(/\s+/g, " ").trim();
 const normKey = (s) => normText(s).toLowerCase();
-
-function maskUser(u) {
-  const s = String(u || "").trim();
-  if (s.length <= 3) return "***";
-  return s.slice(0, 3) + "***";
-}
 
 function loadJson(filePath, fallback) {
   try {
@@ -149,7 +144,7 @@ function storeCheckCache(cache, qText, opts, pickedIndices) {
   }
 }
 
-// ---------- Moodle HTTP Session with CookieJar + 5x Patient Auto-Retry ----------
+// ---------- Fast Moodle HTTP Session ----------
 class MoodleSession {
   constructor(baseUrl) {
     this.baseUrl = baseUrl;
@@ -188,11 +183,10 @@ class MoodleSession {
     let body = options.body;
     let headers = {
       "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-      "Connection": "close",
       ...(options.headers || {})
     };
 
-    const maxRetries = options.maxRetries || 5;
+    const maxRetries = options.maxRetries || 3;
 
     for (let hop = 0; hop <= maxRedirects; hop++) {
       const cookieStr = this.getCookieHeader();
@@ -203,7 +197,7 @@ class MoodleSession {
       let lastErr;
       for (let attempt = 1; attempt <= maxRetries; attempt++) {
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), options.timeoutMs || 60000);
+        const timer = setTimeout(() => controller.abort(), options.timeoutMs || 15000);
         try {
           res = await fetch(url, {
             method,
@@ -220,7 +214,7 @@ class MoodleSession {
             ? (err.cause.code || err.cause.message || String(err.cause))
             : err.message;
           if (attempt < maxRetries) {
-            const waitMs = 3000 * attempt;
+            const waitMs = 1000 * attempt;
             console.warn(`  [Retry ${attempt}/${maxRetries} in ${waitMs / 1000}s] ${url} -> ${causeMsg}`);
             await sleep(waitMs);
           }
@@ -453,7 +447,6 @@ function extractCleanText($, el, stripAnswerNum = false) {
   return normText(clone.text());
 }
 
-// Moodle 3 & Moodle 4 compatible option text extractor
 function extractOptionText($, $q, inputEl) {
   const $inp = $(inputEl);
   const id = $inp.attr("id");
@@ -656,7 +649,7 @@ async function callOllamaGenerate(prompt, formatJson = true, maxPredict = 64, nu
     } catch (err) {
       if (attempt === 3) throw err;
       console.warn(`  Ollama retry ${attempt}/3: ${err.message}`);
-      await sleep(2500);
+      await sleep(2000);
     } finally {
       clearTimeout(timer);
     }
@@ -804,15 +797,27 @@ async function markDocDone(session, html, $, pageUrl) {
   return false;
 }
 
-// Slow & steady sequential note processing (BATCH = 1) to avoid server timeouts
+// Fast parallel batch helper
+async function runPool(items, concurrency, worker) {
+  let idx = 0;
+  const runners = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (idx < items.length) {
+      const cur = items[idx++];
+      await worker(cur);
+    }
+  });
+  await Promise.all(runners);
+}
+
+// Ultra-fast parallel note processing (8 at a time, zero sleep)
 async function processCourseNotes(session, notes, stats) {
-  for (const note of notes) {
+  await runPool(notes, CONCURRENCY, async (note) => {
     try {
-      if (note.manualCmid) {
-        await session.markDoneManual(note.manualCmid);
-      }
-      const res = await session.getHtml(note.href);
-      if (res.isHtml && res.$) {
+      const tasks = [session.getHtml(note.href)];
+      if (note.manualCmid) tasks.push(session.markDoneManual(note.manualCmid));
+      const [res] = await Promise.all(tasks);
+
+      if (res && res.isHtml && res.$) {
         if (res.url.includes("/mod/book/view.php")) {
           const chUrls = new Set();
           res.$('a[href*="chapterid="]').each((_, a) => {
@@ -822,19 +827,21 @@ async function processCourseNotes(session, notes, stats) {
               if (u.toString() !== res.url) chUrls.add(u.toString());
             } catch (_) {}
           });
-          for (const cu of Array.from(chUrls).slice(0, 15)) {
-            await session.getHtml(cu).catch(() => {});
-            await sleep(300);
+          if (chUrls.size > 0) {
+            await runPool(Array.from(chUrls).slice(0, 15), CONCURRENCY, async (cu) => {
+              await session.getHtml(cu).catch(() => {});
+            });
           }
         }
-        await markDocDone(session, res.html, res.$, res.url);
+        if (!note.manualCmid) {
+          await markDocDone(session, res.html, res.$, res.url);
+        }
       }
       stats.notesDone++;
     } catch (err) {
       console.warn(`  Note error (${note.name.slice(0, 30)}): ${err.message}`);
     }
-    await sleep(500);
-  }
+  });
 }
 
 async function solveQuiz(session, quiz, cache, stats, allowReattempt = false) {
@@ -1074,7 +1081,6 @@ async function solveQuiz(session, quiz, cache, stats, allowReattempt = false) {
     params.set(nextName, nextBtn.val() || normText(nextBtn.text()) || "Next page");
     if (!params.get("sesskey") && session.sesskey) params.set("sesskey", session.sesskey);
 
-    await sleep(400);
     cur = await session.postForm(actionUrl, params);
   }
 }
@@ -1104,7 +1110,7 @@ async function scanCourseAllItems(session, courseId) {
     } catch (_) {}
   });
 
-  for (const su of Array.from(secUrls).slice(0, 40)) {
+  await runPool(Array.from(secUrls).slice(0, 40), CONCURRENCY, async (su) => {
     try {
       const sp = await session.getHtml(su);
       if (sp.isHtml && sp.$) {
@@ -1118,14 +1124,14 @@ async function scanCourseAllItems(session, courseId) {
         }
       }
     } catch (_) {}
-    await sleep(250);
-  }
+  });
 
   return { accessible: true, items: Array.from(allItems.values()), cert };
 }
 
 async function runCourse(session, courseId, cache, stats) {
   const maxCertRounds = 3;
+  let finalCert = { found: false, open: false };
 
   for (let round = 1; round <= maxCertRounds; round++) {
     const attemptedNotes = new Set();
@@ -1141,9 +1147,11 @@ async function runCourse(session, courseId, cache, stats) {
       const scan = await scanCourseAllItems(session, courseId);
       if (!scan.accessible) {
         console.log(`  Course ${courseId}: unavailable / not enrolled.`);
+        stats.certs[String(courseId)] = "N/A";
         return;
       }
       lastCert = scan.cert;
+      finalCert = lastCert;
 
       const pendingNotes = scan.items.filter((it) => !it.done && !it.isQuiz && !attemptedNotes.has(it.href));
       const pendingQuizzes = scan.items
@@ -1154,13 +1162,14 @@ async function runCourse(session, courseId, cache, stats) {
         console.log(`  [TEST_ONLY] Course ${courseId}: found ${scan.items.length} total items | ${pendingNotes.length} pending notes | ${pendingQuizzes.length} pending quizzes | Cert: ${lastCert.found ? (lastCert.open ? "OPEN" : "LOCKED") : "N/A"}`);
         stats.notesFound = (stats.notesFound || 0) + pendingNotes.length;
         stats.quizzesFound = (stats.quizzesFound || 0) + pendingQuizzes.length;
+        stats.certs[String(courseId)] = finalCert.found ? (finalCert.open ? "OPEN" : "LOCKED") : "N/A";
         return;
       }
 
       if (pendingNotes.length === 0 && pendingQuizzes.length === 0) break;
 
       if (pendingNotes.length > 0) {
-        console.log(`  [Course ${courseId}] R${round} Pass ${pass}: processing ${pendingNotes.length} note(s)...`);
+        console.log(`  [Course ${courseId}] R${round} Pass ${pass}: processing ${pendingNotes.length} note(s) (x${CONCURRENCY})...`);
         pendingNotes.forEach((n) => attemptedNotes.add(n.href));
         await processCourseNotes(session, pendingNotes, stats);
       }
@@ -1173,7 +1182,6 @@ async function runCourse(session, courseId, cache, stats) {
         } catch (err) {
           console.warn(`  Quiz error (${quiz.name}): ${err.message}`);
         }
-        await sleep(500);
       }
     }
 
@@ -1182,6 +1190,8 @@ async function runCourse(session, courseId, cache, stats) {
       break;
     }
   }
+
+  stats.certs[String(courseId)] = finalCert.found ? (finalCert.open ? "OPEN" : "LOCKED") : "N/A";
 }
 
 function gitSaveProgress(label) {
@@ -1219,7 +1229,7 @@ async function main() {
     throw new Error("No valid students provided. Format: username:password (one per line)");
   }
 
-  console.log(`Mode: ${TEST_ONLY ? "TEST_ONLY (no submissions)" : "LIVE"} | Model: ${OLLAMA_MODEL} | Courses: ${courses.join(", ")} | Students: ${students.length}`);
+  console.log(`Mode: ${TEST_ONLY ? "TEST_ONLY (no submissions)" : "LIVE"} | Model: ${OLLAMA_MODEL} | Concurrency: ${CONCURRENCY} | Courses: ${courses.join(", ")} | Students: ${students.length}`);
 
   const ollamaSec = await preflightOllamaCheck();
   const cache = loadJson(CACHE_FILE, {});
@@ -1241,7 +1251,7 @@ async function main() {
 
   for (let i = 0; i < students.length; i++) {
     const st = students[i];
-    const tag = `S${i + 1}/${students.length} (${maskUser(st.username)})`;
+    const tag = `S${i + 1}/${students.length} (${st.username})`;
     const t0 = Date.now();
     const stats = {
       notesDone: 0,
@@ -1251,9 +1261,10 @@ async function main() {
       ollamaCalls: 0,
       fallbackGuesses: 0,
       unsupported: 0,
-      skipped: 0
+      skipped: 0,
+      certs: {}
     };
-    const resultEntry = { student: maskUser(st.username), ok: false, durationSec: 0, ...stats, error: "" };
+    const resultEntry = { student: st.username, ok: false, durationSec: 0, ...stats, error: "" };
 
     console.log(`\n=== ${tag} ===`);
     try {
@@ -1278,9 +1289,9 @@ async function main() {
 
     saveJson(CACHE_FILE, cache);
     saveJson(STATUS_FILE, status);
-    const g = gitSaveProgress(`student-${i + 1}`);
+    const g = gitSaveProgress(`${st.username}`);
     if (!g.ok) {
-      status.gitWarnings.push(`S${i + 1}: ${g.error}`);
+      status.gitWarnings.push(`S${i + 1} (${st.username}): ${g.error}`);
       saveJson(STATUS_FILE, status);
     }
   }
