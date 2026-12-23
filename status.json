@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T16:48:55.237Z",
-  "updatedAt": "2026-12-23T17:00:56.967Z",
+  "updatedAt": "2026-12-23T17:01:56.967Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1579,
+  "cacheSize": 1580,
   "gitWarnings": [],
   "logs": [
     "[16:48:52] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -37,7 +37,14 @@
     "[16:59:15] Submitted quiz: M2 Session 1 Self-check Quiz",
     "[16:59:22] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[16:59:56] Submitted quiz: M2 Session 2 Self-check Quiz",
-    "[17:00:06] [Course 2] Quiz: M2 Session 3 Self-check Quiz"
+    "[17:00:06] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[17:01:14] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[17:01:21] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[17:01:26] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[17:01:37] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[17:01:45] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[17:01:45] [Course 2] Certificate still locked — starting recovery round 2/3...",
+    "[17:01:52] [Course 2] R2 Pass 1: processing 121 note(s) (x8)..."
   ],
   "results": []
 }
