@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T19:29:09.646Z",
-  "updatedAt": "2026-12-23T19:35:44.543Z",
+  "updatedAt": "2026-12-23T19:35:46.600Z",
   "running": true,
   "currentStudent": "motta_sec920_@gmail.com",
   "currentStep": "Course 2...",
@@ -11,7 +11,7 @@
     "2"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1617,
   "gitWarnings": [],
   "logs": [
@@ -59,7 +59,26 @@
     "[19:33:49] [WARN] [WARN] Unsupported drag-and-drop question detected in: Final Assessment Quiz",
     "[19:35:37] Submitted quiz: Final Assessment Quiz",
     "[19:35:41] [Course 2] R1 Pass 7: processing 1 note(s) (x8)...",
-    "[19:35:44] [Course 2] Certificate is OPEN!"
+    "[19:35:44] [Course 2] Certificate is OPEN!",
+    "[19:35:46] [OK] Pushed answers-cache.json & status.json to main (motta_sec920_@gmail.com-c2)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec920_@gmail.com",
+      "ok": true,
+      "durationSec": 395,
+      "notesDone": 122,
+      "quizzesDone": 6,
+      "questionsAnswered": 125,
+      "cacheHits": 104,
+      "ollamaCalls": 21,
+      "fallbackGuesses": 0,
+      "unsupported": 1,
+      "skipped": 0,
+      "certs": {
+        "2": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
