@@ -4517,5 +4517,41 @@
   },
   "mcq2|which of the following is an example of a healthcare digital tool?|electronic health records (ehr)||excel||premiere pro||solidworks": {
     "ans": "Electronic Health Records (EHR)"
+  },
+  "mcq2|which of the following is an example of a specialized tool in education?|autocad||google classroom||photoshop||quickbooks": {
+    "ans": "AutoCAD"
+  },
+  "mcq2|which of the following is an example of a desktop-based specialized tool?|google classroom||microsoft excel||moodle||weather app": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|what is one key reason specialized digital tools matter?|they allow workers to handle large amounts of data easily||they make hardware unnecessary||they reduce internet usage||they replace all human decisions": {
+    "ans": "They allow workers to handle large amounts of data easily"
+  },
+  "mcq2|what should you do if an ai tool gives an answer that seems unclear or incomplete?|accept it without checking||rephrase your question or provide more details||share personal information for better results||stop using the tool": {
+    "ans": "Rephrase your question or provide more details"
+  },
+  "mcq2|what makes ai different from traditional software?|it can learn and improve from data||it is always faster than humans||it requires no electricity to function||it works only when connected to the internet": {
+    "ans": "It can learn and improve from data"
+  },
+  "mcq2|which ai tool can translate text, speech, and images instantly?|chatgpt||google translate||grammarly||microsoft excel": {
+    "ans": "Google Translate"
+  },
+  "mcq2|which ai tool can help you correct grammar and improve writing?|google maps||grammarly||microsoft paint||vlc media player": {
+    "ans": "Grammarly"
+  },
+  "mcq2|why is it important to evaluate ai outputs before applying them in a professional setting?|because ai always gives wrong answers||because ai can only work offline||it is not important||to ensure decisions based on ai results are accurate and ethical": {
+    "ans": "To ensure decisions based on AI results are accurate and ethical"
+  },
+  "mcq2|what is an important step when interacting with ai tools?|ignoring outputs||providing random commands||sharing passwords||typing or speaking clearly": {
+    "ans": "Typing or speaking clearly"
+  },
+  "mcq2|which of the following is an example of ai in daily life?|sending an email manually||unlocking a smartphone with face recognition||using a calculator to solve equations||writing in a notebook": {
+    "ans": "Unlocking a smartphone with face recognition"
+  },
+  "mcq2|which of the following is not a responsible use of ai in education?|asking ai to explain a difficult math problem||copying ai-generated answers directly into an exam||using ai to check spelling and grammar in an assignment||using ai to summarize a long article for easier understanding": {
+    "ans": "Copying AI-generated answers directly into an exam"
+  },
+  "mcq2|what is the main role of ai in transportation?|designing music playlists||editing documents||predicting traffic and suggesting routes||translating languages": {
+    "ans": "Predicting traffic and suggesting routes"
   }
 }
