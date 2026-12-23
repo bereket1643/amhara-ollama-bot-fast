@@ -4553,5 +4553,41 @@
   },
   "mcq2|what is the main role of ai in transportation?|designing music playlists||editing documents||predicting traffic and suggesting routes||translating languages": {
     "ans": "Predicting traffic and suggesting routes"
+  },
+  "mcq2|what is an example of ai assisting in online shopping?|chatbots answering product questions||face unlock on phones||google maps finding routes||grammarly checking grammar": {
+    "ans": "Chatbots answering product questions"
+  },
+  "mcq2|what should users do when using specialized tools on a shared computer?|always log out||disable security features||keep logged in||share passwords": {
+    "ans": "Always log out"
+  },
+  "mcq2|how can specialized tools improve career efficiency?|by eliminating all decision-making||by making professional tasks faster and more reliable||by providing entertainment||by reducing training requirements": {
+    "ans": "By making professional tasks faster and more reliable"
+  },
+  "mcq2|which of the following tools can be accessed offline?|autocad desktop version||google classroom||moodle||web-based farm apps": {
+    "ans": "AutoCAD Desktop version"
+  },
+  "mcq2|which ai tool can answer: questions and provide conversational responses?|chatgpt||google maps||google translate||grammarly": {
+    "ans": "ChatGPT"
+  },
+  "mcq2|what is one function of web-based specialized tools?|allow access directly through a browser||are used only for entertainment||cannot manage large data||require no internet": {
+    "ans": "Allow access directly through a browser"
+  },
+  "mcq2|which of the following is a security practice recommended for specialized tools?|disable security features for convenience||save passwords in shared folders||share your password with colleagues||use a strong password with letters, numbers, and symbols": {
+    "ans": "Use a strong password with letters, numbers, and symbols"
+  },
+  "mcq2|which tab in google classroom allows viewing announcements and materials?|dashboard||grades||people||stream": {
+    "ans": "Dashboard"
+  },
+  "mcq2|which digital tool helps shop owners record sales and check best-selling products?|autocad||google classroom||photoshop||quickbooks or pos systems": {
+    "ans": "QuickBooks or POS systems"
+  },
+  "mcq2|which ai tool can assist with grammar and writing improvement?|chatgpt||google maps||google translate||grammarly": {
+    "ans": "Grammarly"
+  },
+  "mcq2|what is one reason professionals in different fields rely on digital tools?|to create entertainment content||to perform tasks efficiently and accurately||to play games||to reduce need for teamwork": {
+    "ans": "To perform tasks efficiently and accurately"
+  },
+  "mcq2|which of these ai features helps recommend youtube videos?|fixed programming rules||manual input by users||random selection||user behavior and viewing patterns": {
+    "ans": "User behavior and viewing patterns"
   }
 }
