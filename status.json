@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T16:48:55.237Z",
-  "updatedAt": "2026-12-23T18:49:57.060Z",
+  "updatedAt": "2026-12-23T18:51:03.270Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,8 +17,6 @@
   "cacheSize": 1594,
   "gitWarnings": [],
   "logs": [
-    "[17:01:21] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
-    "[17:01:26] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[17:01:37] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[17:01:45] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[17:01:45] [Course 2] Certificate still locked — starting recovery round 2/3...",
@@ -266,7 +264,9 @@
     "[18:47:35] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
     "[18:47:35] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz",
     "[18:48:59] Submitted quiz: Module 5 Knowledge Assessment Quiz",
-    "[18:48:59] [Course 4] Quiz: Final Assessment Quiz"
+    "[18:48:59] [Course 4] Quiz: Final Assessment Quiz",
+    "[18:51:00] Submitted quiz: Final Assessment Quiz",
+    "[18:51:03] [Course 4] Certificate is OPEN!"
   ],
   "results": []
 }
