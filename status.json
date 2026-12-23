@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T19:01:35.175Z",
-  "updatedAt": "2026-12-23T19:17:36.530Z",
+  "updatedAt": "2026-12-23T19:18:36.531Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2...",
@@ -98,7 +98,11 @@
     "[19:16:43] [Course 2] Quiz: Module 6 Knowledge Assessment Quiz",
     "[19:16:51] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
     "[19:17:24] Submitted quiz: M7 Session 1 Self-check Quiz",
-    "[19:17:28] [Course 2] Quiz: M7 Session 2 Self-Check Quiz"
+    "[19:17:28] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
+    "[19:17:50] Submitted quiz: M7 Session 2 Self-Check Quiz",
+    "[19:17:54] [Course 2] Certificate still locked — starting recovery round 3/3...",
+    "[19:17:56] [Course 2] R3 Pass 1: processing 121 note(s) (x8)...",
+    "[19:18:16] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
   ],
   "results": []
 }
