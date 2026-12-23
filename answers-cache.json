@@ -4900,5 +4900,33 @@
   },
   "mcq2|why are specialized digital tools more effective than general-purpose tools in professional fields?|they are cheaper||they are easier to install||they do not require internet||they perform specific tasks more accurately and efficiently||they replace human workers completely": {
     "ans": "They perform specific tasks more accurately and efficiently"
+  },
+  "chk2|.exe .jpg .mp3 .docx|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|1. arrange the steps for using a chat platform create an account set up profile start a chat install the app add contacts|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|what happens if you reuse the same password for all accounts?|easier management||faster login only||higher risk of hacking||increased security": {
+    "ans": "Higher risk of hacking"
+  },
+  "mcq2|you are organizing school files, best folder method?|by subject||no folders||one folder only||random names": {
+    "ans": "By subject"
+  },
+  "mcq2|you want to organize files on your computer. what should you use?|calculator||file explorer||media player||paint": {
+    "ans": "File Explorer"
+  },
+  "mcq2|you need a record of communication for future reference. what should you use?|chat||email||phone call||video": {
+    "ans": "Email"
+  },
+  "mcq2|correct sequence for using chatgpt:|open tool → response → type prompt → refine||open tool → type prompt → get response → refine||refine → open tool → type prompt → response||type prompt → open tool → get response → refine": {
+    "ans": "Open tool → Type prompt → Get response → Refine"
+  },
+  "mcq2|you need to present your project to the class. what should you use?|excel||notepad||powerpoint||word": {
+    "ans": "PowerPoint"
   }
 }
