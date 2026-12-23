@@ -4486,5 +4486,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|in google drive, which permission lets a user add comments to a file without being able to make edits?|administrator||commenter||editor||viewer": {
+    "ans": "Commenter"
   }
 }
