@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T14:38:29.646Z",
-  "updatedAt": "2026-12-23T14:53:31.213Z",
+  "updatedAt": "2026-12-23T14:54:31.212Z",
   "running": true,
   "currentStudent": "motta_sec1019_@gmail.com",
   "currentStep": "Course 2...",
@@ -64,7 +64,10 @@
     "[14:52:45] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[14:52:51] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[14:52:51] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
-    "[14:53:30] Submitted quiz: M2 Session 5 Self-check Quiz"
+    "[14:53:30] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[14:53:38] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[14:54:24] Submitted quiz: Module Two Knowledge Assesment Quiz",
+    "[14:54:30] [Course 2] Quiz: M3 Session 1 Self-check Quiz"
   ],
   "results": []
 }
