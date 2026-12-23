@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T16:48:55.237Z",
-  "updatedAt": "2026-12-23T17:11:56.973Z",
+  "updatedAt": "2026-12-23T17:12:56.973Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1580,
+  "cacheSize": 1581,
   "gitWarnings": [],
   "logs": [
     "[16:48:52] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -59,7 +59,11 @@
     "[17:10:55] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[17:10:55] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
     "[17:11:52] Submitted quiz: M2 Session 3 Self-check Quiz",
-    "[17:11:52] [Course 2] Quiz: M2 Session 4 Self-check Quiz"
+    "[17:11:52] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[17:12:00] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[17:12:09] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[17:12:19] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[17:12:19] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
   ],
   "results": []
 }
