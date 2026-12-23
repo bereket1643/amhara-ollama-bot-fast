@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T16:48:55.237Z",
-  "updatedAt": "2026-12-23T17:01:56.967Z",
+  "updatedAt": "2026-12-23T17:02:56.968Z",
   "running": true,
   "currentStudent": "motta_sec590_@gmail.com",
   "currentStep": "Course 2...",
@@ -44,7 +44,8 @@
     "[17:01:37] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[17:01:45] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[17:01:45] [Course 2] Certificate still locked — starting recovery round 2/3...",
-    "[17:01:52] [Course 2] R2 Pass 1: processing 121 note(s) (x8)..."
+    "[17:01:52] [Course 2] R2 Pass 1: processing 121 note(s) (x8)...",
+    "[17:02:42] [Course 2] Quiz: M1 Session 2 Self Check Quiz"
   ],
   "results": []
 }
