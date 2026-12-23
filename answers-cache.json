@@ -4778,5 +4778,29 @@
   },
   "mcq2|a user renames video.mp4 to video.mp3 without conversion software. what will most likely happen?|file becomes audio successfully||file becomes corrupted or unplayable||file plays faster||file size reduces automatically": {
     "ans": "File becomes corrupted or unplayable"
+  },
+  "mcq2|in a computer lab, a student is required to share a folder named “notes” so that other computers on the same lan can access it. which sequence of steps correctly enables file sharing?|open control panel → install printer → open paint → save file → restart computer||open internet browser → download software → delete folder → recreate folder||open task manager → end explorer process → format disk → reboot||system open file explorer → right-click folder → properties → sharing tab → click share → select users → set permission → click share": {
+    "ans": "system Open File Explorer → Right-click folder → Properties → Sharing tab → Click Share → Select users → Set permission → Click Share"
+  },
+  "mcq2|you click a zoom meeting link and join successfully. what should you do immediately after joining?|leave meeting||mute microphone and check audio||start talking loudly||turn off internet": {
+    "ans": "Mute microphone and check audio"
+  },
+  "mcq2|after creating a folder in google drive, what should you do next to allow team collaboration?|delete the folder||print the files||rename your computer||share the folder with teammates": {
+    "ans": "Share the folder with teammates"
+  },
+  "mcq2|while reviewing his online presence, dawit notices his comments on youtube videos are visible publicly. these comments are considered:|antivirus logs||digital footprint||private data only||temporary files": {
+    "ans": "Digital footprint"
+  },
+  "mcq2|you want to share your content with a professional audience. which platform is most appropriate?|instagram||linkedin||tiktok||whatsapp": {
+    "ans": "LinkedIn"
+  },
+  "mcq2|which troubleshooting step involves restoring a system to a previous working state?|network reset||reinstalling drivers||system back up||system restore": {
+    "ans": "System Restore"
+  },
+  "mcq2|which type of software helps users perform specific tasks?|application software||embedded software||programming software||system software": {
+    "ans": "Application software"
+  },
+  "mcq2|a programmer is asked to develop a system to calculate student grades. they first break the task into smaller parts: input marks, calculate average, assign grade, and display results. which problem-solving technique are they using?|debugging||decomposition||pattern recognition||simulation": {
+    "ans": "Decomposition"
   }
 }
