@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T04:11:51.345Z",
-  "updatedAt": "2026-12-23T04:13:13.837Z",
+  "updatedAt": "2026-12-23T04:14:38.809Z",
   "running": true,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 3.9,
@@ -11,7 +11,7 @@
     "4"
   ],
   "totalStudents": 5,
-  "completedStudents": 1,
+  "completedStudents": 2,
   "cacheSize": 468,
   "gitWarnings": [],
   "results": [
@@ -19,6 +19,20 @@
       "student": "mot***",
       "ok": false,
       "durationSec": 82,
+      "notesDone": 0,
+      "quizzesDone": 0,
+      "questionsAnswered": 0,
+      "cacheHits": 0,
+      "ollamaCalls": 0,
+      "fallbackGuesses": 0,
+      "unsupported": 0,
+      "skipped": 0,
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
+    },
+    {
+      "student": "mot***",
+      "ok": false,
+      "durationSec": 84,
       "notesDone": 0,
       "quizzesDone": 0,
       "questionsAnswered": 0,
