@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T15:19:08.148Z",
-  "updatedAt": "2026-12-23T15:19:08.148Z",
+  "updatedAt": "2026-12-23T15:20:09.760Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec945_@gmail.com",
+  "currentStep": "Course 2...",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.8,
   "courses": [
@@ -16,7 +16,15 @@
   "gitWarnings": [],
   "logs": [
     "[15:19:05] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2 | Students: 1",
-    "[15:19:08] Ollama preflight OK (qwen2.5:3b, 2.8s): {\"a\":[4]}"
+    "[15:19:08] Ollama preflight OK (qwen2.5:3b, 2.8s): {\"a\":[4]}",
+    "[15:19:09] === S1/1 (motta_sec945_@gmail.com) ===",
+    "[15:19:09] [ERR] (node:2374) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
+    "[15:19:15] Login OK (sesskey: found)",
+    "[15:19:20] [Course 2] R1 Pass 1: processing 121 note(s) (x8)...",
+    "[15:19:49] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[15:19:50] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
+    "[15:19:51] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
+    "[15:19:51] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz"
   ],
   "results": []
 }
