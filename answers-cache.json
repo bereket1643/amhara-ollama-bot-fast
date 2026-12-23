@@ -4448,5 +4448,38 @@
   },
   "mcq2|imagine you are an entrepreneur wanting to sell both handmade crafts and digital templates online. based on strategic reasoning, which platform would best suit your needs and why?|amazon, because it only supports handmade crafts.||etsy, because it supports both handmade crafts and digital downloads.||patreon, because it is mainly for memberships and donations.||shopify, because it only supports digital products.": {
     "ans": "Etsy, because it supports both handmade crafts and digital downloads."
+  },
+  "mcq2|what type of device is a smartwatch?|computing device||mobile device||service device||wearable device": {
+    "ans": "Wearable Device"
+  },
+  "mcq2|what is the primary function of a digital camera?|to access the internet||to capture and store digital images and videos||to project presentations||to store documents": {
+    "ans": "To capture and store digital images and videos"
+  },
+  "mcq2|which device is commonly used to process graphics for games and videos?|cpu||gpu||motherboard||ram": {
+    "ans": "GPU"
+  },
+  "mcq2|which of the following is not considered a computing device?|desktop computer||laptop||smartphone||television remote": {
+    "ans": "Desktop Computer"
+  },
+  "mcq2|laptops and tablets are examples of which type of digital device?|computing devices||mobile devices||multimedia devices||smart home devices": {
+    "ans": "Computing Devices"
+  },
+  "mcq2|where would a digital whiteboard most likely be used?|hospital||office||school||supermarket": {
+    "ans": "School"
+  },
+  "mcq2|what is the main difference between input and output devices?|both are used to save data.||input devices display information; output devices store it.||input devices send data to the computer; output devices display or produce results.||there is no difference between them.": {
+    "ans": "Input devices send data to the computer; output devices display or produce results."
+  },
+  "mcq2|which of the following is not a hardware component?|antivirus||cpu||ram||touchscreen": {
+    "ans": "Antivirus"
+  },
+  "mcq2|which of the following devices is most suitable for mobile communication and internet access on the go?|desktop computer||printer||projector||tablet": {
+    "ans": "Tablet"
+  },
+  "mcq2|which device category includes smart speakers, home assistants, and thermostats?|industrial devices||office devices||smart home devices||storage devices": {
+    "ans": "Smart Home Devices"
+  },
+  "mcq2|what is the function of an operating system?|connects to a printer||manages device resources and runs software||runs internet applications||stores photos and videos": {
+    "ans": "Manages device resources and runs software"
   }
 }
