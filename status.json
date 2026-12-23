@@ -1,25 +1,25 @@
 {
   "mode": "LIVE",
-  "startedAt": "2026-12-23T04:11:51.345Z",
-  "updatedAt": "2026-12-23T04:18:57.897Z",
-  "running": false,
+  "startedAt": "2026-12-23T06:01:23.761Z",
+  "updatedAt": "2026-12-23T07:18:42.329Z",
+  "running": true,
   "model": "qwen2.5:3b",
-  "ollamaPreflightSec": 3.9,
+  "ollamaPreflightSec": 2.4,
   "courses": [
     "2",
     "3",
     "4"
   ],
   "totalStudents": 5,
-  "completedStudents": 5,
+  "completedStudents": 1,
   "cacheSize": 468,
   "gitWarnings": [],
   "results": [
     {
       "student": "mot***",
       "ok": false,
-      "durationSec": 82,
-      "notesDone": 0,
+      "durationSec": 4639,
+      "notesDone": 93,
       "quizzesDone": 0,
       "questionsAnswered": 0,
       "cacheHits": 0,
@@ -27,64 +27,7 @@
       "fallbackGuesses": 0,
       "unsupported": 0,
       "skipped": 0,
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
-    },
-    {
-      "student": "mot***",
-      "ok": false,
-      "durationSec": 84,
-      "notesDone": 0,
-      "quizzesDone": 0,
-      "questionsAnswered": 0,
-      "cacheHits": 0,
-      "ollamaCalls": 0,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
-    },
-    {
-      "student": "mot***",
-      "ok": false,
-      "durationSec": 85,
-      "notesDone": 0,
-      "quizzesDone": 0,
-      "questionsAnswered": 0,
-      "cacheHits": 0,
-      "ollamaCalls": 0,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php?testsession=170652"
-    },
-    {
-      "student": "mot***",
-      "ok": false,
-      "durationSec": 84,
-      "notesDone": 0,
-      "quizzesDone": 0,
-      "questionsAnswered": 0,
-      "cacheHits": 0,
-      "ollamaCalls": 0,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
-    },
-    {
-      "student": "mot***",
-      "ok": false,
-      "durationSec": 84,
-      "notesDone": 0,
-      "quizzesDone": 0,
-      "questionsAnswered": 0,
-      "cacheHits": 0,
-      "ollamaCalls": 0,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
+      "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/course/view.php?id=2"
     }
-  ],
-  "finishedAt": "2026-12-23T04:18:57.897Z"
+  ]
 }
