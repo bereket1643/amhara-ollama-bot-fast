@@ -4663,5 +4663,90 @@
   },
   "mcq2|what is the primary function of a mouse or touchpad?|connect to internet.||display images||input data/movement||store files": {
     "ans": "Input data/movement"
+  },
+  "mcq2|you want to print your document. which option do you select?|edit||open||print||save": {
+    "ans": "Print"
+  },
+  "mcq2|healthcare worker needs to quickly access a patient’s past medical records and update them during consultation. which tool is most appropriate?|electronic health record (ehr) system||google translate||microsoft word||whatsapp messaging": {
+    "ans": "Electronic Health Record (EHR) system"
+  },
+  "mcq2|you want automatic backup online, what should you use?|bluetooth||cloud storage||printer||usb": {
+    "ans": "Cloud storage"
+  },
+  "mcq2|a classmate posts incorrect information about you in a group chat, and others start reacting. what is the most appropriate response?|ignore completely||politely correct the information and report if necessary||respond angrily in the chat||share their private information in return": {
+    "ans": "Politely correct the information and report if necessary"
+  },
+  "mcq2|you want to create a text file quickly, which tool should you use?|calculator||media player||notepad||paint": {
+    "ans": "Notepad"
+  },
+  "mcq2|you need to summarize, correct, and translate a report. best sequence?|chatgpt → grammarly → translate||grammarly → chatgpt → translate||grammarly → translate → chatgpt||translate → chatgpt → grammarly": {
+    "ans": "Grammarly → Translate → ChatGPT"
+  },
+  "mcq2|your device is running very slowly and shows \"low memory\" warning. what should you do?|close unnecessary applications||increase brightness||open more programs||restart router": {
+    "ans": "Close unnecessary applications"
+  },
+  "mcq2|your laptop becomes very hot and the fan runs loudly. what should you do first?|continue working||install new software||restart repeatedly||turn off and allow it to cool": {
+    "ans": "Turn off and allow it to cool"
+  },
+  "mcq2|you want to group pictures separately from notes, what should you do?|copy everything||create different folders||delete pictures||rename files": {
+    "ans": "Create different folders"
+  },
+  "mcq2|you want to protect your accounts. what is the best option?|enable two-factor authentication||save password in public device||share login details||use weak password": {
+    "ans": "Enable two-factor authentication"
+  },
+  "mcq2|correct order for installing software|accept license → download file → run installer → click finish||click finish → download file → run installer → accept license||download file → run installer → accept license → click finish||run installer → download file → accept license → click finish": {
+    "ans": "Download file → Run installer → Accept license → Click Finish"
+  },
+  "mcq2|which of the following is a key feature of specialized tools?|entertainment||gaming||music||specific task focus": {
+    "ans": "Specific task focus"
+  },
+  "mcq2|you receive an email with a link to download a “project file,” but the sender is unknown and the message has poor grammar. what should you do?|click the link to check the file||delete or report the email as suspicious||forward it to classmates||reply asking for more details": {
+    "ans": "Delete or report the email as suspicious"
+  },
+  "mcq2|you want to show document during meeting. what method do you use?|chat||email||screen sharing||sms": {
+    "ans": "Screen sharing"
+  },
+  "mcq2|you receive a message from a friend asking for money urgently. what should you do?|ignore all messages forever||send immediately||share password first||verify through another channel": {
+    "ans": "Verify through another channel"
+  },
+  "chk2|arrange the steps in order to create a gmail account agree to terms go to gmail sign-up page click “create account” add recovery information enter personal details|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to insert a picture in a word document. which tab do you use?|home||insert||layout||view": {
+    "ans": "Insert"
+  },
+  "mcq2|which is responsible ai use?|copying answers||ignoring errors||sharing passwords||verifying results": {
+    "ans": "Verifying results"
+  },
+  "mcq2|you created a file on your computer but cannot find it later, how can you locate the file on your computer?|calculator||paint||search bar in file explorer||task manager": {
+    "ans": "Search bar in File Explorer"
+  },
+  "mcq2|which of the following is considered personal data?|favorite movie||hobby||phone number||school name": {
+    "ans": "Phone number"
+  },
+  "mcq2|you see a blue screen error on your computer. what does it indicate?|critical system error||internet problem||printer issue||sound problem": {
+    "ans": "Critical system error"
+  },
+  "mcq2|you want to make text bold in word. which shortcut do you use?|ctrl + b||ctrl + i||ctrl + p||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "mcq2|you are preparing slides and want to add a new slide. what should you click?|add file||insert page||new slide||slide edit": {
+    "ans": "New Slide"
+  },
+  "mcq2|which action improves system security?|ignoring updates||sharing account||using 2fa||weak password": {
+    "ans": "Using 2FA"
+  },
+  "mcq2|you are filling an online form. what should you avoid?|optional personal details||reading instructions||required fields||submitting correct data": {
+    "ans": "Reading instructions"
+  },
+  "mcq2|what is the recommended way to shut down a computer normally?|close the screen||press and hold the power button for 10 seconds||remove the power cable||use the start menu or shutdown option": {
+    "ans": "Use the Start menu or shutdown option"
+  },
+  "chk2|wearable device office device computing device service device|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
