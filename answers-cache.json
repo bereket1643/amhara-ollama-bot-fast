@@ -4818,5 +4818,29 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|your application keeps crashing when opened. what is the likely cause?|broken screen||low battery||network cable||software error": {
+    "ans": "Software error"
+  },
+  "mcq2|what is the purpose of an installation wizard?|to browse the internet||to delete files||to guide installation steps||to speed up the computer": {
+    "ans": "To guide installation steps"
+  },
+  "mcq2|your printer is not printing. what should you check first?|keyboard layout||mouse settings||paper and connection||screen brightness": {
+    "ans": "Paper and connection"
+  },
+  "mcq2|you want to delete a file you no longer need. what should you do?|delete it||move it||rename it||save it": {
+    "ans": "Delete it"
+  },
+  "mcq2|your computer suddenly shuts down after running for some time. what is the most likely cause?|brightness setting||keyboard failure||low volume||overheating": {
+    "ans": "Overheating"
+  },
+  "mcq2|you are joining an online class. what should you check first?|camera and microphone||file name||folder||printer": {
+    "ans": "Camera and microphone"
+  },
+  "mcq2|which of the following is a cybercrime?|hacking accounts without permission||posting photos||sending emails||using search engines": {
+    "ans": "Hacking accounts without permission"
+  },
+  "mcq2|you want to quickly inform a friend about class time. what is best?|blog||email||messaging app||website": {
+    "ans": "Messaging app"
   }
 }
