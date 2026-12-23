@@ -4842,5 +4842,44 @@
   },
   "mcq2|you want to quickly inform a friend about class time. what is best?|blog||email||messaging app||website": {
     "ans": "Messaging app"
+  },
+  "mcq2|you are using excel and want to find the highest value. which function do you use?|=average()||=max()||=min()||=sum()": {
+    "ans": "=MAX()"
+  },
+  "mcq2|you collaborate online. what is main benefit?|delay||offline only||real-time work||slow sharing": {
+    "ans": "Real-time work"
+  },
+  "mcq2|arrange steps for using excel to calculate totals:|apply formula → enter data → open excel → save||enter data → open excel → apply formula → save||open excel → enter data → apply formula → save||save → open excel → enter data → apply formula": {
+    "ans": "Open Excel → Enter data → Apply formula → Save"
+  },
+  "mcq2|your file is too big for email. what should you do?|delete it||rename file||restart pc||upload to cloud and share link": {
+    "ans": "Upload to cloud and share link"
+  },
+  "mcq2|you compare two sources before using them, what skill is this?|copying||deleting||evaluating||sorting": {
+    "ans": "Evaluating"
+  },
+  "mcq2|which tool helps protect your device from unauthorized access?|browser history||firewall||spreadsheet||word processor": {
+    "ans": "Firewall"
+  },
+  "mcq2|you connect to free public wi-fi, what risk exists?|better download||faster speed||free storage||security risk": {
+    "ans": "Security risk"
+  },
+  "mcq2|how can you evaluate if online information is reliable?|by checking author, source, date, evidence, and bias||by checking color and design of the website||by copying without checking||by trusting the first result you see": {
+    "ans": "By checking author, source, date, evidence, and bias"
+  },
+  "mcq2|you want to calculate totals for student marks. which software should you use?|chrome||excel||powerpoint||word": {
+    "ans": "Excel"
+  },
+  "mcq2|which combination of applications would best be used to create a document, analyze data, and present information?|browser + media player + file explorer||control panel + task manager + settings||paint + notepad + calculator||word + excel + powerpoint": {
+    "ans": "Word + Excel + PowerPoint"
+  },
+  "mcq2|which action helps protect your online privacy?|checking privacy settings on apps||posting your address publicly||sharing passwords with friends||using same password everywhere": {
+    "ans": "Checking privacy settings on apps"
+  },
+  "mcq2|your screen is blank but the computer is on. what should you check?|display cable or brightness||mouse battery||printer cable||speaker connection": {
+    "ans": "Display cable or brightness"
+  },
+  "mcq2|what happens if a computer is turned off improperly?|data loss or corruption||it becomes faster||it installs updates automatically||nothing happens": {
+    "ans": "Data loss or corruption"
   }
 }
