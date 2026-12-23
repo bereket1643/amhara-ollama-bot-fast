@@ -1,8 +1,8 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-23T04:11:51.345Z",
-  "updatedAt": "2026-12-23T04:18:56.356Z",
-  "running": true,
+  "updatedAt": "2026-12-23T04:18:57.897Z",
+  "running": false,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 3.9,
   "courses": [
@@ -85,5 +85,6 @@
       "skipped": 0,
       "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT) at https://digitalamhara.et/dl/login/index.php"
     }
-  ]
+  ],
+  "finishedAt": "2026-12-23T04:18:57.897Z"
 }
