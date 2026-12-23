@@ -4928,5 +4928,31 @@
   },
   "mcq2|you need to present your project to the class. what should you use?|excel||notepad||powerpoint||word": {
     "ans": "PowerPoint"
+  },
+  "mcq2|student logs into google classroom but cannot see assignments. what is the most likely issue?|device battery is full||internet is too fast||keyboard is faulty||printer is disconnected||wrong email account or class not joined": {
+    "ans": "Wrong email account or class not joined"
+  },
+  "mcq2|you download an app from an unknown website. what is the risk?|better performance||faster internet||malware infection||more storage": {
+    "ans": "Malware infection"
+  },
+  "chk2|arrange the steps in order to create a gmail account agree to terms go to gmail sign-up page add recovery information click “create account” enter personal details|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you accidentally deleted a file. where should you check first to recover the deleted file?|control panel||desktop||downloads folder||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|you are troubleshooting and unsure about the issue. what should you do next?|delete files||ignore problem||seek help or research||turn off internet": {
+    "ans": "Turn off internet"
+  },
+  "mcq2|when you restore a deleted file from recycle bin, where does it go?|desktop||downloads||new folder||original location": {
+    "ans": "Original location"
+  },
+  "mcq2|you type full long questions and get poor results, what should you do for next search?|use caps||use keywords||use numbers||use symbols": {
+    "ans": "Use keywords"
+  },
+  "mcq2|which windows feature allows quick access to applications?|control panel||desktop background||recycle bin||taskbar": {
+    "ans": "Taskbar"
   }
 }
