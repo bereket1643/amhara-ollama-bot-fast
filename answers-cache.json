@@ -4802,5 +4802,11 @@
   },
   "mcq2|a programmer is asked to develop a system to calculate student grades. they first break the task into smaller parts: input marks, calculate average, assign grade, and display results. which problem-solving technique are they using?|debugging||decomposition||pattern recognition||simulation": {
     "ans": "Decomposition"
+  },
+  "mcq2|a user receives a fake call pretending to be from a bank asking for otp verification. what is the best response?|ignore and report the incident||save the number for future use||share only part of the otp||share the otp quickly": {
+    "ans": "Ignore and report the incident"
+  },
+  "mcq2|you are creating a navigation bar using an unordered list. each list item contains a link. to make the navigation horizontal and remove bullet points, you write css. but the links still appear vertically stacked. what is the most likely missing css property?|display: inline; or display: inline-block; on <li>||float: left; on <a>||list-style: none; on the <ul>||position: absolute; on <ul>": {
+    "ans": "display: inline; or display: inline-block; on <li>"
   }
 }
