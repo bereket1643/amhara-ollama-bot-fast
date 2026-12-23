@@ -4748,5 +4748,14 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you want to organize data in rows and columns. what is the correct software?|browser||excel||paint||word": {
+    "ans": "Excel"
+  },
+  "mcq2|you are using public wi-fi to access your bank account. what is the risk?|better browsing speed||data theft or hacking||faster connection||higher security": {
+    "ans": "Data theft or hacking"
+  },
+  "mcq2|you copy others work without credit. what is this?|editing||help||plagiarism||sharing": {
+    "ans": "Plagiarism"
   }
 }
