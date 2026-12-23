@@ -4881,5 +4881,10 @@
   },
   "mcq2|what happens if a computer is turned off improperly?|data loss or corruption||it becomes faster||it installs updates automatically||nothing happens": {
     "ans": "Data loss or corruption"
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. select the correct network name (ssid). open your device’s wi-fi settings. enter the password. turn on wi-fi. scan for available networks. check for the lock icon (security). confirm the connection.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
