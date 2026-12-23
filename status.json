@@ -1,8 +1,8 @@
 {
   "mode": "LIVE",
-  "startedAt": "2026-12-23T07:29:31.568Z",
-  "updatedAt": "2026-12-23T10:08:02.354Z",
-  "running": false,
+  "startedAt": "2026-12-23T10:18:42.518Z",
+  "updatedAt": "2026-12-23T14:33:33.820Z",
+  "running": true,
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 4,
   "courses": [
@@ -12,24 +12,22 @@
   ],
   "totalStudents": 1,
   "completedStudents": 1,
-  "cacheSize": 1031,
+  "cacheSize": 1480,
   "gitWarnings": [],
   "results": [
     {
       "student": "mot***",
       "ok": true,
-      "durationSec": 8956,
-      "notesDone": 819,
-      "quizzesDone": 102,
-      "questionsAnswered": 1515,
-      "cacheHits": 952,
-      "ollamaCalls": 569,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
+      "durationSec": 15291,
+      "notesDone": 780,
+      "quizzesDone": 136,
+      "questionsAnswered": 2097,
+      "cacheHits": 1645,
+      "ollamaCalls": 438,
+      "fallbackGuesses": 3,
+      "unsupported": 6,
       "skipped": 0,
       "error": ""
     }
-  ],
-  "finishedAt": "2026-12-23T09:58:49.182Z",
-  "error": "No valid students provided. Format: username:password (one per line)"
+  ]
 }

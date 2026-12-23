@@ -3091,5 +3091,1362 @@
   },
   "mcq2|a teacher needs to store student names in order and allow duplicates. which structure should be used?|dictionary||list||set||tuple": {
     "ans": "Dictionary"
+  },
+  "mcq2|before installing a new application, what should you always check first?|how many ads it has||if your friends use it||the app’s color theme||whether the source is safe and verified": {
+    "ans": "Whether the source is safe and verified"
+  },
+  "mcq2|which of the following is not recommended when installing apps?|checking app permissions||downloading apps from unknown sources||installing from official app stores||reading user reviews": {
+    "ans": "Downloading apps from unknown sources"
+  },
+  "mcq2|which of the following is the safest place to install apps on an android phone?|any website||email attachments||file-sharing apps||google play store": {
+    "ans": "Google Play Store"
+  },
+  "mcq2|what should you do if an application freezes during installation?|delete system files||start multiple installations at once||unplug the computer immediately||wait patiently, or end the task and restart the setup": {
+    "ans": "Wait patiently, or end the task and restart the setup"
+  },
+  "mcq2|which file type is commonly used to install software on windows?|.docx||.exe||.jpg||.mp3": {
+    "ans": ".exe"
+  },
+  "mcq2|why should you restart your computer after installing or uninstalling software?|to allow the system to apply changes correctly||to delete temporary files||to disconnect from the internet||to make the desktop look different": {
+    "ans": "To allow the system to apply changes correctly"
+  },
+  "mcq2|what happens when you uninstall an application properly?|the computer deletes all personal data||the program updates automatically||the software and its files are removed from the system||the system shuts down immediately": {
+    "ans": "The software and its files are removed from the system"
+  },
+  "mcq2|which of the following is a sign that software might be unsafe or malicious?|it asks for unnecessary permissions or personal information||it comes from a verified source||it is available in the microsoft store||it is regularly updated": {
+    "ans": "It asks for unnecessary permissions or personal information"
+  },
+  "mcq2|where is the safest place to download and install applications on a windows computer?|microsoft store||random websites||shared usb drives||social media links": {
+    "ans": "Microsoft Store"
+  },
+  "mcq2|why is it important to remove unused or outdated software from a computer?|it disables antivirus protection||it frees up storage space and improves system performance||it makes the device heavier||it reduces internet speed": {
+    "ans": "It frees up storage space and improves system performance"
+  },
+  "mcq2|which of the following may indicate that an application installation failed?|the app icon appears on the desktop||the app updates automatically||the computer restarts normally||the program does not open or shows an error message": {
+    "ans": "The program does not open or shows an error message"
+  },
+  "mcq2|what is the main purpose of uninstalling an application?|to download it again||to remove it and free up space||to restart the device||to update it": {
+    "ans": "To remove it and free up space"
+  },
+  "mcq2|which file extension is commonly used for windows installation files?|.docx||.exe||.jpg||.pdf": {
+    "ans": ".exe"
+  },
+  "mcq2|what tool in windows allows users to uninstall a program manually?|control + alt + delete||file explorer||settings → apps||task manager": {
+    "ans": "Settings → Apps"
+  },
+  "mcq2|which tool in microsoft excel can be used to quickly add up a range of numbers?|autosum||data sort||format painter||merge cells": {
+    "ans": "AutoSum"
+  },
+  "mcq2|in microsoft word, which shortcut key combination is used to copy selected text?|ctrl + a||ctrl + c||ctrl + v||ctrl + x": {
+    "ans": "Ctrl + C"
+  },
+  "mcq2|which command do you use to print your document in microsoft word?|file → print||file → save||home → print||insert → print": {
+    "ans": "File → Print"
+  },
+  "mcq2|what does excel use to organize data?|cells||folders||paragraphs||slides": {
+    "ans": "Cells"
+  },
+  "mcq2|in powerpoint, which view allows you to organize and rearrange slides easily?|notes page view||outline view||reading view||slide sorter view": {
+    "ans": "Slide Sorter View"
+  },
+  "mcq2|which of the following steps is not a valid way to open microsoft word 2016?|click start → all programs → microsoft office → word 2016||click start → search word 2016 → click||double-click the word 2016 icon on the desktop||right-click the taskbar and select “close word”": {
+    "ans": "Right-click the taskbar and select “Close Word”"
+  },
+  "mcq2|which feature allows you to add effects between powerpoint slides?|animations||charts||page breaks||transitions": {
+    "ans": "Transitions"
+  },
+  "mcq2|which microsoft office program is most suitable for preparing visual presentations?|microsoft access||microsoft excel||microsoft powerpoint||microsoft word": {
+    "ans": "Microsoft PowerPoint"
+  },
+  "mcq2|what formula sums the numbers in cells a1 to a5?|=add(a1:a5)||=count(a1:a5)||=sum(a1:a5)||=total(a1 to a5)": {
+    "ans": "=SUM(A1:A5)"
+  },
+  "mcq2|what is the primary purpose of word processing software?|to browse the internet||to create, edit, and format text-based documents||to design websites||to store and sort data": {
+    "ans": "To create, edit, and format text-based documents"
+  },
+  "mcq2|what is the name of a horizontal group of cells?|column||page||row||table": {
+    "ans": "Page"
+  },
+  "mcq2|which of the following steps is not a valid way to open microsoft word 2016?|click start → all programs → microsoft office → word 2016||click start → search word 2016 → click||double-click the word 2016 icon on the desktop||right-click the taskbar and select \"close word\"": {
+    "ans": "Right-click the taskbar and select \"Close Word\""
+  },
+  "mcq2|what is the name of a horizontal group of cells in microsoft excel?|column||page||row||table": {
+    "ans": "Column"
+  },
+  "mcq2|which of the following tasks can be completed using microsoft excel?|designing a website||editing digital photos||managing numerical data and creating charts||writing essays and stories": {
+    "ans": "Managing numerical data and creating charts"
+  },
+  "mcq2|which of the following is an example of system software?|google chrome||microsoft word||vlc media player||windows 10": {
+    "ans": "Windows 10"
+  },
+  "mcq2|what is a digital device?|a battery-powered radio||a manual calculator||a mechanical tool that runs without electricity||an electronic machine that processes and stores digital data": {
+    "ans": "An electronic machine that processes and stores digital data"
+  },
+  "mcq2|what should you always do before installing software?|check that the source is trusted and official||disable antivirus||disconnect from wi-fi||turn off the monitor": {
+    "ans": "Check that the source is trusted and official"
+  },
+  "mcq2|which formula correctly sums numbers in cells a1 to a5 in excel?|=add(a1:a5)||=count(a1:a5)||=sum(a1:a5)||=total(a1–a5)": {
+    "ans": "=SUM(A1:A5)"
+  },
+  "mcq2|what is the function of the save as command?|deletes the document||exits the program||prints the document||saves the file under a new name or location": {
+    "ans": "Saves the file under a new name or location"
+  },
+  "mcq2|why is productivity software important in the workplace?|it allows users to create, manage, and share professional documents efficiently||it only entertains users||it removes the need for digital devices||it replaces all communication tools": {
+    "ans": "It allows users to create, manage, and share professional documents efficiently"
+  },
+  "mcq2|which of the following devices is mainly used for data input?|keyboard||monitor||printer||speaker": {
+    "ans": "Keyboard"
+  },
+  "mcq2|what should you always do before shutting down a computer?|delete files||disconnect from the internet||log off only||save all work and close programs": {
+    "ans": "Save all work and close programs"
+  },
+  "mcq2|what is the primary use of spreadsheet software?|creating slideshows||editing images||managing data and performing calculations||writing essays": {
+    "ans": "Managing data and performing calculations"
+  },
+  "mcq2|which software helps create documents and letters?|google chrome||microsoft excel||microsoft word||powerpoint": {
+    "ans": "Microsoft Word"
+  },
+  "mcq2|which component displays visual output to the user?|cpu||keyboard||monitor||usb drive": {
+    "ans": "Monitor"
+  },
+  "mcq2|what is the correct order when booting a computer?|load os → power on → log in||log in → power on → load os||power on → load os → log in||power on → log in → load os": {
+    "ans": "Power on → Load OS → Log in"
+  },
+  "mcq2|what file type is commonly used for windows installers?|.exe||.jpg||.mp3||.txt": {
+    "ans": ".exe"
+  },
+  "mcq2|which storage device is fastest for data access?|dvd||floppy disk||hdd||ssd": {
+    "ans": "SSD"
+  },
+  "mcq2|which device is not a computing device?|laptop||refrigerator||smartphone||tablet": {
+    "ans": "Refrigerator"
+  },
+  "mcq2|which of the following is not a type of software?|application software||electrical software||system software||utility software": {
+    "ans": "Electrical software"
+  },
+  "mcq2|which shortcut opens windows settings?|alt + f4||ctrl + s||ctrl + shift + esc||windows + i": {
+    "ans": "Windows + I"
+  },
+  "mcq2|what does an operating system do?|designs websites||manages hardware and software resources||plays music only||transfers data between users": {
+    "ans": "Manages hardware and software resources"
+  },
+  "mcq2|which powerpoint feature adds movement between slides?|animation||effect option||layout||transition": {
+    "ans": "Transition"
+  },
+  "mcq2|what is the function of the cpu?|connect to the internet||display images||process data and control device operations||store files permanently": {
+    "ans": "Process data and control device operations"
+  },
+  "mcq2|in excel, what is a cell?|a folder location||a paragraph of text||a slide in a presentation||the intersection of a row and a column": {
+    "ans": "The intersection of a row and a column"
+  },
+  "mcq2|why is it important to uninstall unused applications?|to delete the operating system||to free storage and improve performance||to slow down the system||to stop updates": {
+    "ans": "To free storage and improve performance"
+  },
+  "mcq2|what is an example of an output device?|keyboard||mouse||projector||scanner": {
+    "ans": "Projector"
+  },
+  "mcq2|which file extension belongs to a word document?|.docx||.jpg||.pptx||.xls": {
+    "ans": ".docx"
+  },
+  "mcq2|which of the following is a safe source for installing software on windows?|microsoft store||random blogs||social media links||unknown email attachments": {
+    "ans": "Microsoft Store"
+  },
+  "mcq2|which of the following actions is required to start a desktop computer?|click “start → power → on”||plug in a usb drive||press the power button||type your username only": {
+    "ans": "Press the power button"
+  },
+  "mcq2|which of the following is an example of productivity software?|facebook||google chrome||microsoft excel||tiktok": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|which key combination makes selected text bold in microsoft word?|ctrl + b||ctrl + i||ctrl + l||ctrl + u": {
+    "ans": "Ctrl + B"
+  },
+  "mcq2|what is the purpose of logging off?|to delete temporary files||to disconnect your account securely||to restart the system||to turn off the computer": {
+    "ans": "To disconnect your account securely"
+  },
+  "mcq2|how can you personalize your windows desktop background?|control panel → printer settings||file → open → wallpaper||internet options → themes||right-click desktop → personalize → background": {
+    "ans": "Right-click desktop → Personalize → Background"
+  },
+  "mcq2|which of the following best describes the relationship between files and folders?|files contain folders.||files organize folders.||folders and files are the same.||folders contain files.": {
+    "ans": "Folders contain files."
+  },
+  "mcq2|why should you create folders for different subjects or projects?|to confuse other users .||to find files quickly and stay organized .||to save space on your computer.||to slow down your device .": {
+    "ans": "To find files quickly and stay organized ."
+  },
+  "mcq2|which of the following actions creates a new file?|clicking the start menu.||deleting an old file .||opening the file explorer .||right-clicking and selecting new > text document.": {
+    "ans": "Right-clicking and selecting New > Text Document."
+  },
+  "mcq2|which operation allows moving a file from one folder to another?|copy.||delete .||move.||rename.": {
+    "ans": "Move."
+  },
+  "mcq2|after creating a file or folder, what is the next best step?|delete it.||hide it .||leave it unnamed .||rename it for easier identification.": {
+    "ans": "Rename it for easier identification."
+  },
+  "mcq2|which file type is most likely to be a picture?|.docx.||.jpg.||.pdf.||.txt.": {
+    "ans": ".jpg."
+  },
+  "mcq2|what happens when you empty the recycle bin?|files are automatically restored||files are moved to documents||files are permanently deleted||the bin becomes hidden": {
+    "ans": "Files are permanently deleted"
+  },
+  "mcq2|which keyboard shortcut permanently deletes a file?|ctrl + d||ctrl + shift + n||delete||shift + delete": {
+    "ans": "Delete"
+  },
+  "mcq2|how can you quickly identify a file type?|by its extension.||by its size .||by the date modified .||by the folder color.": {
+    "ans": "By its extension."
+  },
+  "mcq2|which part of file explorer shows folders and drives?|clipboard||menu bar||navigation pane||status bar": {
+    "ans": "Navigation Pane"
+  },
+  "mcq2|which file name follows the version control principle?|project_final.docx||project_last.docx||project_updated.docx||project_v2.docx": {
+    "ans": "Project_V2.docx"
+  },
+  "mcq2|which column headers can be used for sorting in file explorer?|brand, color, weight, size||date created, folder name only||name, date modified, type, size||title, font, format, size": {
+    "ans": "Name, Date modified, Type, Size"
+  },
+  "mcq2|which of the following helps with organizing files?|keeping duplicate files everywhere||naming folders based on subject or date||saving everything in downloads||using random file names": {
+    "ans": "Naming folders based on subject or date"
+  },
+  "mcq2|which sort option would you use to arrange files from smallest to largest size?|sort by date||sort by name||sort by size||sort by type": {
+    "ans": "Sort by Size"
+  },
+  "mcq2|which of the following is a good example of a clear and consistent file name?|doc1.docx||finalupdatedfile.doc||grade9_scienceproject_report.docx||my file version 2.docx": {
+    "ans": "Grade9_ScienceProject_Report.docx"
+  },
+  "mcq2|which special character is allowed in file names in most operating systems?|*||/||:||_": {
+    "ans": "/"
+  },
+  "mcq2|what is the quickest way to find a file by name in file explorer?|rename all the files||restart the computer||scroll through every folder manually||search in the folder’s search bar": {
+    "ans": "Search in the folder’s search bar"
+  },
+  "mcq2|which of these is an example of organizing file by category?|2025_projects||class9_science||january, february, march||photos, music, documents, videos": {
+    "ans": "Photos, Music, Documents, Videos"
+  },
+  "mcq2|what tool in windows helps you find a file by name or type?|paint||recycle bin||search bar in file explorer||task manager": {
+    "ans": "Search bar in File Explorer"
+  },
+  "mcq2|what happens when you click on a column header (e.g., name, date) in file explorer?|files are renamed automatically||files are sorted by that attribute||the file is deleted||the file is opened": {
+    "ans": "Files are sorted by that attribute"
+  },
+  "mcq2|transferring a file from your computer to a usb drive is an example of:|cloud syncing||downloading||file backup||formatting": {
+    "ans": "Formatting"
+  },
+  "mcq2|which action could cause permanent data loss if done incorrectly?|copying files||formatting a storage device||renaming files||uploading to cloud": {
+    "ans": "Formatting a storage device"
+  },
+  "mcq2|which device is commonly used for offline file backup?|bluetooth||cloud storage||dvd||usb": {
+    "ans": "DVD"
+  },
+  "mcq2|which location should you check first when a file is accidentally deleted on windows?|control panel||downloads folder||my documents||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|which of the following is a reason to transfer files?|to clean the computer||to destroy data||to rename files||to share files or move them between devices": {
+    "ans": "To share files or move them between devices"
+  },
+  "mcq2|which of the following is not a backup method?|cloud storage||external hard drive||restarting the computer||usb flash drive": {
+    "ans": "Restarting the computer"
+  },
+  "mcq2|if you delete a file permanently using shift + delete, how can you restore it?|by renaming it||from recent documents||from the recycle bin||using a backup copy or recovery tool": {
+    "ans": "Using a backup copy or recovery tool"
+  },
+  "mcq2|which of the following helps protect files from accidental deletion or device failure?|backup||downloading||file sharing||formatting": {
+    "ans": "Backup"
+  },
+  "mcq2|which problem can file backup prevent?|hardware damage or file loss||screen brightness issues||slow internet||software installation errors": {
+    "ans": "Hardware damage or file loss"
+  },
+  "mcq2|which recovery method restores files from an online trash folder?|cloud recovery||external drive recovery||manual recovery||recycle bin": {
+    "ans": "Recycle Bin"
+  },
+  "mcq2|a url is:|a browser plugin||a security protocol||a type of internet cable||the address of a webpage or file": {
+    "ans": "A type of internet cable"
+  },
+  "mcq2|mobile data is an example of which type of internet connection?|ethernet||fiber||wired||wireless": {
+    "ans": "Wireless"
+  },
+  "mcq2|to connect via ethernet, you need to:|enter a wi-fi password||only use a hotspot||plug one end of the cable into the computer and the other into the router||use a vpn": {
+    "ans": "Use a VPN"
+  },
+  "mcq2|trusted websites often end with:|.blog or .info||.com or .net only||.gov or .edu||.xyz or .abc": {
+    "ans": ".gov or .edu"
+  },
+  "mcq2|what is an ip address?|a browser extension||a secure password||a type of network cable||a unique number assigned to each device": {
+    "ans": "A unique number assigned to each device"
+  },
+  "mcq2|what is the first step to connect a hotspot from your phone?|connect usb tethering||enter vpn||plug in ethernet cable||turn on personal hotspot": {
+    "ans": "Turn on personal hotspot"
+  },
+  "mcq2|which internet connection is usually fastest and most stable?|fiber/dsl||mobile data||satellite||wi-fi": {
+    "ans": "Fiber/DSL"
+  },
+  "mcq2|which method allows you to share your phone’s internet with a laptop?|browser||modem||switch||tethering": {
+    "ans": "Switch"
+  },
+  "mcq2|which of the following is a good keyword for searching?|can you tell me what the history of ethiopia is?||ethiopia history timeline||history ethiopia full details||i want to know all ethiopia history": {
+    "ans": "I want to know all Ethiopia history"
+  },
+  "mcq2|which of these is an example of an extranet?|facebook||local printer||ministry of education connecting with universities||school internal website": {
+    "ans": "Local printer"
+  },
+  "chk2|match each internet usage scenario with the most suitable connection type. drag the correct connection type into the blank. connection types: fiber/dsl, mobile data, satellite, public wi-fi a) a student doing video conferencing for class at home. b) a farmer accessing online weather forecasts in a remote rural area. c) a commuter checking email while on a bus using their phone. d) a tourist using hotel lobby internet for browsing.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. check for the lock icon (security). turn on wi-fi. enter the password. confirm the connection. scan for available networks. open your device’s wi-fi settings. select the correct network name (ssid).|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|match network devices to their correct function. write the letter of the correct device next to each description.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|a balanced article should:|avoid using data||focus only on one opinion||hide evidence||present both sides of an issue fairly": {
+    "ans": "Present both sides of an issue fairly"
+  },
+  "mcq2|what is an example of unreliable online content?|a government report with data||a health claim on a free blog with no sources||a report from a university (.edu)||a research paper with citations": {
+    "ans": "A health claim on a free blog with no sources"
+  },
+  "mcq2|what is the main goal of evaluating digital content?|to ensure information is accurate, relevant, and reliable||to increase website visits||to make websites look attractive||to write more articles": {
+    "ans": "To ensure information is accurate, relevant, and reliable"
+  },
+  "mcq2|what should you check first when evaluating a website?|number of ads||number of comments||the author and their qualifications||the color scheme": {
+    "ans": "The color scheme"
+  },
+  "mcq2|which of the following best describes misinformation?|accurate, referenced information||false or misleading information shared without verification||government data||research-based news": {
+    "ans": "False or misleading information shared without verification"
+  },
+  "mcq2|which of the following indicates a reliable source?|ministry of health (.gov) website||personal opinion site||social media post||unknown blog with no references": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which of the following sources is most likely reliable for health information?|anonymous comment||celebrity social media post||ministry of health (.gov) website||random youtube video": {
+    "ans": "Ministry of Health (.gov) website"
+  },
+  "mcq2|which part of the url can help identify a trustworthy source?|the domain ending (.gov, .edu, .org)||the file name||the font size||the image captions": {
+    "ans": "The domain ending (.gov, .edu, .org)"
+  },
+  "mcq2|which question helps evaluate the author of an article?|how many pictures does it have?||what color is the logo?||when was it published?||who wrote it and are they qualified?": {
+    "ans": "Who wrote it and are they qualified?"
+  },
+  "mcq2|why is it important to evaluate information found online?|anyone can publish anything online||because evaluation is optional||only experts post online content||the internet blocks all false information": {
+    "ans": "Anyone can publish anything online"
+  },
+  "mcq2|organizing files into folders and subfolders helps to:|maintain easy access and avoid clutter||make them hidden||reduce storage space only||rename them automatically": {
+    "ans": "Maintain easy access and avoid clutter"
+  },
+  "mcq2|which of these represents a bad file naming practice?|adding version numbers||including the date in yyyy-mm-dd format||using descriptive and consistent words||using special characters like * or ?": {
+    "ans": "Using special characters like * or ?"
+  },
+  "mcq2|which protocol is used for accessing secure websites?|ftp||https||pop3||smtp": {
+    "ans": "HTTPS"
+  },
+  "mcq2|which software is used to open and view websites?|modem||search engine||vpn||web browser": {
+    "ans": "Web Browser"
+  },
+  "mcq2|which windows feature helps recover previous versions of documents?|control panel||file history||paint||task manager": {
+    "ans": "File History"
+  },
+  "mcq2|why is file and folder management important?|it deletes unnecessary data||it hides private information||it keeps data organized and easy to find||it slows down the computer": {
+    "ans": "It deletes unnecessary data"
+  },
+  "mcq2|why is file backup important?|it deletes temporary files||it helps organize the desktop||it makes computers faster||it prevents data loss due to accidents or failures": {
+    "ans": "It helps organize the desktop"
+  },
+  "mcq2|why is file naming important?|it helps identify the file’s content and purpose easily||it hides files from other users||it makes files run faster||it shortens storage time": {
+    "ans": "It shortens storage time"
+  },
+  "mcq2|why is it important to organize files in folders?|to delete them faster||to hide them from other users||to make it easier to find and manage them||to reduce computer performance": {
+    "ans": "To make it easier to find and manage them"
+  },
+  "mcq2|why is sorting files important?|it helps locate and manage content more efficiently||it hides older files||it makes the computer slower||it permanently deletes unused files": {
+    "ans": "It helps locate and manage content more efficiently"
+  },
+  "mcq2|why is the date of publication important?|to compare website designs||to find email contacts||to know the author’s age||to see if the information is current or outdated": {
+    "ans": "To see if the information is current or outdated"
+  },
+  "mcq2|using quotes in a search, like \"emperor menelik ii reforms\", helps to:|filter by date||open multiple websites||search for exact phrase||translate web pages": {
+    "ans": "Search for exact phrase"
+  },
+  "mcq2|websites ending in which domain are generally more trustworthy?|.com, .net||.fun, .xyz||.gov, .edu||.tv, .info": {
+    "ans": ".gov, .edu"
+  },
+  "mcq2|what can happen if you rely on unreliable digital content?|accurate knowledge||better decision-making||faster research results||misinformation and poor judgments": {
+    "ans": "Misinformation and poor judgments"
+  },
+  "mcq2|what does a file extension indicate?|the file’s color||the file’s creator||the folder name||the program that can open the file": {
+    "ans": "The program that can open the file"
+  },
+  "mcq2|what is bias in digital content?|a balanced view||a one-sided or persuasive opinion||neutral information||verified evidence": {
+    "ans": "A one-sided or persuasive opinion"
+  },
+  "mcq2|what is meant by consistency in file naming?|avoiding capital letters||following the same naming format for similar files||using different styles for every file||using random file names": {
+    "ans": "Following the same naming format for similar files"
+  },
+  "mcq2|what is the main function of a router?|print documents||send data between your network and the internet||store files||translate ip addresses into domain names": {
+    "ans": "Send data between your network and the internet"
+  },
+  "mcq2|what is the main purpose of file transfer?|to change file names||to erase data||to share or store files between devices||to slow down a computer": {
+    "ans": "To share or store files between devices"
+  },
+  "mcq2|when should you perform a file backup?|never||only after deleting files||only once a year||regularly, especially for important documents": {
+    "ans": "Regularly, especially for important documents"
+  },
+  "mcq2|when using file explorer, you can search by:|computer brand||file name, extension, or keyword||folder color||shortcut icons": {
+    "ans": "File name, extension, or keyword"
+  },
+  "mcq2|which backup device offers large storage capacity for entire system backups?|bluetooth||cd-rom||external hard drive||flash drive": {
+    "ans": "External hard drive"
+  },
+  "mcq2|which domain is most likely reliable for academic research?|.com||.edu||.info||.net": {
+    "ans": ".edu"
+  },
+  "mcq2|which of the following is a good file name example?|doc1.docx||grade9_scienceproject_report.docx||my file.doc||untitled1.doc": {
+    "ans": "Grade9_ScienceProject_Report.docx"
+  },
+  "mcq2|which of the following is an example of cloud backup?|copying files between usb drives||copying files to a dvd||moving files to recycle bin||using onedrive to sync desktop files": {
+    "ans": "Copying files to a DVD"
+  },
+  "mcq2|which of the following is not part of the 5-point credibility checklist?|author||bias||color of website||source": {
+    "ans": "Bias"
+  },
+  "mcq2|which of the following statements is true?|backup is not needed if files are transferred.||both transfer and backup remove files from storage.||file transfer deletes files permanently.||file transfer means copying files, while backup means protecting them.": {
+    "ans": "File transfer means copying files, while backup means protecting them."
+  },
+  "mcq2|which of these best describes critical evaluation?|accepting all online content as true||avoiding all online sources||questioning, checking, and comparing information||reading without thinking": {
+    "ans": "Questioning, checking, and comparing information"
+  },
+  "mcq2|which of these is an example of a search engine?|chrome||firefox||google||safari": {
+    "ans": "Google"
+  },
+  "mcq2|which of the following is a display setting in windows?|network status||screen resolution||sound input device||volume control": {
+    "ans": "Screen resolution"
+  },
+  "mcq2|what is the correct way to rename a file in file explorer?|delete the file and create a new one||double-click the name or right-click → rename||drag the file into a new folder||press ctrl + c and ctrl + v": {
+    "ans": "Double-click the name or right-click → Rename"
+  },
+  "mcq2|what should you do first before using a shared public computer?|check for available games||disable antivirus software||ensure you log in securely and avoid saving passwords||install your personal apps": {
+    "ans": "Ensure you log in securely and avoid saving passwords"
+  },
+  "mcq2|what is the purpose of the “recycle bin” in windows?|to clean the hard drive automatically||to delete files permanently||to store backup copies||to temporarily store deleted files for recovery": {
+    "ans": "To temporarily store deleted files for recovery"
+  },
+  "mcq2|which of the following actions helps improve your computer’s performance?|avoiding system updates||leaving many unused apps open||regularly clearing temporary files and cache||turning off antivirus protection": {
+    "ans": "Regularly clearing temporary files and cache"
+  },
+  "mcq2|which menu allows you to access basic system settings such as display and network options?|browser menu||control panel / settings||file explorer||taskbar": {
+    "ans": "Control Panel / Settings"
+  },
+  "mcq2|which of the following actions helps prevent unauthorized access to your computer?|disabling the screen lock feature||leaving your computer unlocked||sharing your login details with a friend||using a strong password or pin": {
+    "ans": "Using a strong password or PIN"
+  },
+  "mcq2|which of the following is the correct sequence for starting a computer?|load operating system → power on → log in||log in → power on → load operating system||power on → load operating system → log in||power on → log in → load operating system": {
+    "ans": "Power On → Log In → Load Operating System"
+  },
+  "mcq2|which key combination is commonly used to open the task manager in windows?|alt + tab||ctrl + p||ctrl + shift + esc||windows + d": {
+    "ans": "Ctrl + Shift + Esc"
+  },
+  "mcq2|what is the purpose of the “sleep” option on a computer?|deletes temporary files||logs off all users||puts the computer into a low-power state without closing programs||shuts down the computer completely": {
+    "ans": "Puts the computer into a low-power state without closing programs"
+  },
+  "mcq2|which key combination opens the windows settings menu? (?)|alt + f4||ctrl + s||shift + esc||windows + i": {
+    "ans": "Windows + I"
+  },
+  "mcq2|which of the following is not a valid step to shut down a windows computer safely?|click start → power → shut down||close all open applications||press the power button and hold for 5 seconds every time||save all work before shutting down": {
+    "ans": "Press the power button and hold for 5 seconds every time"
+  },
+  "mcq2|what is the first step when turning on a desktop computer?|check that all devices are connected properly||click the start menu||log in with a password||open the settings menu": {
+    "ans": "Click the Start menu"
+  },
+  "mcq2|what does log off a computer do?|deletes your user account||disconnects your account without turning off the computer||saves your files and shuts down the computer||turns off the display only": {
+    "ans": "Disconnects your account without turning off the computer"
+  },
+  "mcq2|why is it important to shut down a computer properly?|to close browser tabs||to log out of the internet||to prevent data loss and system damage||to save electricity": {
+    "ans": "To prevent data loss and system damage"
+  },
+  "mcq2|which tool is best for quick, short messages?|blogs||email||messaging apps||websites": {
+    "ans": "Messaging apps"
+  },
+  "mcq2|you want to share photos and updates from a vacation with friends publicly. which platform is most suitable?|facebook or instagram||gmail||microsoft teams||whatsapp chat": {
+    "ans": "Facebook or Instagram"
+  },
+  "mcq2|facebook and instagram are used mainly for ________.|coding websites||playing games||sending official reports||sharing photos and updates": {
+    "ans": "Sharing photos and updates"
+  },
+  "mcq2|which tool is best for a real-time group discussion?|blogs||email||sms||video conferencing": {
+    "ans": "Video conferencing"
+  },
+  "mcq2|which of the following is not a benefit of digital communication?|delayed delivery||easy file sharing||instant messaging||long-distance communication": {
+    "ans": "Delayed delivery"
+  },
+  "mcq2|if you want to quickly send a short message to a friend, which tool is most appropriate?|blog post||email||messaging app (e.g., whatsapp)||video conferencing": {
+    "ans": "Messaging app (e.g., WhatsApp)"
+  },
+  "mcq2|which of the following is an example of a formal communication tool?|email||instagram||tiktok||whatsapp": {
+    "ans": "Email"
+  },
+  "mcq2|what is the first step in creating a gmail account?|download google drive||go to gmail sign-up||open youtube||send a message": {
+    "ans": "Go to Gmail Sign-Up"
+  },
+  "mcq2|which of the following is a formal method of digital communication?|email||instagram||telegram||whatsapp": {
+    "ans": "Email"
+  },
+  "mcq2|social media platforms are used for ________.|drawing maps||fixing computer viruses||sharing updates and media||writing long research papers": {
+    "ans": "Sharing updates and media"
+  },
+  "mcq2|which file-sharing method is best for large files and real-time collaboration?|cloud storage||email attachments||screen sharing||usb drives": {
+    "ans": "Cloud storage"
+  },
+  "mcq2|which method allows you to show a document live to participants during an online meeting?|cloud storage link||email attachment||printing and scanning||screen sharing": {
+    "ans": "Screen sharing"
+  },
+  "mcq2|which of the following is not a best practice when sharing your screen during an online meeting?|closing unrelated or private files||ensuring the file, you want is ready||keeping all open files visible to participants||sharing only the necessary window": {
+    "ans": "Keeping all open files visible to participants"
+  },
+  "mcq2|which of the following is the main advantage of digital file sharing?|enables instant access, collaboration, and secure sharing||files can only be shared offline||files cannot be tracked once shared||only one person can edit at a time": {
+    "ans": "Enables instant access, collaboration, and secure sharing"
+  },
+  "mcq2|why is naming files clearly important when sharing digitally?|it automatically edits the file||it helps recipients easily identify the content||it makes the file bigger||it prevents emails from being sent": {
+    "ans": "It helps recipients easily identify the content"
+  },
+  "mcq2|before sending a file, you must ________.|check if the correct file is attached||copy the entire inbox||delete the email||turn off internet": {
+    "ans": "Check if the correct file is attached"
+  },
+  "mcq2|email attachments work best for ________.|large videos||small files||video conferencing||website creation": {
+    "ans": "Small files"
+  },
+  "mcq2|which is a common cloud storage platform?|google drive||tiktok||whatsapp||zoom": {
+    "ans": "Zoom"
+  },
+  "mcq2|which permission allows full editing rights?|editor||printer||viewer||watcher": {
+    "ans": "Editor"
+  },
+  "mcq2|a good example of digital etiquette is ________.|posting offensive jokes||respecting others’ opinions||sharing private info||starting arguments": {
+    "ans": "Posting offensive jokes"
+  },
+  "mcq2|a polite online message should be ________.|clear and respectful||full of insults||long and confusing||written in all caps": {
+    "ans": "Written in all caps"
+  },
+  "mcq2|before sending a message, you should ________.|delete it||not read it again||send it to everyone||think about how others may interpret it": {
+    "ans": "Think about how others may interpret it"
+  },
+  "mcq2|one way to prevent cyberbullying is to ________.|delete your account permanently||engage with harmful comments||ignore harmful messages and use privacy settings||reply aggressively": {
+    "ans": "Ignore harmful messages and use privacy settings"
+  },
+  "mcq2|what is a polite way to disagree online?|“i respect your view, but i think…”||“shut up!”||“this is nonsense!!!”||“you’re stupid!”": {
+    "ans": "“I respect your view, but I think…”"
+  },
+  "mcq2|what is netiquette?|a computer virus||a new social media platform||rules for face-to-face meetings||rules for polite and respectful online behavior": {
+    "ans": "Rules for polite and respectful online behavior"
+  },
+  "mcq2|which action shows respect for privacy?|asking before sharing someone’s details||posting private photos without permission||reading others’ messages||sharing someone’s personal information": {
+    "ans": "Asking before sharing someone’s details"
+  },
+  "mcq2|which of these is not good netiquette?|giving credit to authors||respecting group rules||using all caps to shout||using polite tone": {
+    "ans": "Using all caps to shout"
+  },
+  "mcq2|writing in all caps usually means ________.|being shy||shouting or being rude||singing||whispering": {
+    "ans": "Shouting or being rude"
+  },
+  "chk2|classify each scenario as good or bad netiquette. match each item to the correct category.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|what is the first thing to consider before posting online?|how fast you can type||what device you use||your battery level||your emotions": {
+    "ans": "Your emotions"
+  },
+  "mcq2|screen sharing is useful when ________.|you want to print a document||you want to send a pdf||you want to show your screen live in a meeting||you want to upload to youtube": {
+    "ans": "You want to show your screen live in a meeting"
+  },
+  "mcq2|being an upstander means ________.|ignoring bullying||recording bullying for fun||supporting the bully||supporting victims and discouraging bullying": {
+    "ans": "Supporting victims and discouraging bullying"
+  },
+  "mcq2|“anyone with the link” means ________.|anyone who receives the link can access the file||only you can open it||the file cannot be shared||the file is locked": {
+    "ans": "Anyone who receives the link can access the file"
+  },
+  "mcq2|which of the following is a safe digital practice?|adjusting privacy settings||clicking unknown links||downloading files from strangers||sharing passwords": {
+    "ans": "Adjusting privacy settings"
+  },
+  "mcq2|which option in google drive allows you to control who can view, comment, or edit a file?|delete||download||rename||share": {
+    "ans": "Share"
+  },
+  "mcq2|before joining a video call, you must allow access to ________.|bluetooth||calendar only||camera and microphone||music player": {
+    "ans": "Camera and microphone"
+  },
+  "mcq2|what should you check if your email “bounces”?|inbox background||internet bill||phone battery||recipient’s email spelling": {
+    "ans": "Inbox background"
+  },
+  "mcq2|when a file is too large to attach, the best solution is to ________.|delete the email||quit sending||restart the device||upload to google drive and share link": {
+    "ans": "Upload to Google Drive and share link"
+  },
+  "mcq2|which platform is mainly used for video sharing?|email||file storage||mobile payment||youtube": {
+    "ans": "YouTube"
+  },
+  "mcq2|a good reason to choose email is because it ______.|cannot send attachments||creates a record of communication||sends only short messages||works without internet": {
+    "ans": "Works without internet"
+  },
+  "mcq2|why is cloud storage helpful?|allows access from anywhere||cannot share files||makes files disappear||works only offline": {
+    "ans": "Allows access from anywhere"
+  },
+  "mcq2|during online meetings, you should sit in a ______ place.|dark and noisy||empty room without lights||loud street||quiet and well-lit": {
+    "ans": "Quiet and well-lit"
+  },
+  "mcq2|before sharing your screen, you should ________.|close private or unrelated files||open all personal files||restart the meeting||turn off your camera": {
+    "ans": "Close private or unrelated files"
+  },
+  "mcq2|which communication tool helps organize long-term projects with shared documents and chat?|cloud document + chat||phone calls||sms||social media": {
+    "ans": "Cloud document + chat"
+  },
+  "mcq2|digital file sharing means ________.|making files available online for others to access||printing documents||saving files to a usb only||sending files by regular mail": {
+    "ans": "Making files available online for others to access"
+  },
+  "mcq2|cloud documents are helpful because they ________.|allow real-time collaboration||can only be used offline||cannot be shared||delete automatically": {
+    "ans": "Allow real-time collaboration"
+  },
+  "mcq2|a best practice for sharing files is to ________.|include private data||send random files||share without checking||use clear file names": {
+    "ans": "Use clear file names"
+  },
+  "mcq2|which platform is most suitable for structured online classes with video, screen sharing, and breakout rooms?|instagram||tiktok||whatsapp||zoom or google meet": {
+    "ans": "Zoom or Google Meet"
+  },
+  "mcq2|if you experience cyberbullying, you should ________.|join the bullying||keep replying||report it to the platform||stay silent": {
+    "ans": "Report it to the platform"
+  },
+  "mcq2|a respectful email should include ________.|a clear subject, polite message, and proper closing||all caps||insults||no greeting": {
+    "ans": "A clear subject, polite message, and proper closing"
+  },
+  "mcq2|which file-sharing method allows multiple people to edit the same document in real time?|cloud storage||paper copy||screenshot||usb drive": {
+    "ans": "Cloud storage"
+  },
+  "mcq2|one way to prevent cyberbullying is to ________.|delete your account permanently||engage with harmful comments||ignore harmful messages + use privacy settings||reply aggressively": {
+    "ans": "Ignore harmful messages + use privacy settings"
+  },
+  "mcq2|what is the purpose of changing permissions on a shared file?|to control who can view or edit||to delete comments||to make the file bigger||to rename the file": {
+    "ans": "To rename the file"
+  },
+  "mcq2|which permission allows people to only read the file?|commenter||creator||editor||viewer": {
+    "ans": "Viewer"
+  },
+  "mcq2|which factor is not part of the selection criteria for choosing a digital content creation tool?|brand popularity||compatibility||cost||ease of use": {
+    "ans": "Cost"
+  },
+  "mcq2|what should you do during the researching and gathering resources stage?|add visuals||choose fonts and colors||collect accurate and reliable information||publish your content": {
+    "ans": "Collect accurate and reliable information"
+  },
+  "mcq2|which of the following tools is best for creating flyers and posters?|microsoft publisher||notepad||windows media player||zoom": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|which tool can you use to create and edit text documents online?|adobe photoshop||google docs||microsoft excel||vlc media player": {
+    "ans": "Google Docs"
+  },
+  "mcq2|audio content includes all of the following except __________________.|audiobooks||infographics||music||voice notes": {
+    "ans": "Infographics"
+  },
+  "mcq2|which of the following statements best describes text-based digital content?|it cannot be shared online||it focuses on written communication and readability||it includes only spoken messages||it uses only video and sound": {
+    "ans": "It focuses on written communication and readability"
+  },
+  "mcq2|which of the following is not a principle of clear communication through digital media?|keep messages short and clear||maintain a consistent style and tone||use as many fonts and colors as possible||use visuals to support your message": {
+    "ans": "Use as many fonts and colors as possible"
+  },
+  "mcq2|microsoft word, google docs, and canva are tools that can be used to create text-based digital content.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|reliable sources and proper crediting are not important in digital content creation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which tab do you use to change the page orientation in a brochure?|home||insert||page design||review": {
+    "ans": "Page Design"
+  },
+  "mcq2|which tool do you use to insert a text box in publisher?|file → new||home → paste||insert → draw text box||insert → picture": {
+    "ans": "Insert → Draw Text Box"
+  },
+  "mcq2|what should you do to add an image to your publication?|go to file → save||go to home → font||go to insert → pictures||go to view → guides": {
+    "ans": "Go to Insert → Pictures"
+  },
+  "mcq2|you must start every publication from a blank page; templates are not allowed.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which formatting action helps make headings stand out?|increasing font size and applying color||removing bold styles||using smaller fonts||using the same color as body text": {
+    "ans": "Increasing font size and applying color"
+  },
+  "mcq2|which of the following is best created using publisher instead of word?|essay||flyer or brochure||letter||report": {
+    "ans": "Flyer or brochure"
+  },
+  "mcq2|what is the first step when creating a simple publication?|adding images||formatting text||grouping objects||opening a blank document or choosing a template": {
+    "ans": "Opening a blank document or choosing a template"
+  },
+  "mcq2|you cannot move or resize text boxes once they are created.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which feature helps organize long text into balanced sections?|animation effects||background color||columns||zoom tool": {
+    "ans": "Columns"
+  },
+  "mcq2|which of the following is true about templates in publisher?|they are pre-designed layouts for publications||they are used only for letters||they cannot be edited||they delete all text boxes automatically": {
+    "ans": "They are pre-designed layouts for publications"
+  },
+  "mcq2|which file format is best for sharing a final publication?|.jpg||.pdf||.pub||.txt": {
+    "ans": ".pdf"
+  },
+  "mcq2|what should you look for when searching for safe-to-use content online?|copyright © only||expensive images||images without titles||public domain or creative commons labels": {
+    "ans": "Public Domain or Creative Commons labels"
+  },
+  "mcq2|what is the purpose of resizing an image using the corner handles?|add borders||change color||insert text||resize proportionally": {
+    "ans": "Resize proportionally"
+  },
+  "mcq2|a clearly named file makes sharing and finding your publication easier.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|which of the following is true about copyright?|copyright protects the creator’s work||everything online is free to use||images cannot be copyrighted||only printed materials are protected": {
+    "ans": "Copyright protects the creator’s work"
+  },
+  "mcq2|which license allows others to use a work freely without giving credit?|cc by||cc by-nc||cc0||© copyright": {
+    "ans": "CC0"
+  },
+  "mcq2|which option allows you to insert an image saved on your computer?|online pictures||pictures||shapes||wordart": {
+    "ans": "Pictures"
+  },
+  "mcq2|which wrapping style makes text flow closely around the shape of the image?|behind text||square||tight||top and bottom": {
+    "ans": "Tight"
+  },
+  "mcq2|which tab is used to insert an image in microsoft publisher?|home||insert||page design||review": {
+    "ans": "Insert"
+  },
+  "mcq2|you should use random online images without checking permissions.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|audio content can be:|blogs||infographics||photographs||voice notes and podcasts": {
+    "ans": "Voice notes and podcasts"
+  },
+  "mcq2|when adding an image to a “healthy eating” flyer, you should:|avoid images altogether||only use clip art||use a relevant image, like fruits or vegetables||use any random image": {
+    "ans": "Use a relevant image, like fruits or vegetables"
+  },
+  "mcq2|which of the following is an acceptable way to share your publication?|all of the above||email attachment||print||usb drive": {
+    "ans": "All of the above"
+  },
+  "mcq2|in designing publications, which principle improves visual appeal?|avoid headings||balance text and visuals with enough white space||clutter the page with images||only use black and white": {
+    "ans": "Balance text and visuals with enough white space"
+  },
+  "mcq2|which tool is most suitable for creating a newsletter with a mix of text and images?|calculator||microsoft publisher||microsoft word||notepad": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|after creating a publication, the next step is:|close publisher immediately||edit and refine layout||ignore alignment||save as jpg only": {
+    "ans": "Edit and refine layout"
+  },
+  "mcq2|which font is recommended for readability in publications?|arial||comic sans||curlz mt||papyrus": {
+    "ans": "Arial"
+  },
+  "mcq2|what is the advantage of using a template in publisher?|automatically saves your file online||provides ready-made layout and design guidance||restricts editing of text boxes||write code for your publication": {
+    "ans": "Provides ready-made layout and design guidance"
+  },
+  "mcq2|images in digital content are used to:|enhance comprehension and grab attention||increase file size||reduce readability||replace all text": {
+    "ans": "Enhance comprehension and grab attention"
+  },
+  "mcq2|which of the following tools is free and online for writing and sharing documents?|adobe photoshop||google docs||microsoft word||publisher": {
+    "ans": "Google Docs"
+  },
+  "mcq2|grouping text boxes helps:|change the font automatically||convert the publication to pdf||lock the file||move related items together": {
+    "ans": "Move related items together"
+  },
+  "mcq2|which of the following is an everyday example of digital content in ethiopia?|chalkboard notes||cv typed in microsoft word||handwritten school essay||printed newspaper": {
+    "ans": "CV typed in Microsoft Word"
+  },
+  "mcq2|when creating digital content, you should always:|avoid adding images||consider purpose, audience, format, and creativity||skip planning for faster results||use as many fonts as possible": {
+    "ans": "Consider purpose, audience, format, and creativity"
+  },
+  "mcq2|which of the following is considered interactive media?|blog post||photograph||podcast||quiz or game": {
+    "ans": "Quiz or game"
+  },
+  "mcq2|which file format is best for sharing and printing a publication?|.docx||.jpg||.pdf||.pub": {
+    "ans": ".pdf"
+  },
+  "mcq2|wrapping text around an image allows you to:|align text neatly beside the image||change the image color||crop the image||delete text": {
+    "ans": "Align text neatly beside the image"
+  },
+  "mcq2|why is proper file naming important?|it is optional and has no effect||only needed for pdfs||to avoid confusion and help identify files quickly||to make files hidden": {
+    "ans": "To avoid confusion and help identify files quickly"
+  },
+  "mcq2|what does the cc by license allow?|restrict personal use||sell content without acknowledgment||use and modify content with credit to the creator||use content without credit": {
+    "ans": "Sell content without acknowledgment"
+  },
+  "mcq2|digital content is defined as:|any type of information created and shared using a digital device||handwritten documents scanned for storage||only images and text||only videos and music shared online": {
+    "ans": "Any type of information created and shared using a digital device"
+  },
+  "mcq2|you can use any online image freely without checking copyright.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|templates in publisher restrict all customization.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|publisher is better than word for creating detailed layout designs.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|what is the first step in creating digital content?|editing and refining||finalizing and publishing||planning||researching and gathering resources": {
+    "ans": "Planning"
+  },
+  "mcq2|which principle improves clarity in digital content?|avoid headings||keep messages short and clear||use different styles on every page||use long paragraphs": {
+    "ans": "Keep messages short and clear"
+  },
+  "mcq2|how does publisher differ from word?|publisher focuses on layout and design||publisher has no text editing features||word cannot save files||word has more graphics templates": {
+    "ans": "Publisher focuses on layout and design"
+  },
+  "mcq2|wrapping text improves layout and readability.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|you can move, resize, and rotate images in publisher.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|short and clear messages improve comprehension in digital content.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|before printing, you should always:|add random images||export as jpg||review spelling and layout||save in notepad": {
+    "ans": "Review spelling and layout"
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. open your device’s wi-fi settings. enter the password. turn on wi-fi. select the correct network name (ssid). confirm the connection. scan for available networks. check for the lock icon (security).|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|to make a text box bigger, you should:|copy and paste text into another box||double-click the text||drag one of the small white handles on the edge||right-click and delete": {
+    "ans": "Drag one of the small white handles on the edge"
+  },
+  "mcq2|exporting a pdf preserves the layout and allows easy sharing.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|digital content cannot be shared on multiple devices.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|microsoft word is primarily used for interactive media creation.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|you cannot move a text box once it is added.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|adding columns to a newsletter:|converts it to audio||makes the layout more balanced||removes all images||restricts text editing": {
+    "ans": "Restricts text editing"
+  },
+  "mcq2|before sharing online, you should:|check copyright and license||ignore image sources||remove your own credits||use any copyrighted image freely": {
+    "ans": "Check copyright and license"
+  },
+  "mcq2|after inserting an image, which handle helps resize proportionally?|bottom-center handle||corner handle||green rotation handle||top-left handle": {
+    "ans": "Green rotation handle"
+  },
+  "mcq2|text-based content includes blogs, social media posts, and emails.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|cc by-nc allows use for non-commercial projects with credit.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|why is digital content creation important?|it helps people communicate, share ideas, and express creativity||it limits access to online platforms||it reduces technology use||it replaces traditional learning completely": {
+    "ans": "It helps people communicate, share ideas, and express creativity"
+  },
+  "mcq2|videos are highly engaging because they:|are always short||combine audio and visual elements||combine text only||require no planning": {
+    "ans": "Combine audio and visual elements"
+  },
+  "mcq2|what is the main purpose of microsoft publisher?|creating professional-looking publications with text and images||programming||sending emails||writing essays and reports": {
+    "ans": "Creating professional-looking publications with text and images"
+  },
+  "mcq2|creative commons (cc) licenses allow:|commercial use without permission||copying and using content under specified conditions||editing your own files only||free use without credit in all cases": {
+    "ans": "Copying and using content under specified conditions"
+  },
+  "mcq2|which tab in publisher is used to insert an image?|format||home||insert||view": {
+    "ans": "Insert"
+  },
+  "mcq2|which tool helps design visually appealing flyers, brochures, and newsletters?|microsoft publisher||notepad||paint||wordpad": {
+    "ans": "Microsoft Publisher"
+  },
+  "mcq2|columns help organize text for better readability.|false||true": {
+    "ans": "False"
+  },
+  "mcq2|which of these is an example of text-based digital content?|animation||infographic||podcast||social media post": {
+    "ans": "Podcast"
+  },
+  "mcq2|which file format allows future editing in publisher?|.jpg||.pdf||.png||.pub": {
+    "ans": ".pub"
+  },
+  "mcq2|proofreading before printing ensures professional output.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|interactive media encourages:|active participation and feedback||copying text only||ignoring content||passive reading": {
+    "ans": "Active participation and feedback"
+  },
+  "mcq2|to add a text box in publisher, you should:|go to insert → draw text box||type directly on the page||use the format tab only||use the home tab exclusively": {
+    "ans": "Go to Insert → Draw Text Box"
+  },
+  "mcq2|which of the following is not a step in creating a simple publication?|adding text and images||choosing a template or blank page||editing and refining||randomly placing text without formatting": {
+    "ans": "Randomly placing text without formatting"
+  },
+  "mcq2|which of these is an everyday example of a text-based publication?|audio podcast||digital artwork||flyer for a school event||online video tutorial": {
+    "ans": "Flyer for a school event"
+  },
+  "mcq2|which of the following is an example of safe online image use?|copying image from social media||ignoring creator information||using cc0 licensed image without credit||using © image without permission": {
+    "ans": "Using © image without permission"
+  },
+  "mcq2|every digital content piece you create belongs to you.|false||true": {
+    "ans": "True"
+  },
+  "mcq2|to create a brochure, which template types are available?|bi-fold, tri-fold, event brochure||blank, animation, music||flyer only||slide deck, pdf, ppt": {
+    "ans": "Bi-fold, tri-fold, event brochure"
+  },
+  "mcq2|to rotate an image, you use:|corner handles||green rotation handle||insert tab only||wrap text options": {
+    "ans": "Green rotation handle"
+  },
+  "mcq2|which wrap text option follows the shape of the image closely?|behind text||square||through||tight": {
+    "ans": "Tight"
+  },
+  "mcq2|what is the purpose of page guides in publisher?|to add sound||to convert text to video||to delete templates||to help align objects": {
+    "ans": "To help align objects"
+  },
+  "mcq2|which of the following is an example of responsible online behavior?|downloading software from unknown websites||respecting others’ privacy and intellectual property rights||sharing other people’s photos without asking||using information found online without giving credit": {
+    "ans": "Using information found online without giving credit"
+  },
+  "mcq2|which of these helps protect your privacy online?|accepting cookies from any site||checking your privacy settings||posting personal info publicly||using one password for everything": {
+    "ans": "Checking your privacy settings"
+  },
+  "mcq2|which of the following helps protect your device from viruses?|installing antivirus software||opening all email attachments||turning off security settings||using public wi-fi": {
+    "ans": "Installing antivirus software"
+  },
+  "mcq2|what is a good example of online privacy protection?|logging in on random websites||not sharing sensitive info publicly||posting your home address on facebook||saving passwords in public computers": {
+    "ans": "Posting your home address on Facebook"
+  },
+  "mcq2|which of the following actions helps prevent unauthorized access to your online accounts?|logging in from public computers without signing out||sharing your login details with trusted friends||turning off all security updates||using unique passwords for different platforms": {
+    "ans": "Using unique passwords for different platforms"
+  },
+  "mcq2|what’s the danger of sharing personal data online?|being scammed or hacked||earning money||getting good grades||making new friends": {
+    "ans": "Being scammed or hacked"
+  },
+  "mcq2|you are creating a new email account. which password below would give you the strongest protection?|g@laxyr0ck#2025||happy123||myname2020||password": {
+    "ans": "password"
+  },
+  "mcq2|what is phishing?|a game you play online||a scam that tricks you into giving away personal information||a software update||a way to clean your device": {
+    "ans": "A way to clean your device"
+  },
+  "mcq2|which of the following behaviors reflects good digital ethics?|cyberbullying others on social media||downloading copyrighted software for free||reporting harmful or abusive content online||sharing private information without consent": {
+    "ans": "Reporting harmful or abusive content online"
+  },
+  "mcq2|which of the following is not considered personal data?|birthday||favorite color||name||phone number": {
+    "ans": "Favorite color"
+  },
+  "mcq2|which of the following is a good ergonomic practice when typing for long periods?|hold your breath while concentrating||keep your wrists straight and relaxed above the keyboard||rest your wrists on the edge of the desk while typing||type with your arms lifted high above your shoulders": {
+    "ans": "Keep your wrists straight and relaxed above the keyboard"
+  },
+  "mcq2|what is ergonomics?|a type of software for ict workers||designing work to fit the user and reduce discomfort||the speed of internet connection||the study of computer programming": {
+    "ans": "Designing work to fit the user and reduce discomfort"
+  },
+  "mcq2|why is proper lighting important in an ict workspace?|it helps the computer run faster||it makes the screen look brighter||it prevents eye strain and improves visibility||it reduces electricity consumption only": {
+    "ans": "It prevents eye strain and improves visibility"
+  },
+  "mcq2|how should the top of your monitor be positioned?|above eye level||at or below eye level||behind your back||on the floor": {
+    "ans": "At or below eye level"
+  },
+  "mcq2|which of these is a common risk of poor ict posture?|broken keyboard||eye strain||slow typing speed||software bugs": {
+    "ans": "Eye strain"
+  },
+  "mcq2|which of the following promotes good occupational health and safety when using ict equipment?|ignoring short breaks to finish work faster||keeping cables organized and walkways clear||sitting for long hours without stretching||using damaged power cords carefully": {
+    "ans": "Keeping cables organized and walkways clear"
+  },
+  "mcq2|which of the following is not a psychological risk associated with poor ict posture?|improved physical fitness||increased stress and irritability||reduced concentration and cognitive performance||risk of anxiety and depression": {
+    "ans": "Improved physical fitness"
+  },
+  "mcq2|which is a responsibility of employers regarding ergonomics?|programming software||providing ergonomic workstations||repairing personal devices||writing emails for employees": {
+    "ans": "Providing ergonomic workstations"
+  },
+  "mcq2|which stretch helps relieve wrist strain?|neck tilt||seated spinal twist||shoulder rolls||wrist flexor stretch": {
+    "ans": "Wrist flexor stretch"
+  },
+  "mcq2|what does the 20-20-20 rule help prevent?|computer viruses||eye strain||keyboard wear and tear||muscle cramps": {
+    "ans": "Eye strain"
+  },
+  "mcq2|which of the following best describes “e-waste”?|old or discarded electronic devices and components||packaging materials from online shopping||recyclable paper used in offices||wastewater from factories": {
+    "ans": "Old or discarded electronic devices and components"
+  },
+  "mcq2|which of the following is a sustainable habit when printing documents?|printing drafts to check errors||printing in color every time||printing only when necessary and using double-sided printing||using large font sizes for every document": {
+    "ans": "Printing only when necessary and using double-sided printing"
+  },
+  "mcq2|you want to watch a movie that you might watch several times over the next year. which is more eco-friendly?|download it once and watch offline||stream it every time you want to watch it": {
+    "ans": "Download it once and watch offline"
+  },
+  "mcq2|why is recycling electronic devices important?|it allows recovery of valuable materials and reduces pollution||it creates more landfill waste||it helps slow down internet connections||it increases production of new devices": {
+    "ans": "It allows recovery of valuable materials and reduces pollution"
+  },
+  "mcq2|what is one way organizations can reduce their digital carbon footprint?|avoiding system updates||increasing screen brightness to maximum||leaving office computers powered on overnight||using energy-efficient servers and cloud storage practices": {
+    "ans": "Using energy-efficient servers and cloud storage practices"
+  },
+  "mcq2|which habit reduces the environmental impact of digital technology?|frequently replacing devices||storing all files in the cloud without cleaning||streaming high-definition videos repeatedly||unplugging chargers when not in use": {
+    "ans": "Unplugging chargers when not in use"
+  },
+  "mcq2|what should you do before disposing of an old computer or smartphone?|delete personal data and send it to an e-waste recycling center||keep it plugged in and running||store it indefinitely at home||throw it directly in the trash bin": {
+    "ans": "Delete personal data and send it to an e-waste recycling center"
+  },
+  "mcq2|your laptop is running slowly. what is the greener choice?|replace it with a new one immediately||try cleaning up files and upgrading ram before replacing it": {
+    "ans": "Try cleaning up files and upgrading RAM before replacing it"
+  },
+  "mcq2|you need to store large files for a long period. which method uses less ongoing energy?|store them in cloud services that sync constantly||store them on an external hard drive you plug in only when needed": {
+    "ans": "Store them on an external hard drive you plug in only when needed"
+  },
+  "mcq2|which of the following actions helps extend the life of a digital device?|ignoring software updates||overcharging the battery regularly||storing the device in humid areas||using the device carefully and keeping it clean": {
+    "ans": "Using the device carefully and keeping it clean"
+  },
+  "mcq2|how can you protect your eyes when working on screens for long hours?|follow the 20-20-20 rule (look 20 feet away every 20 minutes for 20 seconds)||keep lights off||sit closer to the monitor||use very bright light": {
+    "ans": "Follow the 20-20-20 rule (look 20 feet away every 20 minutes for 20 seconds)"
+  },
+  "mcq2|how can you save energy when using digital devices?|charge devices continuously||keep brightness at maximum||run multiple devices all day||use sleep mode or power-saving options": {
+    "ans": "Use sleep mode or power-saving options"
+  },
+  "mcq2|how often should you take a short break from the screen to prevent eye strain?|every 2 hours||every 20–30 minutes||every 5 hours||once a day": {
+    "ans": "Every 20–30 minutes"
+  },
+  "mcq2|what does ergonomics focus on?|designing safe and comfortable workplaces||improving internet speed||installing new software||teaching programming": {
+    "ans": "Designing safe and comfortable workplaces"
+  },
+  "mcq2|what is e-waste?|a new type of computer software||electronic packaging||old or discarded electronic devices and components||recycled paper waste": {
+    "ans": "Old or discarded electronic devices and components"
+  },
+  "mcq2|what is malware?|a protective program||a secure web browser||a type of firewall||harmful software that damages or steals data": {
+    "ans": "Harmful software that damages or steals data"
+  },
+  "mcq2|what is one health risk of poor computer ergonomics?|back and neck pain||better eyesight||improved concentration||stronger posture": {
+    "ans": "Back and neck pain"
+  },
+  "mcq2|what is phishing?|a cyberattack that tricks users into giving personal information||a system update||catching fish online||software installation": {
+    "ans": "A cyberattack that tricks users into giving personal information"
+  },
+  "mcq2|what is privacy in digital communication?|deleting old photos||hiding your computer||protecting personal information from unauthorized access||storing all files on public drives": {
+    "ans": "Protecting personal information from unauthorized access"
+  },
+  "mcq2|what is the best way to dispose of old computers and phones?|burn them||sell or donate them for reuse or recycling||store them forever at home||throw them in the trash": {
+    "ans": "Sell or donate them for reuse or recycling"
+  },
+  "mcq2|what is the best way to protect your online accounts?|share your password with friends||use the same password everywhere||use two-factor authentication (2fa)||write your password on your desk": {
+    "ans": "Use two-factor authentication (2FA)"
+  },
+  "mcq2|what is the correct ergonomic setup for a monitor?|the monitor on your lap||the screen far above your head||the screen tilted upwards||the top of the screen at or slightly below eye level": {
+    "ans": "The top of the screen at or slightly below eye level"
+  },
+  "mcq2|what is the main function of antivirus software?|to help you type faster||to improve computer graphics||to increase internet speed||to prevent and remove malicious software": {
+    "ans": "To prevent and remove malicious software"
+  },
+  "mcq2|what is the main purpose of digital safety?|to improve computer design||to increase entertainment online||to make computers faster||to protect users and their information from online threats": {
+    "ans": "To protect users and their information from online threats"
+  },
+  "mcq2|what is the purpose of occupational health and safety (ohs) standards in ict workplaces?|to ensure employee comfort, safety, and health while using technology||to increase online sales||to make computers run faster||to train staff on programming": {
+    "ans": "To ensure employee comfort, safety, and health while using technology"
+  },
+  "mcq2|what is the role of a firewall?|cool down the processor||increase storage space||prevent unauthorized access to a computer or network||speed up downloads": {
+    "ans": "Prevent unauthorized access to a computer or network"
+  },
+  "mcq2|what should you always check before entering personal data on a website?|the number of images||the url starts with “https://”||the website background color||the website design": {
+    "ans": "The URL starts with “https://”"
+  },
+  "mcq2|what should you do if you receive an email from an unknown sender asking for your password?|delete it or mark it as spam||open all attachments||reply with your details||share it with your friends": {
+    "ans": "Delete it or mark it as spam"
+  },
+  "mcq2|which action demonstrates ethical behavior online?|copying someone else’s assignment||respecting copyright when using online materials||sharing others’ private photos||spreading false information": {
+    "ans": "Sharing others’ private photos"
+  },
+  "mcq2|which is not an example of good ergonomic practice?|adjusting your chair height||keeping the monitor at eye level||using proper lighting||working long hours without breaks": {
+    "ans": "Working long hours without breaks"
+  },
+  "mcq2|which of the following best describes digital ethics?|a method for improving wi-fi signal||computer speed regulations||software installation laws||the rules for using technology responsibly and respectfully": {
+    "ans": "The rules for using technology responsibly and respectfully"
+  },
+  "mcq2|which of the following describes a correct sitting posture while using a computer?|crossing legs on the chair||leaning forward with wrists bent||looking down at the keyboard constantly||sitting upright with feet flat on the floor": {
+    "ans": "Sitting upright with feet flat on the floor"
+  },
+  "mcq2|which of the following helps reduce the environmental impact of technology?|leaving devices on overnight||printing unnecessarily||throwing away batteries in trash bins||using energy-efficient devices": {
+    "ans": "Using energy-efficient devices"
+  },
+  "mcq2|which of the following is a safe electrical practice in ict environments?|overloading sockets||placing cables under carpets||unplugging devices before maintenance||using damaged power cords": {
+    "ans": "Unplugging devices before maintenance"
+  },
+  "mcq2|which of the following is an example of a strong password?|123456||ab!7k#9zp||password||yourname2020": {
+    "ans": "Ab!7k#9Zp"
+  },
+  "mcq2|which of the following is not a digital threat?|malware||phishing||screen brightness||virus": {
+    "ans": "Phishing"
+  },
+  "mcq2|which of the following passwords is weak?|12345||mypass#2025||p@ssword!23||qz@8tyu&": {
+    "ans": "12345"
+  },
+  "mcq2|which of the following reduces wrist strain when using a mouse?|holding the mouse tightly||keeping your wrist bent at an angle||placing the mouse too far away||using a flat desk and resting wrists comfortably": {
+    "ans": "Placing the mouse too far away"
+  },
+  "mcq2|why is it important to practice sustainable digital habits?|to increase device prices||to make technology harder to use||to reduce energy consumption and protect the environment||to slow down computers": {
+    "ans": "To reduce energy consumption and protect the environment"
+  },
+  "mcq2|why should you avoid using public wi-fi for banking or payments?|it can expose sensitive data to hackers||it is too slow||it may not connect properly||it uses too much battery": {
+    "ans": "It can expose sensitive data to hackers"
+  },
+  "mcq2|which of the following is a common cause of sudden computer shutdowns?|incorrect mouse setting||low battery||overheating||slow internet connection": {
+    "ans": "Overheating"
+  },
+  "mcq2|what do you have to do if your computer is overheating?|continue using it until it shuts down completely||increase the fan speed manually||open more applications to distract it||turn off the computer and let it cool down": {
+    "ans": "Turn off the computer and let it cool down"
+  },
+  "mcq2|low memory in a device may cause:|blank startup screen||faint screen display||loud fan noise||system slowdown and freezing": {
+    "ans": "System slowdown and freezing"
+  },
+  "mcq2|if you experience slow internet speeds, what should you check first?|the computer's power supply||the keyboard functionality||the monitor settings||the wi-fi signal strength and router configuration": {
+    "ans": "The Wi-Fi signal strength and router configuration"
+  },
+  "mcq2|recognizing symptoms of device problems is important because:|it causes hardware damage||it helps troubleshoot and extend device lifespan||it makes devices slower||it prevents users from using the device": {
+    "ans": "It helps troubleshoot and extend device lifespan"
+  },
+  "mcq2|which of the following problems might occur if your device’s fan is blocked by dust?|the battery charges faster||the device overheats and may shut down unexpectedly||the keyboard types automatically||the screen becomes brighter": {
+    "ans": "The device overheats and may shut down unexpectedly"
+  },
+  "mcq2|what is the first thing you should check when your wired microphone isn't working?|battery level||microphone settings||physical connection (cable, port, etc.)||sound driver": {
+    "ans": "Physical connection (cable, port, etc.)"
+  },
+  "mcq2|what is a common cause of digital device overheating?|corrupted application files||incorrect bios settings||loose network cables||poor ventilation and dust accumulation": {
+    "ans": "Poor ventilation and dust accumulation"
+  },
+  "mcq2|which of the following can cause physical damage to a device?|dropping the device or spilling liquids||incorrect network settings||malware infection||running multiple applications": {
+    "ans": "Dropping the device or spilling liquids"
+  },
+  "mcq2|if a sudden shutdown is caused by a hardware failure, what is the most likely next step?|consult with a technician to diagnose and repair the faulty hardware||ignore the problem and hope it resolves itself||replace the computer with a new one||run a system restore": {
+    "ans": "Consult with a technician to diagnose and repair the faulty hardware"
+  },
+  "mcq2|which cleaning tool should be used to remove dust from components inside a computer case?|compressed air||cotton swabs||damp cloth||duster": {
+    "ans": "compressed air"
+  },
+  "mcq2|which of the following practices helps extend the lifespan of a laptop battery?|avoiding complete discharges and keeping charge between 20–80%||keeping the laptop plugged in 24/7||turning off power-saving mode||using the laptop only while charging": {
+    "ans": "Avoiding complete discharges and keeping charge between 20–80%"
+  },
+  "mcq2|what is the main goal of preventive maintenance on digital devices?|to fix problems only after they occur||to prevent hardware and software issues before they happen||to replace all components regularly||to slow down the system intentionally": {
+    "ans": "To fix problems only after they occur"
+  },
+  "mcq2|while cleaning your computer, it is recommended to unplug the power cable for safety.|cannot be determined||false||true": {
+    "ans": "False"
+  },
+  "mcq2|one of the following is not an activity to be done under software preventive maintenance|update antivirus||update device ram||update driver software||update operating system software": {
+    "ans": "Update device RAM"
+  },
+  "mcq2|why is it important to install software updates promptly?|updates delete unnecessary files automatically||updates make computers slower||updates often fix bugs and security vulnerabilities||updates only change the screen design": {
+    "ans": "Updates often fix bugs and security vulnerabilities"
+  },
+  "mcq2|how often should important files and data be backed up as part of preventive maintenance?|every few years||only before uninstalling programs||only once when the device is new||regularly, according to how often the data changes": {
+    "ans": "Regularly, according to how often the data changes"
+  },
+  "mcq2|what preventive maintenance measures can be taken to enhance system security?|automate any antivirus scanners.||defragment the hard drive.||error check the hard drive.||perform backups regularly.": {
+    "ans": "Automate any antivirus scanners."
+  },
+  "mcq2|which of these is part of a software maintenance program|changing cmos battery||checking cable||cleaning dust from inside the pc||updating anti-virus": {
+    "ans": "Updating Anti-Virus"
+  },
+  "mcq2|which of the following actions helps improve air circulation and cooling inside a computer?|blocking the air vents to reduce dust||cleaning dust buildup from fans and vents regularly||keeping the system covered at all times||placing the computer on a soft surface": {
+    "ans": "Cleaning dust buildup from fans and vents regularly"
+  },
+  "mcq2|what is \"driver compatibility\" in the context of software troubleshooting?|the ability of a device driver to work with a specific operating system and hardware||the ability to run multiple software applications simultaneously||the ease of use of a software application||the speed of a software application": {
+    "ans": "The ease of use of a software application"
+  },
+  "mcq2|what should you do if your computer's sound is not working?|check the monitor settings||replace the graphics card||update the keyboard drivers||verify the speakers or headphones are properly connected": {
+    "ans": "Verify the speakers or headphones are properly connected"
+  },
+  "mcq2|when troubleshooting network connectivity issues, what should you check first?|ethernet or wi-fi connection||internet service provider (isp) status||keyboard and mouse||monitor settings": {
+    "ans": "Ethernet or Wi-Fi connection"
+  },
+  "mcq2|when performing troubleshooting, why is it important to document each step taken?|to confuse other users||to delete evidence of previous errors||to make the process longer||to track actions and identify which solutions worked or failed": {
+    "ans": "To track actions and identify which solutions worked or failed"
+  },
+  "mcq2|what should you do if a software application is not responding or has frozen?|forcefully shut down the computer||uninstall the application||use the task manager to end the application process||wait for it to respond": {
+    "ans": "Use the task manager to end the application process"
+  },
+  "mcq2|troubleshooting can be best defined as _____.|a simple way of diagnosing a complex problem||a systematic way of diagnosing a complex problem||checking connections and reviewing error messages||responding to questions posed by tech support": {
+    "ans": "a systematic way of diagnosing a complex problem"
+  },
+  "mcq2|what is the first step you should take when troubleshooting a computer problem?|call technical support||check for error messages||disconnect all peripherals||restart the computer": {
+    "ans": "Check for error messages"
+  },
+  "mcq2|you are on a tablet and can't connect to the network. what is the first thing you should do?|check that the wireless switch is in the on position.||none of these||press and hold the power button||restart the computer": {
+    "ans": "Check that the wireless switch is in the on position."
+  },
+  "mcq2|if your computer's display is flickering or distorted, what component might be causing the issue?|hard drive||keyboard||monitor||power supply": {
+    "ans": "Monitor"
+  },
+  "mcq2|the desktop computer won't turn on; what is the first thing you should do?|change ram||disconnect and reconnect the cpu||disconnect and reconnect the monitor||make sure both monitor and cpu are connected and receiving power.": {
+    "ans": "Make sure both monitor and CPU are connected and receiving power."
+  },
+  "mcq2|what should you do first if your computer screen turns black suddenly?|break the monitor||call the police||reinstall windows||restart the device": {
+    "ans": "Restart the device"
+  },
+  "mcq2|which of the following is a symptom of an overheating computer?|clear screen display||faster internet connection||faster performance||the computer shuts down unexpectedly": {
+    "ans": "The computer shuts down unexpectedly"
+  },
+  "mcq2|what should you do first when troubleshooting a problem?|buy a new computer||call customer support immediately||replace the operating system||restart the device or check basic connections": {
+    "ans": "Restart the device or check basic connections"
+  },
+  "mcq2|how can you protect your device from electrical damage?|overload the power sockets||plug into unsafe outlets||use a surge protector or ups||use damaged cables": {
+    "ans": "Use a surge protector or UPS"
+  },
+  "mcq2|which maintenance practice helps prevent overheating?|blocking air vents||cleaning the cooling fan regularly||keeping the device always on||using the computer on soft surfaces": {
+    "ans": "Cleaning the cooling fan regularly"
+  },
+  "mcq2|what can you do if an application becomes unresponsive?|end the task using task manager||press random keys||unplug the computer||wait forever without action": {
+    "ans": "End the task using Task Manager"
+  },
+  "mcq2|which of the following can cause an internet connection error?|incorrect wi-fi password or disconnected cable||properly configured router||stable power supply||updated driver software": {
+    "ans": "Incorrect Wi-Fi password or disconnected cable"
+  },
+  "mcq2|what is the main goal of data backup as part of maintenance?|to delete unnecessary files||to keep a copy of important files in case of data loss||to make storage smaller||to reset the computer": {
+    "ans": "To keep a copy of important files in case of data loss"
+  },
+  "mcq2|what may cause slow computer performance?|cleaning temporary files||having only one app open||too many running programs or low memory||updating the system regularly": {
+    "ans": "Too many running programs or low memory"
+  },
+  "mcq2|what does the “blue screen of death (bsod)” usually indicate?|a full hard drive||a serious system or hardware failure||display brightness issue||low internet speed": {
+    "ans": "A serious system or hardware failure"
+  },
+  "mcq2|what is preventive maintenance?|actions taken regularly to prevent problems before they occur||fixing a computer after it breaks||installing new games and apps||replacing the computer battery": {
+    "ans": "Actions taken regularly to prevent problems before they occur"
+  },
+  "mcq2|if your printer is not printing, what should you check first?|antivirus settings||internet connection||monitor brightness||the ink level and cable connection": {
+    "ans": "The ink level and cable connection"
+  },
+  "mcq2|if your computer keeps restarting by itself, what could be a possible cause?|antivirus scan||bright screen color||new wallpaper installation||overheating or hardware fault": {
+    "ans": "Overheating or hardware fault"
+  },
+  "mcq2|why is a systematic troubleshooting process important?|it deletes your data||it makes problems worse||it saves time and prevents unnecessary repairs||it slows down the device": {
+    "ans": "It saves time and prevents unnecessary repairs"
+  },
+  "mcq2|when your computer has no sound, what should you check first?|the monitor brightness||the mouse settings||the sound volume and output device||the wallpaper settings": {
+    "ans": "The sound volume and output device"
+  },
+  "mcq2|what step should be taken after identifying a problem during troubleshooting?|apply a possible solution||delete all files||disconnect the power||ignore it": {
+    "ans": "Apply a possible solution"
+  },
+  "mcq2|which of the following tools helps restore your system to a previous working state?|disk cleanup||file explorer||system restore||task manager": {
+    "ans": "System Restore"
+  },
+  "mcq2|what tool can be used to check for disk errors in windows?|calculator||chkdsk||excel||paint": {
+    "ans": "CHKDSK"
+  },
+  "mcq2|what is troubleshooting?|a cleaning activity||a password management technique||a process of identifying and solving device problems||a software installation method": {
+    "ans": "A process of identifying and solving device problems"
+  },
+  "mcq2|what is the first step when a computer is not turning on?|check the power cable and connections||format the disk||reinstall the operating system||replace the hard drive": {
+    "ans": "Check the power cable and connections"
+  },
+  "mcq2|how can dust affect a computer?|causes overheating and damage||cleans the motherboard||improves cooling||increases speed": {
+    "ans": "Causes overheating and damage"
+  },
+  "mcq2|what should you check if a usb device is not detected?|change wallpaper||delete the usb drivers||ensure it’s properly connected and try another port||reset all passwords": {
+    "ans": "Ensure it’s properly connected and try another port"
+  },
+  "mcq2|which of the following is a software maintenance task?|adjusting the monitor height||cleaning the keyboard||installing antivirus updates||removing dust from cpu": {
+    "ans": "Installing antivirus updates"
+  },
+  "mcq2|which of the following is an example of preventive maintenance?|ignoring software updates||overcharging a laptop||regularly cleaning computer components||using a computer in dusty areas": {
+    "ans": "Regularly cleaning computer components"
+  },
+  "mcq2|what is the purpose of a flowchart in troubleshooting?|to decorate presentations||to draw pictures||to manage files||to visualize steps in solving a problem": {
+    "ans": "To visualize steps in solving a problem"
+  },
+  "mcq2|what should you do if your computer is exposed to liquid?|continue using it||plug it back in quickly||shake it hard||unplug immediately and dry it": {
+    "ans": "Unplug immediately and dry it"
+  },
+  "mcq2|what should you do if your mobile phone apps keep crashing?|break the screen||delete all photos||restart the phone or update the app||turn off wi-fi permanently": {
+    "ans": "Restart the phone or update the app"
+  },
+  "mcq2|why should you keep your operating system and software updated?|to change the desktop color||to fix bugs and improve security||to make your computer slower||to reduce internet speed": {
+    "ans": "To fix bugs and improve security"
+  },
+  "mcq2|what causes a low-memory error on a computer?|empty hard drive||fast processor speed||stable system updates||too many files or applications using ram": {
+    "ans": "Too many files or applications using RAM"
+  },
+  "mcq2|why is it important to document troubleshooting steps?|to confuse other users||to delete system files||to slow down the repair process||to track what worked and prevent repeated issues": {
+    "ans": "To track what worked and prevent repeated issues"
+  },
+  "mcq2|a user creates a chart in excel but notices that the chart title is missing, axis labels are unclear, and the design looks plain. what should the user do next to improve the chart?|delete the chart||sort the data||use chart design options to add chart elements and apply chart styles||use formulas": {
+    "ans": "Use Chart Design options to add chart elements and apply chart styles"
+  },
+  "mcq2|a manager has prepared a confidential company report in microsoft word and wants to ensure that only authorized users can open the document, allow team members to edit only specific sections, and share the document as a final version to discourage further changes. the manager goes to file → info → protect document, applies a password, uses the review tab to restrict editing, and marks the document as final before sharing. which combination of actions did the manager most appropriately use?|apply theme + insert table + add comments||encrypt with password + restrict editing + mark as final||insert page numbers + columns + page color||use mail merge + track changes + word count": {
+    "ans": "Encrypt with Password + Restrict Editing + Mark as Final"
+  },
+  "mcq2|you are preparing a document. the preliminary pages (abstract, acknowledgment) must use roman numerals (i, ii, iii), while the main content must use arabic numbers (1, 2, 3). what is the best approach?|change font style of page numbers||insert page numbers once and manually edit them||use different first page option only||use section breaks and format each section separately": {
+    "ans": "Use Section Breaks and format each section separately"
+  },
+  "mcq2|you want to transfer files from your phone to laptop quickly and reliably. which connection is best?|ethernet||hdmi||usb type-c||vga": {
+    "ans": "USB Type-C"
+  },
+  "mcq2|before compressing files, what should the student do?|delete all files||open internet browser||rename the computer||select the required files or folder": {
+    "ans": "Select the required files or folder"
+  },
+  "mcq2|what is the first step when using an online converter?|click convert||download file||open a web browser||select format": {
+    "ans": "Open a web browser"
+  },
+  "mcq2|a student in a computer lab is required to upload a file to google drive using a web browser. what is the correct full step to upload files to google drive?|open control panel → change network settings → restart browser → delete file||open file explorer → copy file → paste into desktop → shut down computer||open https://drive.google.com → sign in → click “+ new” → select “file upload” → choose file → click “open” → wait for upload to complete||open paint → create document → print file → turn off computer": {
+    "ans": "Open https://drive.google.com → Sign in → Click “+ New” → Select “File upload” → Choose file → Click “Open” → Wait for upload to complete"
+  },
+  "mcq2|during a meeting, others cannot hear you. what should you check first?|camera brightness||chat messages||internet password||microphone mute and correct device selection": {
+    "ans": "Microphone mute and correct device selection"
+  },
+  "mcq2|you created a petition on change.org but no one is signing it. what should you do next?|change nothing||delete the petition||share the link through social media and messaging apps||wait silently": {
+    "ans": "Share the link through social media and messaging apps"
+  },
+  "mcq2|during a zoom meeting, two participants speak at the same time. what is the most respectful action?|continue speaking loudly||interrupt to win the argument||leave the meeting||wait for your turn and use the “raise hand” feature": {
+    "ans": "Wait for your turn and use the “raise hand” feature"
+  },
+  "mcq2|you are emailing an international job for the first time. what is best?|avoid writing complete sentences||formal greeting and polite request||use slang and emojis||“hey, send me notes asap”": {
+    "ans": "Formal greeting and polite request"
+  },
+  "mcq2|you are editing a poster in canva and need to update the event title without affecting other design elements. what is the most appropriate action?|click directly on the existing title text box and modify the text||download the design first, then reopen it for editing||insert a new audio element to enable text editing mode||select the entire page and reapply a new template": {
+    "ans": "Click directly on the existing title text box and modify the text"
+  },
+  "mcq2|you posted a video on tiktok but received very low engagement. what is the best improvement?|add relevant hashtags and a clear caption||change the video file format||delete the video||disable comments": {
+    "ans": "Add relevant hashtags and a clear caption"
+  },
+  "mcq2|after publishing your video, you want more people to watch it. what is the best action?|delete and re-upload||keep the link private||share it on social media platforms||turn off comments": {
+    "ans": "Share it on social media platforms"
+  },
+  "mcq2|a company regularly backs up its data, but stores backups on the same system as the original files. during a ransomware attack, both the original data and backups are encrypted. what should have been done to prevent this situation?|increase internet speed||reduce file size||rename backup files||use cloud-based secure backups": {
+    "ans": "Use cloud-based secure backups"
+  },
+  "mcq2|what does “log off” do in an operating system?|deletes temporary files||disconnects your account without turning off the computer||restarts the system||shuts down the entire system": {
+    "ans": "Disconnects your account without turning off the computer"
+  },
+  "mcq2|a system administrator notices repeated failed login attempts on a company server from different locations within a short time. what type of attack is most likely occurring?|brute-force attack||data backup failure||phishing attack||software update": {
+    "ans": "Brute-force attack"
+  },
+  "mcq2|which of the following describes best for a common symptom of software problems?|apps freezing or not responding||battery power warning||drive not found||weak wi-fi signal": {
+    "ans": "Apps freezing or not responding"
+  },
+  "mcq2|which tool helps close unresponsive programs in windows?|control panel||disk cleanup||file explorer||task manager": {
+    "ans": "Task Manager"
+  },
+  "mcq2|which one is usually the first simple step in troubleshooting a device?|format the disk||install new software||replace hardware||restart the device": {
+    "ans": "Restart the device"
+  },
+  "mcq2|sara cannot access the internet on her laptop, but other students in the same room are connected successfully. she checks wi-fi, and it is turned on. the network shows “connected, no internet.” which action best demonstrates systematic troubleshooting?|format the laptop||replace the router immediately||reset the entire school network||run the network troubleshooter and check ip configuration": {
+    "ans": "Run the network troubleshooter and check IP configuration"
+  },
+  "mcq2|which soft skill is essential for working effectively in a team?|coding skill||hardware repair||teamwork and collaboration||typing speed": {
+    "ans": "Teamwork and collaboration"
+  },
+  "mcq2|a programmer creates a flowchart to represent the logic of a program before implementation. why a programmer is forced to use a flowchart?|to compile the code||to execute the program||to store data permanently||to visualize and plan the solution": {
+    "ans": "To visualize and plan the solution"
+  },
+  "mcq2|a student designs a step-by-step procedure to solve a problem before writing any code. what is this procedure called?|algorithm||debugging||flowchart||program execution": {
+    "ans": "Algorithm"
+  },
+  "mcq2|a team is working on a large software project. different developers accidentally overwrite each other's code changes, causing conflicts. which tool would best solve this problem?|file compression tool||image editing software||version control system||word processor": {
+    "ans": "Version control system"
+  },
+  "mcq2|when planning the contact information section of your portfolio, what strategic decisions should you make to ensure professionalism and accessibility, and what evidence supports these choices?|only include your phone number and ignore online platforms.||provide a professional email address, links to platforms like linkedin and github, and a contact form for easy communication.||use a casual email address and avoid including professional platform links.||use only a contact form and omit email and platform links.": {
+    "ans": "Provide a professional email address, links to platforms like LinkedIn and GitHub, and a contact form for easy communication."
+  },
+  "mcq2|given the tips for learners, devise a plan for a beginner freelancer to build confidence and reviews before moving to more competitive platforms. justify your approach.|begin with toptal to access top-tier clients immediately.||begin with upwork without any prior experience or reviews.||start with fiverr to build confidence and collect reviews, then move to upwork or peopleperhour with experience.||start with peopleperhour for long-term contracts only.": {
+    "ans": "Start with Fiverr to build confidence and collect reviews, then move to Upwork or PeoplePerHour with experience."
+  },
+  "mcq2|print(5 + \"5\")|10||55||error||none": {
+    "ans": "Error"
+  },
+  "mcq2|for i in range(3): print(i)|0 1 2||0 1 2 3||1 2||1 2 3": {
+    "ans": "0 1 2"
+  },
+  "mcq2|a business analyzes customer payment data from digital platforms. what is the main benefit of this practice?|eliminates transactions||increases manual work||reduces security||supports better financial decision-making": {
+    "ans": "Supports better financial decision-making"
+  },
+  "mcq2|imagine you are an entrepreneur wanting to sell both handmade crafts and digital templates online. based on strategic reasoning, which platform would best suit your needs and why?|amazon, because it only supports handmade crafts.||etsy, because it supports both handmade crafts and digital downloads.||patreon, because it is mainly for memberships and donations.||shopify, because it only supports digital products.": {
+    "ans": "Etsy, because it supports both handmade crafts and digital downloads."
   }
 }
