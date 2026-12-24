@@ -4965,5 +4965,44 @@
   },
   "mcq2|while pairing two devices via bluetooth, a code appears on both devices. what should the user do?|confirm the code matches||enter a new code||ignore the code||turn off bluetooth": {
     "ans": "Confirm the code matches"
+  },
+  "mcq2|after selecting files, what is the correct next step to compress them?|copy files only||open paint||right-click → delete||right-click → send to → compressed (zipped) folder": {
+    "ans": "Right-click → Send to → Compressed (zipped) folder"
+  },
+  "mcq2|which of the following sequences correctly shows the steps to make the public folder accessible over a local area network (lan) in windows?|open control panel → change advanced sharing settings → open network and sharing center → turn on public folder sharing||open control panel → open network and sharing center → change advanced sharing settings → turn on public folder sharing||open network and sharing center → open control panel → turn on public folder sharing → change advanced sharing settings||turn on public folder sharing → open network and sharing center → open control panel → change advanced sharing settings": {
+    "ans": "Open Control Panel → Open Network and Sharing Center → Change advanced sharing settings → Turn on Public folder sharing"
+  },
+  "mcq2|a group of professionals from bahir dar, addis ababa, and hawassa are jointly preparing a digital learning module using shared online tools without meeting physically. what concept does this scenario best describe?|data backup||digital collaboration||file compression||offline communication": {
+    "ans": "Digital Collaboration"
+  },
+  "mcq2|you opened google docs, created a document, and wrote your content, but you did not click the “share” button before asking your team to edit it. what is the problem in this situation?|document is empty||document is not shared||document is offline||file is corrupted": {
+    "ans": "Document is not shared"
+  },
+  "mcq2|in capcut, you want to remove a section in the middle of a video. what should you do first?|add music||export video||resize video||split the clip": {
+    "ans": "Split the clip"
+  },
+  "mcq2|you want to include your own photo in a canva design. what should you do?|click “download”||close canva||use text tool||use “upload” and drag the image into the design": {
+    "ans": "Use “Upload” and drag the image into the design"
+  },
+  "mcq2|after completing your poster design in canva, which action correctly saves it to your device?|choose “share” and then click “download”||click “text” to finalize and save the poster||open “elements” to export the design||select “insert” to store the design": {
+    "ans": "Choose “Share” and then click “Download”"
+  },
+  "mcq2|which one of the following is the best password example?|0123456789012345||88888888888888||password123456||sun!river#93": {
+    "ans": "Sun!River#93"
+  },
+  "mcq2|what does a dns configuration error prevent?|connecting to wi-fi signal||running applications||translating domain names into ip addresses||updating drivers": {
+    "ans": "Translating domain names into IP addresses"
+  },
+  "mcq2|which sdlc phase involves gathering user requirements?|analysis||deployment||design||testing": {
+    "ans": "Analysis"
+  },
+  "mcq2|what does software developers do?|designing, developing, testing, and maintaining software||installing applications only||repairing physical devices||writing only hardware instructions": {
+    "ans": "Designing, developing, testing, and maintaining software"
+  },
+  "mcq2|which algorithmic concept describes solving a problem by breaking it into smaller subproblems?|backtracking||brute force||divide and conquer||greedy method": {
+    "ans": "Divide and conquer"
+  },
+  "mcq2|a software company wants to ensure their application works on windows, linux, and macos systems. what should developers consider during development?|cross-platform compatibility||file extensions only||hardware size||screen brightness": {
+    "ans": "Cross-platform compatibility"
   }
 }
