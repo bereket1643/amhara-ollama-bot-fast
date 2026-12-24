@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-24T11:11:27.409Z",
-  "updatedAt": "2026-12-24T13:18:00.706Z",
+  "updatedAt": "2026-12-24T13:18:02.215Z",
   "running": true,
   "currentStudent": "motta_sec513_@gmail.com",
   "currentStep": "Course 4...",
@@ -13,7 +13,7 @@
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1658,
   "gitWarnings": [],
   "logs": [
@@ -218,7 +218,28 @@
     "[13:14:07] Submitted quiz: Module 5 Knowledge Assessment Quiz",
     "[13:14:07] [Course 4] Quiz: Final Assessment Quiz",
     "[13:17:55] Submitted quiz: Final Assessment Quiz",
-    "[13:18:00] [Course 4] Certificate is OPEN!"
+    "[13:18:00] [Course 4] Certificate is OPEN!",
+    "[13:18:02] [OK] Pushed answers-cache.json & status.json to main (motta_sec513_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec513_@gmail.com",
+      "ok": true,
+      "durationSec": 7594,
+      "notesDone": 445,
+      "quizzesDone": 72,
+      "questionsAnswered": 1098,
+      "cacheHits": 1078,
+      "ollamaCalls": 20,
+      "fallbackGuesses": 0,
+      "unsupported": 2,
+      "skipped": 0,
+      "certs": {
+        "2": "OPEN",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
