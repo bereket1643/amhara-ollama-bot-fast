@@ -5049,5 +5049,14 @@
   },
   "mcq2|you accidentally spilled water on your laptop. what should you do immediately?|continue using||install antivirus||restart device||turn off device": {
     "ans": "Turn off device"
+  },
+  "mcq2|you accidentally closed your document without saving. what should you have used?|copy||delete||print||save as": {
+    "ans": "Save As"
+  },
+  "mcq2|you want to access a web-based tool. what is the correct sequence?|enter url → open browser → log in → use dashboard||log in → open browser → enter url → dashboard||open browser → enter url → log in → navigate dashboard||open browser → log in → enter url → dashboard": {
+    "ans": "Open browser → Enter URL → Log in → Navigate dashboard"
+  },
+  "mcq2|you are writing a school report. which software is most appropriate?|microsoft excel||microsoft paint||microsoft word||vlc media player": {
+    "ans": "Microsoft Word"
   }
 }
