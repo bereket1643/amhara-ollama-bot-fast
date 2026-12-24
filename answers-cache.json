@@ -5026,5 +5026,13 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|what is the main function of a dashboard?|delete files||print documents||send emails||show overview": {
+    "ans": "Show overview"
+  },
+  "chk2|arrange the steps in order to create a gmail account agree to terms click “create account” enter personal details add recovery information go to gmail sign-up page|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
