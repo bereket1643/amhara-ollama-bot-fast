@@ -4954,5 +4954,10 @@
   },
   "mcq2|which windows feature allows quick access to applications?|control panel||desktop background||recycle bin||taskbar": {
     "ans": "Taskbar"
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. enter the password. turn on wi-fi. select the correct network name (ssid). open your device’s wi-fi settings. confirm the connection. check for the lock icon (security). scan for available networks.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
