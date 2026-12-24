@@ -4959,5 +4959,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|abel connects his desktop computer to a new monitor, but there is no display output. he realizes the cable he used is outdated and not supported by the monitor. which cable is most appropriate for connecting a modern pc to a monitor?|3.5mm audio jack||ethernet||hdmi||usb flash cable": {
+    "ans": "HDMI"
+  },
+  "mcq2|while pairing two devices via bluetooth, a code appears on both devices. what should the user do?|confirm the code matches||enter a new code||ignore the code||turn off bluetooth": {
+    "ans": "Confirm the code matches"
   }
 }
