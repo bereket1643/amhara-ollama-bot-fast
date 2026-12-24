@@ -5016,5 +5016,10 @@
   },
   "mcq2|you are tasked with setting up pricing packages for your fiverr logo design gig. strategically plan and justify a pricing structure that reflects your skill level and time investment, while also considering how to build your reputation as a beginner. which pricing structure best demonstrates this reasoning?|basic - $10: simple logo design; standard - $30: logo + 1 revision; premium - $60: full branding package.||basic - $1: any logo design; standard - $2: logo + 1 revision; premium - $3: full branding package.||basic - $50: simple logo design; standard - $100: logo + 1 revision; premium - $200: full branding package.||basic - $5: simple logo design; standard - $20: logo + 1 revision; premium - $50: full branding package (logo, business card, social media kit).": {
     "ans": "Basic - $10: Simple logo design; Standard - $30: Logo + 1 revision; Premium - $60: Full branding package."
+  },
+  "chk2|arrange the following steps in the correct order for securely connecting to a wi-fi network. drag and drop the steps into the correct sequence. open your device’s wi-fi settings. enter the password. turn on wi-fi. check for the lock icon (security). confirm the connection. select the correct network name (ssid). scan for available networks.|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
