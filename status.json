@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-24T11:11:27.409Z",
-  "updatedAt": "2026-12-24T12:02:28.690Z",
+  "updatedAt": "2026-12-24T12:05:28.692Z",
   "running": true,
   "currentStudent": "motta_sec513_@gmail.com",
   "currentStep": "Course 4...",
@@ -120,7 +120,9 @@
     "[11:58:33] Submitted quiz: Module 2 Knowledge Assesment Quiz",
     "[11:58:33] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz",
     "[12:02:00] Submitted quiz: Module 3 Knowldge Assesment Quiz",
-    "[12:02:00] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz"
+    "[12:02:00] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[12:05:20] Submitted quiz: Module 4 Knowledge Assessment Questions Quiz",
+    "[12:05:20] [Course 4] Quiz: Module 5 Knowledge Assessment Quiz"
   ],
   "results": []
 }
