@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-24T13:28:00.230Z",
-  "updatedAt": "2026-12-24T14:49:01.653Z",
+  "updatedAt": "2026-12-24T14:50:01.655Z",
   "running": true,
   "currentStudent": "motta_sec380_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,10 +17,6 @@
   "cacheSize": 1670,
   "gitWarnings": [],
   "logs": [
-    "[13:27:57] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
-    "[13:28:00] Ollama preflight OK (qwen2.5:3b, 3.1s): {\"a\":[4]}",
-    "[13:28:01] === S1/1 (motta_sec380_@gmail.com) ===",
-    "[13:28:01] [ERR] (node:2379) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
     "[13:28:17] Login OK (sesskey: found)",
     "[13:28:25] [Course 2] R1 Pass 1: processing 121 note(s) (x8)...",
     "[13:29:10] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
@@ -266,7 +262,11 @@
     "[14:47:53] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
     "[14:47:53] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
     "[14:48:16] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
-    "[14:48:16] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
+    "[14:48:16] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[14:49:14] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[14:49:14] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz",
+    "[14:49:35] Submitted quiz: M2-Session 1 Self Check1 Quiz",
+    "[14:49:35] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz"
   ],
   "results": []
 }
