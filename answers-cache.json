@@ -5034,5 +5034,20 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you installed new software and your computer started malfunctioning. what should you do?|clean keyboard||replace monitor||restart router||undo recent changes": {
+    "ans": "Undo recent changes"
+  },
+  "mcq2|you receive a message asking for your password from an unknown sender. what should you do?|ignore or delete the message||post it online||reply with your details||share it immediately": {
+    "ans": "Ignore or delete the message"
+  },
+  "mcq2|your keyboard stops working suddenly. what should you check first?|display settings||network connection||physical connection||speaker settings": {
+    "ans": "Physical connection"
+  },
+  "mcq2|doctor uses ai to summarize patient data. what must they do next?|delete||share publicly||use directly||verify accuracy": {
+    "ans": "Verify accuracy"
+  },
+  "mcq2|you accidentally spilled water on your laptop. what should you do immediately?|continue using||install antivirus||restart device||turn off device": {
+    "ans": "Turn off device"
   }
 }
