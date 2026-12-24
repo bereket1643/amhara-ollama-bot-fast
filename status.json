@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-24T11:11:27.409Z",
-  "updatedAt": "2026-12-24T11:11:27.409Z",
+  "updatedAt": "2026-12-24T11:12:28.671Z",
   "running": true,
-  "currentStudent": "",
-  "currentStep": "Starting...",
+  "currentStudent": "motta_sec513_@gmail.com",
+  "currentStep": "Course 2...",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 2.3,
   "courses": [
@@ -18,7 +18,11 @@
   "gitWarnings": [],
   "logs": [
     "[11:11:25] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
-    "[11:11:27] Ollama preflight OK (qwen2.5:3b, 2.3s): {\"a\":[4]}"
+    "[11:11:27] Ollama preflight OK (qwen2.5:3b, 2.3s): {\"a\":[4]}",
+    "[11:11:28] === S1/1 (motta_sec513_@gmail.com) ===",
+    "[11:11:28] [ERR] (node:2529) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
+    "[11:11:36] Login OK (sesskey: found)",
+    "[11:11:45] [Course 2] R1 Pass 1: processing 122 note(s) (x8)..."
   ],
   "results": []
 }
