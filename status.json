@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-24T11:11:27.409Z",
-  "updatedAt": "2026-12-24T12:33:28.706Z",
+  "updatedAt": "2026-12-24T12:37:28.708Z",
   "running": true,
   "currentStudent": "motta_sec513_@gmail.com",
   "currentStep": "Course 4...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1654,
+  "cacheSize": 1655,
   "gitWarnings": [],
   "logs": [
     "[11:11:25] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -162,7 +162,10 @@
     "[12:31:55] Submitted quiz: M5-Session 3 Self Check 1 Quiz",
     "[12:32:00] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[12:33:25] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
-    "[12:33:25] [Course 4] Quiz: Final Assessment Quiz"
+    "[12:33:25] [Course 4] Quiz: Final Assessment Quiz",
+    "[12:37:01] Submitted quiz: Final Assessment Quiz",
+    "[12:37:01] [Course 4] Certificate still locked — starting recovery round 2/3...",
+    "[12:37:07] [Course 4] R2 Pass 1: processing 95 note(s) (x8)..."
   ],
   "results": []
 }

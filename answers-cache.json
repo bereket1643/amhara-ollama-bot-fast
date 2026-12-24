@@ -5004,5 +5004,8 @@
   },
   "mcq2|a software company wants to ensure their application works on windows, linux, and macos systems. what should developers consider during development?|cross-platform compatibility||file extensions only||hardware size||screen brightness": {
     "ans": "Cross-platform compatibility"
+  },
+  "mcq2|reflect on the flexibility and global reach of the gig economy. how can these features be leveraged to create real-world opportunities for income and professional growth?|by ignoring client feedback and market trends.||by limiting services to a single country.||by offering specialized skills to a global audience and adapting to different market needs.||by refusing to update skills or profiles.": {
+    "ans": "By offering specialized skills to a global audience and adapting to different market needs."
   }
 }
