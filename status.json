@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T18:58:10.100Z",
+  "updatedAt": "2026-12-25T18:59:10.102Z",
   "running": true,
   "currentStudent": "motta_sec1051_@gmail.com",
   "currentStep": "Course 2...",
@@ -14,17 +14,9 @@
   ],
   "totalStudents": 3,
   "completedStudents": 2,
-  "cacheSize": 1693,
+  "cacheSize": 1694,
   "gitWarnings": [],
   "logs": [
-    "[17:39:39] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz",
-    "[17:40:38] Submitted quiz: Module 4 Knowledge Assessment Quiz",
-    "[17:40:43] [Course 2] Quiz: M5 Session 1 Self Check Quiz",
-    "[17:41:03] Submitted quiz: M5 Session 1 Self Check Quiz",
-    "[17:41:06] [Course 2] Quiz: M5 Session 2 Self Check Quiz",
-    "[17:41:26] Submitted quiz: M5 Session 2 Self Check Quiz",
-    "[17:41:29] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
-    "[17:41:48] Submitted quiz: M5 Session 3 Self Checck Quiz",
     "[17:41:51] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz",
     "[17:42:43] Submitted quiz: Module 5: Knowledge Assessment Quiz",
     "[17:42:46] [Course 2] Quiz: M6 Session 1 Self Check Quiz",
@@ -266,7 +258,15 @@
     "[18:57:22] Submitted quiz: M2 Session 1 Self-check Quiz",
     "[18:57:22] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[18:57:54] Submitted quiz: M2 Session 2 Self-check Quiz",
-    "[18:57:54] [Course 2] Quiz: M2 Session 3 Self-check Quiz"
+    "[18:57:54] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[18:58:24] Submitted quiz: M2 Session 3 Self-check Quiz",
+    "[18:58:24] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[18:58:27] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[18:58:35] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[18:58:40] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[18:58:40] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[18:59:08] Submitted quiz: M2 Session 5 Self-check Quiz",
+    "[18:59:08] [Course 2] Quiz: Module Two Knowledge Assesment Quiz"
   ],
   "results": [
     {
