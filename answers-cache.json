@@ -5112,5 +5112,26 @@
   },
   "mcq2|a user wants an automatic table of contents based on headings. what is required first?|apply heading styles||insert images||insert page numbers||use mail merge": {
     "ans": "Apply heading styles"
+  },
+  "mcq2|multiple authors are collaborating on a shared microsoft word document. they need to monitor every change made by each contributor, give feedback without directly changing the original content, compare different versions of the document, and decide whether to accept or reject specific edits. which set of microsoft word tools best supports these requirements?|design tab options like themes and document formatting||insert tab features such as text box, object, and header/footer||mail merge with preview results and finish & merge||review tab tools including track changes, comments, compare, and accept/reject changes": {
+    "ans": "Review tab tools including Track Changes, Comments, Compare, and Accept/Reject Changes"
+  },
+  "mcq2|a user shares a google drive file and allows “commenter” access. what can the receiver do?|change ownership||delete file||edit file content||only view and add comments": {
+    "ans": "Only view and add comments"
+  },
+  "mcq2|you are editing a youtube video and want to add background music. which option is the safest legal choice?|copy music from another youtube video||download any popular song||use copyright-free or creative commons music||use music labeled “all rights reserved”": {
+    "ans": "Use copyright-free or Creative Commons music"
+  },
+  "mcq2|in canva, what is the first step to create a school poster?|add animation||add music||choose a template||export file": {
+    "ans": "Choose a template"
+  },
+  "mcq2|an employee receives an email with an attachment from an unknown sender claiming to contain important project files. what is the safest action?|delete or scan the email before opening||forward it to colleagues||open the attachment immediately||reply asking for more details": {
+    "ans": "Delete or scan the email before opening"
+  },
+  "mcq2|in operations management, what does kpi stand for?|key performance indicator||key process integration||key production input||knowledge process index": {
+    "ans": "Key Performance Indicator"
+  },
+  "mcq2|a user notices frequent pop-ups, unknown applications installed automatically, and reduced system performance. even after restarting, the issue persists. which is the most comprehensive solution approach?|ignore the issue if the system still works||only uninstall visible unknown applications||restart the system multiple times||run a full antivirus/antimalware scan and remove detected threats": {
+    "ans": "Run a full antivirus/antimalware scan and remove detected threats"
   }
 }
