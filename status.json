@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T18:11:09.939Z",
+  "updatedAt": "2026-12-25T18:12:09.938Z",
   "running": true,
   "currentStudent": "motta_sec624_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,9 +17,6 @@
   "cacheSize": 1691,
   "gitWarnings": [],
   "logs": [
-    "[16:53:41] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
-    "[16:54:11] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
-    "[16:54:11] [Course 4] Quiz: Final Assessment Quiz",
     "[16:55:55] Submitted quiz: Final Assessment Quiz",
     "[16:55:55] [Course 4] Certificate still locked — starting recovery round 2/3...",
     "[16:55:58] [Course 4] R2 Pass 1: processing 95 note(s) (x8)...",
@@ -266,7 +263,10 @@
     "[18:10:26] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
     "[18:10:26] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
     "[18:10:54] Submitted quiz: M2-Session 2 Self check 1 Quiz",
-    "[18:10:54] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz"
+    "[18:10:54] [Course 4] Quiz: M3-Session 2 Self Check 1 Quiz",
+    "[18:11:23] Submitted quiz: M3-Session 2 Self Check 1 Quiz",
+    "[18:11:23] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
+    "[18:12:08] Submitted quiz: M4-Session 2 Self check 1 Quiz"
   ],
   "results": [
     {
