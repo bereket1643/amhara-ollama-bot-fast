@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T18:22:09.940Z",
+  "updatedAt": "2026-12-25T18:23:09.940Z",
   "running": true,
   "currentStudent": "motta_sec624_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,14 +17,6 @@
   "cacheSize": 1691,
   "gitWarnings": [],
   "logs": [
-    "[17:04:05] [Course 4] Quiz: Module 3 Knowldge Assesment Quiz",
-    "[17:05:23] Submitted quiz: Module 3 Knowldge Assesment Quiz",
-    "[17:05:23] [Course 4] Quiz: M4-Session 1 Self check Quiz",
-    "[17:05:50] Submitted quiz: M4-Session 1 Self check Quiz",
-    "[17:05:50] [Course 4] Quiz: M4-Session 2 Self check 1 Quiz",
-    "[17:06:20] Submitted quiz: M4-Session 2 Self check 1 Quiz",
-    "[17:06:20] [Course 4] Quiz: M4-Session 3 Self check 1 Quiz",
-    "[17:06:48] Submitted quiz: M4-Session 3 Self check 1 Quiz",
     "[17:06:48] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
     "[17:08:21] Submitted quiz: Module 4 Knowledge Assessment Questions Quiz",
     "[17:08:21] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz",
@@ -266,7 +258,15 @@
     "[18:20:58] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
     "[18:20:58] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
     "[18:21:18] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
-    "[18:21:18] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz"
+    "[18:21:18] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[18:22:12] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[18:22:12] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz",
+    "[18:22:31] Submitted quiz: M2-Session 1 Self Check1 Quiz",
+    "[18:22:31] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz",
+    "[18:22:50] Submitted quiz: M2-Session 2 Self check 1 Quiz",
+    "[18:22:50] [Course 4] Quiz: M2-Session 3 Self Check 1 Quiz",
+    "[18:23:09] Submitted quiz: M2-Session 3 Self Check 1 Quiz",
+    "[18:23:09] [Course 4] Quiz: Module 2 Knowledge Assesment Quiz"
   ],
   "results": [
     {
