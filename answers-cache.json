@@ -5109,5 +5109,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|a user wants an automatic table of contents based on headings. what is required first?|apply heading styles||insert images||insert page numbers||use mail merge": {
+    "ans": "Apply heading styles"
   }
 }
