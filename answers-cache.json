@@ -5073,5 +5073,26 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|a user wants to access a shared printer on a network using the run dialog (win + r). the host computer ip address is 192.168.1.10. which is the correct format to enter to access the shared printer?|//192.168.1.10||\\192.168.1.10||\\\\192.168.1.10||http://192.168.1.10": {
+    "ans": "\\\\192.168.1.10"
+  },
+  "mcq2|you are trying to email a large video file but gets an error saying “file size too large.” what should you do first?|compress the file into a zip folder||convert it to pdf||delete the file||rename the file": {
+    "ans": "Delete the file"
+  },
+  "mcq2|a website asks for your bank details and id without explanation. what should you do?|ignore the request||provide the information||share partially||verify the website before sharing": {
+    "ans": "Verify the website before sharing"
+  },
+  "mcq2|you want to remove unwanted parts of a video clip. what should you do?|add text||change font||drag the edges of the clip||export video": {
+    "ans": "Drag the edges of the clip"
+  },
+  "mcq2|a developer stores sensitive user passwords in plain text within a database. a data breach exposes all user credentials. which security practice should have been implemented?|code commenting||data compression||file renaming||password hashing and encryption": {
+    "ans": "Password hashing and encryption"
+  },
+  "mcq2|a company employee logs into a public wi-fi network at a café and accesses the company’s internal system without using any protection. later, unauthorized access to company data is detected. what is the most likely security failure?|lack of vpn usage on public networks||outdated hardware||poor file naming||weak password policy": {
+    "ans": "Weak password policy"
+  },
+  "mcq2|what is the primary purpose of load balancing in systems?|distribute workloads across multiple resources||encrypt communication||increase storage capacity||reduce software bugs": {
+    "ans": "Distribute workloads across multiple resources"
   }
 }
