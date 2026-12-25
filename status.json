@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T18:33:09.942Z",
+  "updatedAt": "2026-12-25T18:34:09.942Z",
   "running": true,
   "currentStudent": "motta_sec624_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,10 +17,6 @@
   "cacheSize": 1691,
   "gitWarnings": [],
   "logs": [
-    "[17:15:49] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
-    "[17:16:23] Submitted quiz: M1 Session 4 Self Check Quiz",
-    "[17:16:27] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
-    "[17:17:18] Submitted quiz: Module 1 Knowledge Assessment Quiz",
     "[17:17:18] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
     "[17:17:39] Submitted quiz: M2 Session 1 Self-check Quiz",
     "[17:17:43] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
@@ -266,7 +262,11 @@
     "[18:31:00] Submitted quiz: M4-Session 3 Self check 1 Quiz",
     "[18:31:00] [Course 4] Quiz: Module 4 Knowledge Assessment Questions Quiz",
     "[18:32:38] Submitted quiz: Module 4 Knowledge Assessment Questions Quiz",
-    "[18:32:38] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz"
+    "[18:32:38] [Course 4] Quiz: M5-Session 1 Self Check 1 Quiz",
+    "[18:33:19] Submitted quiz: M5-Session 1 Self Check 1 Quiz",
+    "[18:33:19] [Course 4] Quiz: M5-Session 2 Self Check 1 Quiz",
+    "[18:33:49] Submitted quiz: M5-Session 2 Self Check 1 Quiz",
+    "[18:33:49] [Course 4] Quiz: M5-Session 3 Self Check 1 Quiz"
   ],
   "results": [
     {
