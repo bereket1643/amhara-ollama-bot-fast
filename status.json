@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T16:55:09.907Z",
+  "updatedAt": "2026-12-25T16:56:09.907Z",
   "running": true,
   "currentStudent": "motta_sec583_@gmail.com",
   "currentStep": "Course 4...",
@@ -233,7 +233,10 @@
     "[16:53:39] Submitted quiz: M5-Session 3 Self Check 1 Quiz",
     "[16:53:41] [Course 4] Quiz: M5-Session 4 Self Check 1 Quiz",
     "[16:54:11] Submitted quiz: M5-Session 4 Self Check 1 Quiz",
-    "[16:54:11] [Course 4] Quiz: Final Assessment Quiz"
+    "[16:54:11] [Course 4] Quiz: Final Assessment Quiz",
+    "[16:55:55] Submitted quiz: Final Assessment Quiz",
+    "[16:55:55] [Course 4] Certificate still locked — starting recovery round 2/3...",
+    "[16:55:58] [Course 4] R2 Pass 1: processing 95 note(s) (x8)..."
   ],
   "results": []
 }
