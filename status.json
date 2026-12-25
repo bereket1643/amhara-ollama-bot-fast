@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T19:29:10.115Z",
+  "updatedAt": "2026-12-25T19:30:10.115Z",
   "running": true,
   "currentStudent": "motta_sec1051_@gmail.com",
   "currentStep": "Course 4...",
@@ -17,13 +17,6 @@
   "cacheSize": 1696,
   "gitWarnings": [],
   "logs": [
-    "[18:19:51] [Course 4] Certificate still locked — starting recovery round 2/3...",
-    "[18:19:55] [Course 4] R2 Pass 1: processing 95 note(s) (x8)...",
-    "[18:20:12] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
-    "[18:20:38] Submitted quiz: M1-Session1 Self Check 1 Quiz",
-    "[18:20:38] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
-    "[18:20:58] Submitted quiz: M1 Session 2 Self Check 1 Quiz",
-    "[18:20:58] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
     "[18:21:18] Submitted quiz: M1-Session 3 Self Check 1 Quiz",
     "[18:21:18] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
     "[18:22:12] Submitted quiz: Module 1 Knowledge Assessment Question Quiz",
@@ -266,7 +259,14 @@
     "[19:28:24] [Course 4] Quiz: M5-Session 2 Self Check 1 Quiz",
     "[19:28:29] [Course 4] Certificate still locked — starting recovery round 2/3...",
     "[19:28:30] [Course 4] R2 Pass 1: processing 94 note(s) (x8)...",
-    "[19:28:41] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz"
+    "[19:28:41] [Course 4] Quiz: M1-Session1 Self Check 1 Quiz",
+    "[19:29:12] Submitted quiz: M1-Session1 Self Check 1 Quiz",
+    "[19:29:12] [Course 4] Quiz: M1 Session 2 Self Check 1 Quiz",
+    "[19:29:20] [Course 4] Quiz: M1-Session 3 Self Check 1 Quiz",
+    "[19:29:33] [Course 4] Quiz: Module 1 Knowledge Assessment Question Quiz",
+    "[19:29:35] [Course 4] Quiz: M2-Session 1 Self Check1 Quiz",
+    "[19:30:02] Submitted quiz: M2-Session 1 Self Check1 Quiz",
+    "[19:30:02] [Course 4] Quiz: M2-Session 2 Self check 1 Quiz"
   ],
   "results": [
     {
