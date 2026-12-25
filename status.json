@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T19:07:10.104Z",
+  "updatedAt": "2026-12-25T19:08:10.104Z",
   "running": true,
   "currentStudent": "motta_sec1051_@gmail.com",
   "currentStep": "Course 2...",
@@ -17,9 +17,6 @@
   "cacheSize": 1694,
   "gitWarnings": [],
   "logs": [
-    "[17:49:37] [Course 3] Quiz: Module 6 - Session 1 Self-check Quiz",
-    "[17:49:56] Submitted quiz: Module 6 - Session 1 Self-check Quiz",
-    "[17:49:56] [Course 3] Quiz: Final Assessment Quiz",
     "[17:51:33] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=3727074&cmid=2106&page=27 -> UND_ERR_CONNECT_TIMEOUT",
     "[17:52:14] Submitted quiz: Final Assessment Quiz",
     "[17:52:17] [Course 3] Quiz: Module One Session 3 Self check Quiz",
@@ -266,7 +263,10 @@
     "[19:06:25] Submitted quiz: M5 Session 2 Self Check Quiz",
     "[19:06:28] [Course 2] Quiz: M5 Session 3 Self Checck Quiz",
     "[19:06:46] Submitted quiz: M5 Session 3 Self Checck Quiz",
-    "[19:06:49] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz"
+    "[19:06:49] [Course 2] Quiz: Module 5: Knowledge Assessment Quiz",
+    "[19:07:38] Submitted quiz: Module 5: Knowledge Assessment Quiz",
+    "[19:07:41] [Course 2] Quiz: M6 Session 1 Self Check Quiz",
+    "[19:08:05] Submitted quiz: M6 Session 1 Self Check Quiz"
   ],
   "results": [
     {
