@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T17:13:24.775Z",
+  "updatedAt": "2026-12-25T17:13:26.153Z",
   "running": true,
   "currentStudent": "motta_sec583_@gmail.com",
   "currentStep": "Course 4...",
@@ -13,11 +13,10 @@
     "4"
   ],
   "totalStudents": 3,
-  "completedStudents": 0,
+  "completedStudents": 1,
   "cacheSize": 1680,
   "gitWarnings": [],
   "logs": [
-    "[15:57:44] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[15:57:56] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
     "[15:58:00] Submitted quiz: M2 Session 4 Self-check Quiz",
     "[15:58:00] [Course 2] Certificate still locked — starting recovery round 2/3...",
@@ -266,7 +265,28 @@
     "[17:11:51] Submitted quiz: Module 5 Knowledge Assessment Quiz",
     "[17:11:51] [Course 4] Quiz: Final Assessment Quiz",
     "[17:13:22] Submitted quiz: Final Assessment Quiz",
-    "[17:13:24] [Course 4] Certificate is OPEN!"
+    "[17:13:24] [Course 4] Certificate is OPEN!",
+    "[17:13:26] [OK] Pushed answers-cache.json & status.json to main (motta_sec583_@gmail.com-c4)"
   ],
-  "results": []
+  "results": [
+    {
+      "student": "motta_sec583_@gmail.com",
+      "ok": true,
+      "durationSec": 4876,
+      "notesDone": 690,
+      "quizzesDone": 124,
+      "questionsAnswered": 1874,
+      "cacheHits": 1864,
+      "ollamaCalls": 10,
+      "fallbackGuesses": 0,
+      "unsupported": 6,
+      "skipped": 0,
+      "certs": {
+        "2": "LOCKED",
+        "3": "OPEN",
+        "4": "OPEN"
+      },
+      "error": ""
+    }
+  ]
 }
