@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-25T18:40:10.083Z",
+  "updatedAt": "2026-12-25T18:41:10.083Z",
   "running": true,
   "currentStudent": "motta_sec1051_@gmail.com",
   "currentStep": "Course 2...",
@@ -17,8 +17,6 @@
   "cacheSize": 1691,
   "gitWarnings": [],
   "logs": [
-    "[17:22:43] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
-    "[17:23:14] Submitted quiz: M2 Session 1 Self-check Quiz",
     "[17:23:14] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
     "[17:23:52] Submitted quiz: M2 Session 2 Self-check Quiz",
     "[17:23:52] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
@@ -266,7 +264,9 @@
     "[18:39:25] Submitted quiz: M1 Session 2 Self Check Quiz",
     "[18:39:28] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
     "[18:40:00] Submitted quiz: M1 Session 3 Self Check Quiz",
-    "[18:40:05] [Course 2] Quiz: M1 Session 4 Self Check Quiz"
+    "[18:40:05] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
+    "[18:40:56] Submitted quiz: M1 Session 4 Self Check Quiz",
+    "[18:41:00] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz"
   ],
   "results": [
     {
