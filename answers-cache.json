@@ -5148,5 +5148,11 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|why is proper computer shutdown important?|it deletes unused files||it improves internet speed||it increases ram capacity||it prevents data loss and system damage": {
+    "ans": "It prevents data loss and system damage"
+  },
+  "mcq2|what should you do if an application is not responding?|delete the operating system||disconnect the internet||force close and restart the app||ignore the issue": {
+    "ans": "Force close and restart the app"
   }
 }
