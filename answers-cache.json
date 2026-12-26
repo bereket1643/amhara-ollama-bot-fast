@@ -5157,5 +5157,27 @@
   },
   "mcq2|you are working on powerpoint and want to apply a design theme. which tab do you use?|design||home||insert||review": {
     "ans": "Design"
+  },
+  "mcq2|you are creating an online account. what is the safest practice for your password?|use \"123456\"||use a short simple word||use a strong combination of letters, numbers, and symbols||use your name and birthdate": {
+    "ans": "Use a strong combination of letters, numbers, and symbols"
+  },
+  "mcq2|you want to start a powerpoint slideshow from the beginning. which key do you press?|f1||f10||f2||f5": {
+    "ans": "F5"
+  },
+  "chk2|1. arrange the steps for using a chat platform install the app set up profile create an account add contacts start a chat|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|which of this tools is desktop-based?|gmail||google classroom||microsoft excel||moodle": {
+    "ans": "Microsoft Excel"
+  },
+  "mcq2|you accidentally shared private data. what should you do?|delete device||ignore||remove access immediately||share more": {
+    "ans": "Remove access immediately"
+  },
+  "chk2|usb port headphone jack camera|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
