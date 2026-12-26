@@ -5154,5 +5154,8 @@
   },
   "mcq2|what should you do if an application is not responding?|delete the operating system||disconnect the internet||force close and restart the app||ignore the issue": {
     "ans": "Force close and restart the app"
+  },
+  "mcq2|you are working on powerpoint and want to apply a design theme. which tab do you use?|design||home||insert||review": {
+    "ans": "Design"
   }
 }
