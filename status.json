@@ -1,83 +1,22 @@
 {
   "mode": "LIVE",
-  "startedAt": "2026-12-25T15:52:08.353Z",
-  "updatedAt": "2026-12-26T06:17:06.490Z",
-  "running": false,
+  "startedAt": "2026-12-26T09:16:09.857Z",
+  "updatedAt": "2026-12-26T09:16:09.857Z",
+  "running": true,
   "currentStudent": "",
-  "currentStep": "Completed",
+  "currentStep": "Starting...",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 4.3,
   "courses": [
-    "2",
-    "3",
-    "4"
+    "2"
   ],
-  "totalStudents": 3,
-  "completedStudents": 3,
+  "totalStudents": 1,
+  "completedStudents": 0,
   "cacheSize": 1696,
   "gitWarnings": [],
   "logs": [
-    "[06:17:06] [ERR] Fatal: No valid students provided. Format: username:password (one per line)"
+    "[09:16:05] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2 | Students: 1",
+    "[09:16:09] Ollama preflight OK (qwen2.5:3b, 4.3s): {\"a\":[4]}"
   ],
-  "results": [
-    {
-      "student": "motta_sec583_@gmail.com",
-      "ok": true,
-      "durationSec": 4876,
-      "notesDone": 690,
-      "quizzesDone": 124,
-      "questionsAnswered": 1874,
-      "cacheHits": 1864,
-      "ollamaCalls": 10,
-      "fallbackGuesses": 0,
-      "unsupported": 6,
-      "skipped": 0,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    },
-    {
-      "student": "motta_sec624_@gmail.com",
-      "ok": true,
-      "durationSec": 5081,
-      "notesDone": 690,
-      "quizzesDone": 124,
-      "questionsAnswered": 1874,
-      "cacheHits": 1863,
-      "ollamaCalls": 11,
-      "fallbackGuesses": 0,
-      "unsupported": 6,
-      "skipped": 0,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    },
-    {
-      "student": "motta_sec1051_@gmail.com",
-      "ok": true,
-      "durationSec": 3908,
-      "notesDone": 690,
-      "quizzesDone": 97,
-      "questionsAnswered": 1458,
-      "cacheHits": 1453,
-      "ollamaCalls": 5,
-      "fallbackGuesses": 0,
-      "unsupported": 6,
-      "skipped": 0,
-      "certs": {
-        "2": "LOCKED",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    }
-  ],
-  "finishedAt": "2026-12-25T19:43:19.532Z",
-  "error": "No valid students provided. Format: username:password (one per line)"
+  "results": []
 }
