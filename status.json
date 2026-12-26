@@ -1,10 +1,10 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-26T09:16:09.857Z",
-  "updatedAt": "2026-12-26T09:22:44.981Z",
-  "running": true,
-  "currentStudent": "motta_sec783_@gmail.com",
-  "currentStep": "Course 2...",
+  "updatedAt": "2026-12-26T09:22:46.138Z",
+  "running": false,
+  "currentStudent": "",
+  "currentStep": "Completed",
   "model": "qwen2.5:3b",
   "ollamaPreflightSec": 4.3,
   "courses": [
@@ -61,7 +61,8 @@
     "[09:22:36] Submitted quiz: Final Assessment Quiz",
     "[09:22:40] [Course 2] R1 Pass 7: processing 1 note(s) (x8)...",
     "[09:22:43] [Course 2] Certificate is OPEN!",
-    "[09:22:44] [OK] Pushed answers-cache.json & status.json to main (motta_sec783_@gmail.com-c2)"
+    "[09:22:44] [OK] Pushed answers-cache.json & status.json to main (motta_sec783_@gmail.com-c2)",
+    "[09:22:46] [OK] Pushed answers-cache.json & status.json to main (motta_sec783_@gmail.com)"
   ],
   "results": [
     {
@@ -81,5 +82,6 @@
       },
       "error": ""
     }
-  ]
+  ],
+  "finishedAt": "2026-12-26T09:22:46.138Z"
 }
