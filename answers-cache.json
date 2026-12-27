@@ -5204,5 +5204,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|you are leading a remote team project. some members complain they cannot edit the shared document, while others accidentally changed important content. what is the best solution?|disable sharing completely||give everyone editor access permanently||send the document as an email attachment instead||set most users to viewer and only key members to editor": {
+    "ans": "Set most users to Viewer and only key members to Editor"
   }
 }
