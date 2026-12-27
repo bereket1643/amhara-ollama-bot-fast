@@ -1,45 +1,24 @@
 {
   "mode": "LIVE",
-  "startedAt": "2026-12-26T12:01:25.291Z",
-  "updatedAt": "2026-12-27T15:50:51.592Z",
-  "running": false,
+  "startedAt": "2026-12-27T19:51:43.321Z",
+  "updatedAt": "2026-12-27T19:51:43.321Z",
+  "running": true,
   "currentStudent": "",
-  "currentStep": "Completed",
+  "currentStep": "Starting...",
   "model": "qwen2.5:3b",
-  "ollamaPreflightSec": 2.4,
+  "ollamaPreflightSec": 4,
   "courses": [
     "2",
     "3",
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 1,
+  "completedStudents": 0,
   "cacheSize": 1703,
   "gitWarnings": [],
   "logs": [
-    "[15:50:51] [ERR] Fatal: No valid students provided. Format: username:password (one per line)"
+    "[19:51:39] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
+    "[19:51:43] Ollama preflight OK (qwen2.5:3b, 4.0s): {\"a\":[4]}"
   ],
-  "results": [
-    {
-      "student": "motta_sec1051_@gmail.com",
-      "ok": true,
-      "durationSec": 398,
-      "notesDone": 351,
-      "quizzesDone": 6,
-      "questionsAnswered": 80,
-      "cacheHits": 80,
-      "ollamaCalls": 0,
-      "fallbackGuesses": 0,
-      "unsupported": 0,
-      "skipped": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    }
-  ],
-  "finishedAt": "2026-12-26T12:08:06.663Z",
-  "error": "No valid students provided. Format: username:password (one per line)"
+  "results": []
 }
