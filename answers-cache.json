@@ -5207,5 +5207,17 @@
   },
   "mcq2|you are leading a remote team project. some members complain they cannot edit the shared document, while others accidentally changed important content. what is the best solution?|disable sharing completely||give everyone editor access permanently||send the document as an email attachment instead||set most users to viewer and only key members to editor": {
     "ans": "Set most users to Viewer and only key members to Editor"
+  },
+  "mcq2|you want to share files between two computers without internet, what device can you use to transfer files offline?|monitor||printer||speaker||usb drive": {
+    "ans": "USB drive"
+  },
+  "mcq2|you press windows + e, what happens?|file deletes||file explorer opens||internet opens||screen locks": {
+    "ans": "File Explorer opens"
+  },
+  "mcq2|during a video meeting, one participant keeps interrupting and speaking loudly over others. as the meeting host, what is the most appropriate action?|end the meeting immediately||ignore the behavior||mute the participant and remind everyone of meeting etiquette||remove all participants": {
+    "ans": "Mute the participant and remind everyone of meeting etiquette"
+  },
+  "mcq2|you are using a public computer. what should you do after finishing work?|leave account open||log out||save password||share login details": {
+    "ans": "Log out"
   }
 }
