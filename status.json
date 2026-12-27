@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-27T19:51:43.321Z",
-  "updatedAt": "2026-12-27T21:21:45.037Z",
+  "updatedAt": "2026-12-27T21:22:45.038Z",
   "running": true,
   "currentStudent": "motta_sec649_@gmail.com",
   "currentStep": "Course 2...",
@@ -17,12 +17,6 @@
   "cacheSize": 1708,
   "gitWarnings": [],
   "logs": [
-    "[20:19:53] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[20:20:09] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[20:20:25] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[20:20:40] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[20:20:55] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
-    "[20:21:09] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[20:21:25] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[20:21:41] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
     "[20:21:59] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2109 -> UND_ERR_CONNECT_TIMEOUT",
@@ -266,7 +260,13 @@
     "[21:20:12] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4099400&cmid=1668&page=18 -> UND_ERR_CONNECT_TIMEOUT",
     "[21:20:37] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4099400&cmid=1668&page=21 -> UND_ERR_CONNECT_TIMEOUT",
     "[21:21:03] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4099400&cmid=1668&page=24 -> UND_ERR_CONNECT_TIMEOUT",
-    "[21:21:36] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4099400&cmid=1668&page=29 -> UND_ERR_CONNECT_TIMEOUT"
+    "[21:21:36] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4099400&cmid=1668&page=29 -> UND_ERR_CONNECT_TIMEOUT",
+    "[21:21:49] Submitted quiz: Module 7 Knowledge Assessment Quiz",
+    "[21:22:03] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/course/view.php?id=2&section=40 -> UND_ERR_CONNECT_TIMEOUT",
+    "[21:22:04] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/course/view.php?id=2&section=34 -> UND_ERR_CONNECT_TIMEOUT",
+    "[21:22:07] [Course 2] Quiz: Final Assessment Quiz",
+    "[21:22:13] [WARN] [WARN] Unsupported drag-and-drop question detected in: Final Assessment Quiz",
+    "[21:22:26] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php?cmid=2093 -> UND_ERR_CONNECT_TIMEOUT"
   ],
   "results": []
 }
