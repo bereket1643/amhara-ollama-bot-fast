@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-27T19:51:43.321Z",
-  "updatedAt": "2026-12-27T20:13:45.011Z",
+  "updatedAt": "2026-12-27T20:14:45.011Z",
   "running": true,
   "currentStudent": "motta_sec649_@gmail.com",
   "currentStep": "Course 2...",
@@ -14,7 +14,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1707,
+  "cacheSize": 1708,
   "gitWarnings": [],
   "logs": [
     "[19:51:39] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
@@ -118,7 +118,13 @@
     "[20:13:11] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4095862&cmid=910&page=7 -> UND_ERR_CONNECT_TIMEOUT",
     "[20:13:39] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/review.php?attempt=4095862&cmid=910 -> UND_ERR_CONNECT_TIMEOUT",
     "[20:13:42] Submitted quiz: M2 Session 3 Self-check Quiz",
-    "[20:13:42] [Course 2] Quiz: M2 Session 4 Self-check Quiz"
+    "[20:13:42] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[20:13:48] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[20:13:59] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/attempt.php?attempt=4095962&cmid=1277&page=1 -> UND_ERR_CONNECT_TIMEOUT",
+    "[20:14:11] [WARN] [WARN] Unsupported drag-and-drop question detected in: M2 Session 4 Self-check Quiz",
+    "[20:14:27] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/mod/quiz/processattempt.php -> UND_ERR_CONNECT_TIMEOUT",
+    "[20:14:31] Submitted quiz: M2 Session 4 Self-check Quiz",
+    "[20:14:31] [Course 2] Quiz: M2 Session 5 Self-check Quiz"
   ],
   "results": []
 }
