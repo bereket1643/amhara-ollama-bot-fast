@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-28T00:40:07.053Z",
-  "updatedAt": "2026-12-28T00:41:08.848Z",
+  "updatedAt": "2026-12-28T00:41:13.639Z",
   "running": true,
   "currentStudent": "motta_sec770_@gmail.com",
   "currentStep": "Course 2...",
@@ -54,7 +54,9 @@
     "[00:40:56] [Course 2] Quiz: M7 Session 1 Self-check Quiz",
     "[00:40:57] [Course 2] Quiz: M7 Session 2 Self-Check Quiz",
     "[00:40:57] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
-    "[00:40:58] [Course 2] Quiz: Final Assessment Quiz"
+    "[00:40:58] [Course 2] Quiz: Final Assessment Quiz",
+    "[00:41:10] [WARN] [Retry 1/3 in 1s] https://digitalamhara.et/dl/course/view.php?id=2&section=40 -> UND_ERR_CONNECT_TIMEOUT",
+    "[00:41:13] [Course 2] Certificate is OPEN!"
   ],
   "results": []
 }
