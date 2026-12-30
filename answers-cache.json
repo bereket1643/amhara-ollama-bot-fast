@@ -5274,5 +5274,13 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|arrange the steps in order to create a gmail account enter personal details agree to terms go to gmail sign-up page click “create account” add recovery information|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you are using social media. which behavior is ethical?|copying posts without credit||cyberbullying others||respecting others online||sharing fake news": {
+    "ans": "Respecting others online"
   }
 }
