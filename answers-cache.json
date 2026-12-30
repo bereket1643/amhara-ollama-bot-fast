@@ -5282,5 +5282,18 @@
   },
   "mcq2|you are using social media. which behavior is ethical?|copying posts without credit||cyberbullying others||respecting others online||sharing fake news": {
     "ans": "Respecting others online"
+  },
+  "chk2|1. arrange the steps for using a chat platform start a chat set up profile install the app add contacts create an account|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "chk2|1. arrange the steps for sharing file via google drive select file copy link open google drive set permission click share|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|which combination correctly pairs a device with its primary function?|microphone → output||monitor → output||printer → input||ssd → processing": {
+    "ans": "Monitor → Output"
   }
 }
