@@ -1,45 +1,42 @@
 {
   "mode": "LIVE",
-  "startedAt": "2026-12-30T09:13:38.412Z",
-  "updatedAt": "2026-12-30T10:40:59.611Z",
-  "running": false,
-  "currentStudent": "",
-  "currentStep": "Completed",
+  "startedAt": "2026-12-30T10:41:24.971Z",
+  "updatedAt": "2026-12-30T10:42:25.473Z",
+  "running": true,
+  "currentStudent": "motta_sec669_@gmail.com",
+  "currentStep": "Course 2...",
   "model": "qwen2.5:3b",
-  "ollamaPreflightSec": 2.7,
+  "ollamaPreflightSec": 4.6,
   "courses": [
     "2",
     "3",
     "4"
   ],
   "totalStudents": 1,
-  "completedStudents": 1,
+  "completedStudents": 0,
   "cacheSize": 1731,
   "gitWarnings": [],
   "logs": [
-    "[10:40:59] [ERR] Fatal: No valid students provided. Format: username:password (one per line)"
+    "[10:41:20] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2, 3, 4 | Students: 1",
+    "[10:41:24] Ollama preflight OK (qwen2.5:3b, 4.6s): {\"a\":[4]}",
+    "[10:41:25] === S1/1 (motta_sec669_@gmail.com) ===",
+    "[10:41:25] [ERR] (node:2741) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification. (Use `node --trace-warnings ...` to show where the warning was created)",
+    "[10:41:30] Login OK (sesskey: found)",
+    "[10:41:35] [Course 2] R1 Pass 1: processing 121 note(s) (x8)...",
+    "[10:41:54] [Course 2] Quiz: M1 Session 2 Self Check Quiz",
+    "[10:41:55] [Course 2] Quiz: M1 Session 3 Self Check Quiz",
+    "[10:41:55] [Course 2] Quiz: M1 Session 4 Self Check Quiz",
+    "[10:41:55] [Course 2] Quiz: Module 1 Knowledge Assessment Quiz",
+    "[10:41:56] [Course 2] Quiz: M2 Session 1 Self-check Quiz",
+    "[10:41:56] [Course 2] Quiz: M2 Session 2 Self-check Quiz",
+    "[10:41:57] [Course 2] Quiz: M2 Session 3 Self-check Quiz",
+    "[10:41:57] [Course 2] Quiz: M2 Session 4 Self-check Quiz",
+    "[10:41:58] [Course 2] Quiz: M2 Session 5 Self-check Quiz",
+    "[10:41:59] [Course 2] Quiz: Module Two Knowledge Assesment Quiz",
+    "[10:41:59] [Course 2] Quiz: M3 Session 1 Self-check Quiz",
+    "[10:42:00] [Course 2] Quiz: M3 Session 2 Self-check Quiz",
+    "[10:42:00] [Course 2] Quiz: M3 Session 3 Self-check Quiz",
+    "[10:42:00] [Course 2] Quiz: Module 3 Knowledge Assessment Quiz"
   ],
-  "results": [
-    {
-      "student": "motta_sec495_@gmail.com",
-      "ok": true,
-      "durationSec": 1452,
-      "notesDone": 472,
-      "quizzesDone": 33,
-      "questionsAnswered": 516,
-      "cacheHits": 510,
-      "ollamaCalls": 6,
-      "fallbackGuesses": 0,
-      "unsupported": 2,
-      "skipped": 0,
-      "certs": {
-        "2": "OPEN",
-        "3": "OPEN",
-        "4": "OPEN"
-      },
-      "error": ""
-    }
-  ],
-  "finishedAt": "2026-12-30T09:37:52.943Z",
-  "error": "No valid students provided. Format: username:password (one per line)"
+  "results": []
 }
