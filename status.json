@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-30T01:20:11.899Z",
-  "updatedAt": "2026-12-30T01:52:13.403Z",
+  "updatedAt": "2026-12-30T01:52:54.646Z",
   "running": true,
   "currentStudent": "motta_sec1121_@gmail.com",
   "currentStep": "Course 2...",
@@ -12,7 +12,7 @@
   ],
   "totalStudents": 1,
   "completedStudents": 0,
-  "cacheSize": 1718,
+  "cacheSize": 1719,
   "gitWarnings": [],
   "logs": [
     "[01:20:07] Mode: LIVE | Model: qwen2.5:3b | Concurrency: 8 | Courses: 2 | Students: 1",
@@ -130,7 +130,11 @@
     "[01:50:03] [Course 2] Quiz: Module 7 Knowledge Assessment Quiz",
     "[01:51:02] Submitted quiz: Module 7 Knowledge Assessment Quiz",
     "[01:51:07] [Course 2] Quiz: Final Assessment Quiz",
-    "[01:52:04] [WARN] [WARN] Unsupported drag-and-drop question detected in: Final Assessment Quiz"
+    "[01:52:04] [WARN] [WARN] Unsupported drag-and-drop question detected in: Final Assessment Quiz",
+    "[01:52:14] [WARN] [WARN] Unsupported drag-and-drop question detected in: Final Assessment Quiz",
+    "[01:52:50] Submitted quiz: Final Assessment Quiz",
+    "[01:52:53] [Course 2] R3 Pass 8: processing 1 note(s) (x8)...",
+    "[01:52:54] [Course 2] Certificate is OPEN!"
   ],
   "results": []
 }

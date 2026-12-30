@@ -5242,5 +5242,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|your computer makes unusual noise from inside. what should you do?|check hardware components||delete files||ignore it||install software": {
+    "ans": "Check hardware components"
   }
 }
