@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-30T14:18:47.341Z",
-  "updatedAt": "2026-12-30T14:31:48.843Z",
+  "updatedAt": "2026-12-30T14:31:59.550Z",
   "running": true,
   "currentStudent": "motta_sec520_@gmail.com",
   "currentStep": "Course 3...",
@@ -102,7 +102,9 @@
     "[14:30:51] Submitted quiz: Module 3 Knowledge Assessment Quiz",
     "[14:30:54] [Course 3] Quiz: Module 4 - Session 1 Self-check Quiz",
     "[14:31:28] Submitted quiz: Module 4 - Session 1 Self-check Quiz",
-    "[14:31:30] [Course 3] Quiz: Module 4 - Session 2 Self-check Quiz"
+    "[14:31:30] [Course 3] Quiz: Module 4 - Session 2 Self-check Quiz",
+    "[14:31:59] Submitted quiz: Module 4 - Session 2 Self-check Quiz",
+    "[14:31:59] [Course 3] Certificate is OPEN!"
   ],
   "results": []
 }
