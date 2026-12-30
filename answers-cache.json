@@ -5258,5 +5258,16 @@
   },
   "mcq2|you want to communicate with many people publicly. which platform?|email||folder||social media||usb": {
     "ans": "Social media"
+  },
+  "mcq2|your computer freezes when opening many applications. what is the likely cause?|brightness issue||keyboard error||low memory||printer error": {
+    "ans": "Low memory"
+  },
+  "chk2|arrange the steps in order to create a gmail account enter personal details agree to terms add recovery information go to gmail sign-up page click “create account”|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to communicate in real-time with video. what should you use?|chat||email||folder||video conferencing": {
+    "ans": "Video conferencing"
   }
 }
