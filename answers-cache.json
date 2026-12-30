@@ -5229,5 +5229,18 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|1. arrange the steps for sharing file via google drive click share copy link select file open google drive set permission|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|student wants to access a web-based tool (google classroom). what is the correct sequence of steps?|download app → open file → send email → log in||log in → open browser → type url → download app||open browser → type url → log in → access dashboard||open dashboard → create account → install software → search||type url → turn off internet → open browser → log in": {
+    "ans": "Open browser → Type URL → Log in → Access dashboard"
+  },
+  "chk2|word excel powerpoint|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
