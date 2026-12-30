@@ -5318,5 +5318,8 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "mcq2|student wants to translate a document quickly. which tool is best?|excel||google translate||paint||powerpoint": {
+    "ans": "Google Translate"
   }
 }
