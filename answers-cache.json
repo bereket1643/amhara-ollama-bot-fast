@@ -5305,5 +5305,18 @@
     "ans": [
       "Flag question"
     ]
+  },
+  "chk2|arrange the steps in order to create a gmail account enter personal details click “create account” add recovery information agree to terms go to gmail sign-up page|flag question": {
+    "ans": [
+      "Flag question"
+    ]
+  },
+  "mcq2|you want to save a file with a new name. what option do you use?|close||open||save||save as": {
+    "ans": "Save As"
+  },
+  "chk2|1. arrange the steps for using a chat platform add contacts set up profile install the app start a chat create an account|flag question": {
+    "ans": [
+      "Flag question"
+    ]
   }
 }
