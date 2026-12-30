@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-30T14:18:47.341Z",
-  "updatedAt": "2026-12-30T14:26:48.842Z",
+  "updatedAt": "2026-12-30T14:27:48.842Z",
   "running": true,
   "currentStudent": "motta_sec520_@gmail.com",
   "currentStep": "Course 3...",
@@ -79,7 +79,20 @@
     "[14:26:47] [Course 3] Quiz: Module 4 Knowledge Assessment Quiz",
     "[14:26:47] [Course 3] Quiz: Module 5 - Session 1 Self-check Quiz",
     "[14:26:48] [Course 3] Quiz: Module 5 - Session 2 Self-check Quiz",
-    "[14:26:48] [Course 3] Quiz: Module 5 - Session 3 Self-check Quiz"
+    "[14:26:48] [Course 3] Quiz: Module 5 - Session 3 Self-check Quiz",
+    "[14:26:50] [Course 3] Quiz: Module 5 - Session 4 Self-check Quiz",
+    "[14:26:50] [Course 3] Quiz: Module 5 Knowledge Assessment Quiz",
+    "[14:26:51] [Course 3] Quiz: Module 6 - Session 1 Self-check Quiz",
+    "[14:26:52] [Course 3] Quiz: Module 6 - Session 2 Self-check Quiz",
+    "[14:26:53] [Course 3] Quiz: Module 6 Knowledge Assessment Quiz",
+    "[14:26:53] [Course 3] Quiz: Module 7 - Session 1 Self-check Quiz",
+    "[14:26:54] [Course 3] Quiz: Module 7 - Session 2 Self-check Quiz",
+    "[14:26:54] [Course 3] Quiz: Module 7 - Session 3 Self-check Quiz",
+    "[14:26:54] [Course 3] Quiz: Module 7 Knowledge Assessment Quiz",
+    "[14:26:55] [Course 3] Quiz: Final Assessment Quiz",
+    "[14:26:57] [Course 3] Quiz: Module 3 -Session 1 Self-check Quiz",
+    "[14:27:34] Submitted quiz: Module 3 -Session 1 Self-check Quiz",
+    "[14:27:36] [Course 3] Quiz: Module 3 - Session 2 Self-check Quiz"
   ],
   "results": []
 }
