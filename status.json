@@ -1,7 +1,7 @@
 {
   "mode": "LIVE",
   "startedAt": "2026-12-30T10:41:24.971Z",
-  "updatedAt": "2026-12-30T11:02:25.494Z",
+  "updatedAt": "2026-12-30T11:04:25.494Z",
   "running": true,
   "currentStudent": "motta_sec669_@gmail.com",
   "currentStep": "Course 2...",
@@ -107,7 +107,11 @@
     "[11:01:31] Submitted quiz: M4 Session 2 Self-check Quiz",
     "[11:01:31] [Course 2] Quiz: M4 Session 3 Self-check Quiz",
     "[11:02:01] Submitted quiz: M4 Session 3 Self-check Quiz",
-    "[11:02:01] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz"
+    "[11:02:01] [Course 2] Quiz: Module 4 Knowledge Assessment Quiz",
+    "[11:03:28] Submitted quiz: Module 4 Knowledge Assessment Quiz",
+    "[11:03:28] [Course 2] Quiz: M5 Session 1 Self Check Quiz",
+    "[11:03:58] Submitted quiz: M5 Session 1 Self Check Quiz",
+    "[11:03:58] [Course 2] Quiz: M5 Session 2 Self Check Quiz"
   ],
   "results": []
 }
